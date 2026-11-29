@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-11-28
+TIMESTAMP: 2026-11-29
 dependabot:
     exists: true
     has_ecosystem:
@@ -67,7 +67,7 @@ exists:
 git:
     absence_factor_365d: 2
     commits_365d: 31
-    lockfile_age_days: 32
+    lockfile_age_days: 33
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
@@ -141,11 +141,9 @@ ownership:
 pinned_python_dependencies: 0
 readme:
     bad_links:
-    - 'https://github.com/openedx/frontend-base/blob/main/docs/how_tos/i18n.rst: 503'
     - 'https://openedx.slack.com/archives/C04BM6YC7A6: 403'
     - 'https://open-edx-backstage.herokuapp.com/catalog/default/component/frontend-app-aspects:
         404'
-    - 'https://github.com/openedx/frontend-app-aspects/blob/main/LICENSE: 503'
     getting-help: true
     good_links:
     - https://github.com/openedx/frontend-app-aspects.git
@@ -155,11 +153,13 @@ readme:
     - https://docs.openedx.org/projects/openedx-proposals/en/latest/processes/oep-0010/decisions/0003-frontend-release-strategy.html
     - https://github.com/openedx/frontend-base
     - https://github.com/overhangio/tutor-mfe
+    - https://github.com/openedx/frontend-base/blob/main/docs/how_tos/i18n.rst
     - https://openedx.org/slack
     - https://openedx.org/getting-help
     - https://openedx.org/r/how-to-contribute
     - https://openedx.org/code-of-conduct/
     - https://img.shields.io/github/license/openedx/frontend-app-aspects.svg
+    - https://github.com/openedx/frontend-app-aspects/blob/main/LICENSE
     - https://img.shields.io/badge/Status-Maintained-brightgreen
     - https://github.com/openedx/frontend-app-aspects/actions/workflows/ci.yml/badge.svg
     - https://github.com/openedx/frontend-app-aspects/actions/workflows/ci.yml

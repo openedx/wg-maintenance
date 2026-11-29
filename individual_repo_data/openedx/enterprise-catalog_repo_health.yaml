@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-11-28
+TIMESTAMP: 2026-11-29
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,7 +61,7 @@ exists:
 git:
     absence_factor_365d: 1
     commits_365d: 23
-    lockfile_age_days: 36
+    lockfile_age_days: 37
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
@@ -107,9 +107,9 @@ github:
     license: GNU AGPLv3
     median_pr_response_seconds: 72193
     median_pr_time_to_merge_seconds: 35932
-    oldest_open_pr_days: 2104
-    pr_closure_ratio_90d: 0.8966
-    pr_opened_90d: 29
+    oldest_open_pr_days: 2105
+    pr_closure_ratio_90d: 0.8889
+    pr_opened_90d: 27
     prs_open: 15
     pulls_count: 15
     release_count_12mo: 3
@@ -143,11 +143,11 @@ ownership:
 pinned_python_dependencies: 0
 readme:
     bad_links:
-    - 'https://travis-ci.com/edx/enterprise-catalog: 404'
     - 'https://openedx.slack.com/messages/general/: 403'
     getting-help: false
     good_links:
     - https://travis-ci.com/edx/enterprise-catalog.svg?branch=master
+    - https://travis-ci.com/edx/enterprise-catalog
     - http://codecov.io/github/edx/enterprise-catalog/coverage.svg?branch=master
     - http://codecov.io/github/edx/enterprise-catalog?branch=master
     - https://github.com/openedx/enterprise-catalog/blob/master/LICENSE
