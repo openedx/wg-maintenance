@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-11-28
+TIMESTAMP: 2026-11-29
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,7 +61,7 @@ exists:
 git:
     absence_factor_365d: 2
     commits_365d: 7
-    lockfile_age_days: 9
+    lockfile_age_days: 10
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
@@ -101,7 +101,7 @@ github:
     license: Apache License 2.0
     median_pr_time_to_merge_seconds: 46790
     pr_closure_ratio_90d: 1.0
-    pr_opened_90d: 19
+    pr_opened_90d: 18
     prs_open: 0
     pulls_count: 0
     release_count_12mo: 4
@@ -134,14 +134,13 @@ ownership:
     release: ''
 pinned_python_dependencies: 0
 readme:
-    bad_links:
-    - 'https://github.com/openedx/.github/blob/master/CONTRIBUTING.md: 503'
-    - 'https://github.com/openedx/code-annotations/blob/master/.github/ISSUE_TEMPLATE.md:
-        503'
+    bad_links: []
     getting-help: true
     good_links:
     - https://code-annotations.readthedocs.org
+    - https://github.com/openedx/.github/blob/master/CONTRIBUTING.md
     - https://github.com/openedx/code-annotations/blob/master/.github/PULL_REQUEST_TEMPLATE.md
+    - https://github.com/openedx/code-annotations/blob/master/.github/ISSUE_TEMPLATE.md
     - https://open.edx.org/getting-help
     irc-missing: true
     mailing-list-missing: true
