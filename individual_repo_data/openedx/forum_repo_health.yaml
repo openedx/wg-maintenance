@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-11-29
+TIMESTAMP: 2026-11-30
 dependabot:
     exists: false
     has_ecosystem:
@@ -61,19 +61,20 @@ exists:
 git:
     absence_factor_365d: 3
     commits_365d: 33
-    lockfile_age_days: 110
+    lockfile_age_days: 111
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 18
-    build_details: '{"total_duration": "18080 minutes 3 seconds", "checks": [{"name":
+    build_details: '{"total_duration": "27031 minutes 11 seconds", "checks": [{"name":
         "run_ci / e2e", "duration": "2 minutes 27 seconds"}, {"name": "release", "duration":
         "1 minutes 49 seconds"}, {"name": "run_ci / quality", "duration": "0 minutes
         51 seconds"}, {"name": "run_ci / py", "duration": "0 minutes 39 seconds"},
         {"name": "run_ci / django52", "duration": "0 minutes 38 seconds"}, {"name":
         "run_ci / django42", "duration": "0 minutes 37 seconds"}, {"name": "call-upgrade-python-requirements-workflow
         / upgrade_requirements", "duration": "0 minutes 37 seconds"}, {"name": "call-upgrade-python-requirements-workflow
+        / upgrade_requirements", "duration": "0 minutes 33 seconds"}, {"name": "call-upgrade-python-requirements-workflow
         / upgrade_requirements", "duration": "0 minutes 32 seconds"}, {"name": "run_ci
         / docs", "duration": "0 minutes 29 seconds"}, {"name": "run_ci / package",
         "duration": "0 minutes 25 seconds"}, {"name": "publish_to_pypi", "duration":
@@ -105,11 +106,11 @@ github:
     issues_stale_open_180d: 9
     last_push: 2026-11-11 07:26:17
     license: GNU AGPLv3
-    median_pr_response_seconds: 25316
+    median_pr_response_seconds: 19422
     median_pr_time_to_merge_seconds: 144500
-    oldest_open_pr_days: 174
-    pr_closure_ratio_90d: 0.7692
-    pr_opened_90d: 13
+    oldest_open_pr_days: 175
+    pr_closure_ratio_90d: 0.75
+    pr_opened_90d: 12
     prs_open: 5
     pulls_count: 5
     release_count_12mo: 18
