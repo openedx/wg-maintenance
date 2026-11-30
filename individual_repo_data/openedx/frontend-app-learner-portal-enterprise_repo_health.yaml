@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-11-29
+TIMESTAMP: 2026-11-30
 dependabot:
     exists: true
     has_ecosystem:
@@ -88,26 +88,26 @@ exists:
 git:
     absence_factor_365d: 2
     commits_365d: 10
-    lockfile_age_days: 6
+    lockfile_age_days: 0
 github:
     allows_merge_commit: false
     allows_rebase_merge: false
     allows_squash_merge: true
-    branch_count: 163
-    build_details: '{"total_duration": "4565 minutes 3 seconds", "checks": [{"name":
-        "generate", "duration": "1 minutes 8 seconds"}, {"name": "generate", "duration":
-        "1 minutes 3 seconds"}, {"name": "generate", "duration": "1 minutes 0 seconds"},
-        {"name": "generate", "duration": "0 minutes 53 seconds"}, {"name": "Dependabot",
-        "duration": "0 minutes 32 seconds"}, {"name": "add_remove_labels / add_label",
-        "duration": "-1 minutes 59 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
-        "duration": "-1 minutes 52 seconds"}]}'
+    branch_count: 165
+    build_details: '{"total_duration": "1 minutes 47 seconds", "checks": [{"name":
+        "Dependabot", "duration": "1 minutes 19 seconds"}, {"name": "Dependabot",
+        "duration": "0 minutes 57 seconds"}, {"name": "Dependabot", "duration": "0
+        minutes 54 seconds"}, {"name": "Dependabot", "duration": "0 minutes 43 seconds"},
+        {"name": "Dependabot", "duration": "0 minutes 42 seconds"}, {"name": "self_assign_by_comment
+        / add_assignee", "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels
+        / add_label", "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels
+        / remove_label", "duration": "-1 minutes 53 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 3
     created_at: 2019-09-23 14:57:34
     default_branch: master
     description: Enterprise Learner Portal
-    disk_usage_kb: 22161
+    disk_usage_kb: 21729
     first_timer_prs_90d: 0
     fork_count: 33
     good_first_issues_open: 0
@@ -121,14 +121,14 @@ github:
     issues_open: 1
     issues_opened_90d: 0
     issues_stale_open_180d: 0
-    last_push: 2026-11-28 04:13:40
+    last_push: 2026-11-30 04:16:05
     license: GNU AGPLv3
-    median_pr_time_to_merge_seconds: 357
-    oldest_open_pr_days: 1769
-    pr_closure_ratio_90d: 0.4118
-    pr_opened_90d: 34
-    prs_open: 67
-    pulls_count: 67
+    median_pr_time_to_merge_seconds: 353
+    oldest_open_pr_days: 1770
+    pr_closure_ratio_90d: 0.3902
+    pr_opened_90d: 41
+    prs_open: 69
+    pulls_count: 69
     release_count_12mo: 0
 github_actions: true
 language_bytes:
