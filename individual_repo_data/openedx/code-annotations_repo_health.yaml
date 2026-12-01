@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-11-30
+TIMESTAMP: 2026-12-01
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,21 +61,22 @@ exists:
 git:
     absence_factor_365d: 2
     commits_365d: 7
-    lockfile_age_days: 11
+    lockfile_age_days: 12
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 15
-    build_details: '{"total_duration": "9188 minutes 51 seconds", "checks": [{"name":
+    build_details: '{"total_duration": "9799 minutes 35 seconds", "checks": [{"name":
         "release", "duration": "1 minutes 40 seconds"}, {"name": "Dependabot", "duration":
         "0 minutes 47 seconds"}, {"name": "Dependabot", "duration": "0 minutes 45
         seconds"}, {"name": "call-upgrade-python-requirements-workflow / upgrade_requirements",
-        "duration": "0 minutes 39 seconds"}, {"name": "run_ci / quality", "duration":
-        "0 minutes 21 seconds"}, {"name": "run_ci / build", "duration": "0 minutes
-        18 seconds"}, {"name": "run_ci / django42", "duration": "0 minutes 18 seconds"},
-        {"name": "run_ci / django52", "duration": "0 minutes 17 seconds"}, {"name":
-        "run_ci / docs", "duration": "0 minutes 16 seconds"}, {"name": "publish_to_pypi",
+        "duration": "0 minutes 39 seconds"}, {"name": "Dependabot", "duration": "0
+        minutes 27 seconds"}, {"name": "run_ci / quality", "duration": "0 minutes
+        21 seconds"}, {"name": "run_ci / build", "duration": "0 minutes 18 seconds"},
+        {"name": "run_ci / django42", "duration": "0 minutes 18 seconds"}, {"name":
+        "run_ci / django52", "duration": "0 minutes 17 seconds"}, {"name": "run_ci
+        / docs", "duration": "0 minutes 16 seconds"}, {"name": "publish_to_pypi",
         "duration": "0 minutes 0 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 5

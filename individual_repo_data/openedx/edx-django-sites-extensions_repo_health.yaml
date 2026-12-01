@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-11-30
+TIMESTAMP: 2026-12-01
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,36 +61,28 @@ exists:
 git:
     absence_factor_365d: 2
     commits_365d: 10
-    lockfile_age_days: 26
+    lockfile_age_days: 27
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 9
-    build_details: '{"total_duration": "4147 minutes 1 seconds", "checks": [{"name":
-        "release", "duration": "1 minutes 28 seconds"}, {"name": "call-upgrade-python-requirements-workflow
-        / upgrade_requirements", "duration": "0 minutes 56 seconds"}, {"name": "Dependabot",
-        "duration": "0 minutes 36 seconds"}, {"name": "run_ci / tests (ubuntu-latest,
-        3.12, quality)", "duration": "0 minutes 22 seconds"}, {"name": "run_ci / tests
-        (ubuntu-latest, 3.12, docs)", "duration": "0 minutes 20 seconds"}, {"name":
-        "run_ci / tests (ubuntu-latest, 3.12, py)", "duration": "0 minutes 13 seconds"},
-        {"name": "publish_to_pypi", "duration": "0 minutes 0 seconds"}, {"name": "self_assign_by_comment
-        / add_assignee", "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels
-        / add_label", "duration": "0 minutes 0 seconds"}, {"name": "self_assign_by_comment
-        / add_assignee", "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels
-        / remove_label", "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels
-        / remove_label", "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels
-        / add_label", "duration": "-1 minutes 59 seconds"}, {"name": "self_assign_by_comment
-        / add_assignee", "duration": "-1 minutes 52 seconds"}, {"name": "add_remove_labels
-        / remove_label", "duration": "-1 minutes 51 seconds"}, {"name": "add_remove_labels
-        / add_label", "duration": "-1 minutes 50 seconds"}]}'
+    branch_count: 11
+    build_details: '{"total_duration": "18 minutes 3 seconds", "checks": [{"name":
+        "release", "duration": "1 minutes 40 seconds"}, {"name": "Dependabot", "duration":
+        "1 minutes 4 seconds"}, {"name": "Dependabot", "duration": "0 minutes 53 seconds"},
+        {"name": "Dependabot", "duration": "0 minutes 52 seconds"}, {"name": "Dependabot",
+        "duration": "0 minutes 39 seconds"}, {"name": "run_ci / tests (ubuntu-latest,
+        3.12, quality)", "duration": "0 minutes 29 seconds"}, {"name": "run_ci / tests
+        (ubuntu-latest, 3.12, py)", "duration": "0 minutes 24 seconds"}, {"name":
+        "run_ci / tests (ubuntu-latest, 3.12, docs)", "duration": "0 minutes 16 seconds"},
+        {"name": "publish_to_pypi", "duration": "-1 minutes 59 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 4
     created_at: 2016-03-18 13:46:22
     default_branch: master
     default_branch_ci_state: SUCCESS
     description: ''
-    disk_usage_kb: 315
+    disk_usage_kb: 550
     first_timer_prs_90d: 0
     fork_count: 15
     good_first_issues_open: 0
@@ -104,15 +96,15 @@ github:
     issues_open: 0
     issues_opened_90d: 0
     issues_stale_open_180d: 0
-    last_push: 2026-11-30 00:01:33
+    last_push: 2026-11-30 14:49:14
     license: GNU AGPLv3
     median_pr_response_seconds: 546246
-    median_pr_time_to_merge_seconds: 171409
-    oldest_open_pr_days: 26
-    pr_closure_ratio_90d: 0.8
-    pr_opened_90d: 15
-    prs_open: 3
-    pulls_count: 3
+    median_pr_time_to_merge_seconds: 263694
+    oldest_open_pr_days: 27
+    pr_closure_ratio_90d: 0.7222
+    pr_opened_90d: 18
+    prs_open: 5
+    pulls_count: 5
     release_count_12mo: 2
 github_actions: true
 language_bytes:
