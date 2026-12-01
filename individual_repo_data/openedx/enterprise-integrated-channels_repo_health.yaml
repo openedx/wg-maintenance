@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-11-30
+TIMESTAMP: 2026-12-01
 dependabot:
     exists: false
     has_ecosystem:
@@ -60,43 +60,32 @@ exists:
     transifex_config: false
 git:
     absence_factor_365d: 4
-    commits_365d: 100
-    lockfile_age_days: 20
+    commits_365d: 101
+    lockfile_age_days: 21
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 11
-    build_details: '{"total_duration": "2374 minutes 47 seconds", "checks": [{"name":
-        "tests (ubuntu-latest, 3.11, django42)", "duration": "3 minutes 26 seconds"},
-        {"name": "run_ci / tests (ubuntu-latest, 3.11, django52)", "duration": "3
-        minutes 15 seconds"}, {"name": "run_ci / tests (ubuntu-latest, 3.11, django42)",
-        "duration": "3 minutes 7 seconds"}, {"name": "tests (ubuntu-latest, 3.11,
-        django52)", "duration": "2 minutes 59 seconds"}, {"name": "release", "duration":
-        "1 minutes 42 seconds"}, {"name": "call-upgrade-python-requirements-workflow
-        / upgrade_requirements", "duration": "1 minutes 38 seconds"}, {"name": "run_ci
-        / tests (ubuntu-latest, 3.11, quality)", "duration": "1 minutes 18 seconds"},
-        {"name": "tests (ubuntu-latest, 3.11, quality)", "duration": "1 minutes 8
-        seconds"}, {"name": "tests (ubuntu-latest, 3.11, pii_check)", "duration":
-        "0 minutes 16 seconds"}, {"name": "publish_to_pypi", "duration": "0 minutes
-        16 seconds"}, {"name": "run_ci / tests (ubuntu-latest, 3.11, pii_check)",
-        "duration": "0 minutes 15 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
-        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
-        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
-        "duration": "-1 minutes 59 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
-        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
-        "duration": "-1 minutes 59 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "-1 minutes 51 seconds"}, {"name": "add_remove_labels / remove_label",
-        "duration": "-1 minutes 49 seconds"}]}'
+    build_details: '{"total_duration": "4 minutes 59 seconds", "checks": [{"name":
+        "tests (ubuntu-latest, 3.11, django42)", "duration": "3 minutes 25 seconds"},
+        {"name": "run_ci / tests (ubuntu-latest, 3.11, django42)", "duration": "3
+        minutes 19 seconds"}, {"name": "run_ci / tests (ubuntu-latest, 3.11, django52)",
+        "duration": "3 minutes 18 seconds"}, {"name": "tests (ubuntu-latest, 3.11,
+        django52)", "duration": "3 minutes 15 seconds"}, {"name": "release", "duration":
+        "1 minutes 28 seconds"}, {"name": "tests (ubuntu-latest, 3.11, quality)",
+        "duration": "1 minutes 16 seconds"}, {"name": "run_ci / tests (ubuntu-latest,
+        3.11, quality)", "duration": "1 minutes 5 seconds"}, {"name": "tests (ubuntu-latest,
+        3.11, pii_check)", "duration": "0 minutes 19 seconds"}, {"name": "run_ci /
+        tests (ubuntu-latest, 3.11, pii_check)", "duration": "0 minutes 13 seconds"},
+        {"name": "publish_to_pypi", "duration": "0 minutes 0 seconds"}]}'
     code_of_conduct: Other
-    contributor_count_90d: 11
+    contributor_count_90d: 13
     created_at: 2024-10-29 13:52:13
     default_branch: main
     default_branch_ci_state: SUCCESS
     description: ''
-    disk_usage_kb: 1483
+    disk_usage_kb: 1485
     first_timer_prs_90d: 0
     fork_count: 22
     good_first_issues_open: 0
@@ -111,15 +100,15 @@ github:
     issues_open: 2
     issues_opened_90d: 2
     issues_stale_open_180d: 0
-    last_push: 2026-11-28 05:02:28
+    last_push: 2026-11-30 15:34:09
     license: GNU AGPLv3
     median_pr_response_seconds: 55572
-    median_pr_time_to_merge_seconds: 559751
-    oldest_open_pr_days: 377
-    pr_closure_ratio_90d: 0.9412
+    median_pr_time_to_merge_seconds: 566900
+    oldest_open_pr_days: 378
+    pr_closure_ratio_90d: 0.9706
     pr_opened_90d: 34
-    prs_open: 12
-    pulls_count: 12
+    prs_open: 11
+    pulls_count: 11
     release_count_12mo: 51
 github_actions: true
 language_bytes:

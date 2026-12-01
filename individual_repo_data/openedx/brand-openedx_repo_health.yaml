@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-11-30
+TIMESTAMP: 2026-12-01
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,19 +61,20 @@ exists:
 git:
     absence_factor_365d: 1
     commits_365d: 15
-    lockfile_age_days: 39
+    lockfile_age_days: 40
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 5
-    build_details: '{"total_duration": "47054 minutes 50 seconds", "checks": [{"name":
+    build_details: '{"total_duration": "57135 minutes 29 seconds", "checks": [{"name":
         "Dependabot", "duration": "0 minutes 44 seconds"}, {"name": "Dependabot",
         "duration": "0 minutes 38 seconds"}, {"name": "Dependabot", "duration": "0
         minutes 32 seconds"}, {"name": "Release", "duration": "0 minutes 31 seconds"},
         {"name": "Dependabot", "duration": "0 minutes 29 seconds"}, {"name": "Dependabot",
-        "duration": "0 minutes 21 seconds"}, {"name": "add_remove_labels / remove_label",
-        "duration": "-1 minutes 59 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "duration": "0 minutes 24 seconds"}, {"name": "Dependabot", "duration": "0
+        minutes 21 seconds"}, {"name": "add_remove_labels / remove_label", "duration":
+        "-1 minutes 59 seconds"}, {"name": "self_assign_by_comment / add_assignee",
         "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
         "duration": "-1 minutes 54 seconds"}]}'
     code_of_conduct: Other

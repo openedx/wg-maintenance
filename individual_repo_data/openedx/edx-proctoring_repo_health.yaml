@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-11-30
+TIMESTAMP: 2026-12-01
 dependabot:
     exists: true
     has_ecosystem:
@@ -67,36 +67,36 @@ exists:
 git:
     absence_factor_365d: 2
     commits_365d: 26
-    lockfile_age_days: 26
+    lockfile_age_days: 27
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 45
-    build_details: '{"total_duration": "27 minutes 43 seconds", "checks": [{"name":
-        "release", "duration": "1 minutes 28 seconds"}, {"name": "Dependabot", "duration":
-        "1 minutes 13 seconds"}, {"name": "Dependabot", "duration": "1 minutes 8 seconds"},
-        {"name": "Dependabot", "duration": "1 minutes 7 seconds"}, {"name": "Dependabot",
-        "duration": "0 minutes 58 seconds"}, {"name": "Dependabot", "duration": "0
-        minutes 55 seconds"}, {"name": "run_ci / django42-drflatest", "duration":
-        "0 minutes 52 seconds"}, {"name": "run_ci / translations-django42", "duration":
-        "0 minutes 50 seconds"}, {"name": "run_ci / quality", "duration": "0 minutes
-        50 seconds"}, {"name": "run_ci / django52-drflatest", "duration": "0 minutes
-        46 seconds"}, {"name": "run_ci / translations-django52", "duration": "0 minutes
-        44 seconds"}, {"name": "Dependabot", "duration": "0 minutes 43 seconds"},
-        {"name": "run_ci / js_lint", "duration": "0 minutes 36 seconds"}, {"name":
-        "run_ci / js_tests", "duration": "0 minutes 35 seconds"}, {"name": "Dependabot",
-        "duration": "0 minutes 29 seconds"}, {"name": "run_ci / rst_validation", "duration":
-        "0 minutes 25 seconds"}, {"name": "Test (ubuntu-latest, 3.12)", "duration":
-        "0 minutes 20 seconds"}, {"name": "run_ci / pii_check", "duration": "0 minutes
-        20 seconds"}]}'
+    branch_count: 46
+    build_details: '{"total_duration": "8 minutes 48 seconds", "checks": [{"name":
+        "release", "duration": "1 minutes 29 seconds"}, {"name": "Dependabot", "duration":
+        "1 minutes 6 seconds"}, {"name": "Dependabot", "duration": "0 minutes 58 seconds"},
+        {"name": "run_ci / django42-drflatest", "duration": "0 minutes 54 seconds"},
+        {"name": "run_ci / django52-drflatest", "duration": "0 minutes 54 seconds"},
+        {"name": "Dependabot", "duration": "0 minutes 52 seconds"}, {"name": "Dependabot",
+        "duration": "0 minutes 52 seconds"}, {"name": "Dependabot", "duration": "0
+        minutes 48 seconds"}, {"name": "run_ci / quality", "duration": "0 minutes
+        43 seconds"}, {"name": "Dependabot", "duration": "0 minutes 42 seconds"},
+        {"name": "run_ci / translations-django42", "duration": "0 minutes 41 seconds"},
+        {"name": "run_ci / translations-django52", "duration": "0 minutes 39 seconds"},
+        {"name": "Dependabot", "duration": "0 minutes 36 seconds"}, {"name": "run_ci
+        / js_tests", "duration": "0 minutes 33 seconds"}, {"name": "run_ci / js_lint",
+        "duration": "0 minutes 29 seconds"}, {"name": "run_ci / pii_check", "duration":
+        "0 minutes 24 seconds"}, {"name": "run_ci / rst_validation", "duration": "0
+        minutes 21 seconds"}, {"name": "Test (ubuntu-latest, 3.12)", "duration": "0
+        minutes 13 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 9
     created_at: 2015-06-08 13:38:04
     default_branch: master
     default_branch_ci_state: SUCCESS
     description: ''
-    disk_usage_kb: 13260
+    disk_usage_kb: 13404
     first_timer_prs_90d: 1
     fork_count: 97
     good_first_issues_open: 0
@@ -111,15 +111,15 @@ github:
     issues_open: 9
     issues_opened_90d: 1
     issues_stale_open_180d: 8
-    last_push: 2026-11-26 10:15:07
+    last_push: 2026-11-30 15:02:15
     license: GNU AGPLv3
     median_pr_response_seconds: 174243
-    median_pr_time_to_merge_seconds: 182370
-    oldest_open_pr_days: 1847
-    pr_closure_ratio_90d: 0.7222
-    pr_opened_90d: 36
-    prs_open: 15
-    pulls_count: 15
+    median_pr_time_to_merge_seconds: 307627
+    oldest_open_pr_days: 1848
+    pr_closure_ratio_90d: 0.6923
+    pr_opened_90d: 39
+    prs_open: 16
+    pulls_count: 16
     release_count_12mo: 10
 github_actions: true
 language_bytes:
@@ -151,6 +151,7 @@ ownership:
 pinned_python_dependencies: 0
 readme:
     bad_links:
+    - 'https://open.edx.org/getting-help: 403'
     - 'https://docs.openedx.org/en/latest/educators/concepts/proctored_exams/proctored_exams_overview.html:
         404'
     getting-help: true
@@ -166,7 +167,6 @@ readme:
     - https://github.com/openedx/edx-proctoring/blob/master/LICENSE.txt
     - https://docs.astral.sh/uv/
     - https://github.com/openedx/.github/blob/master/CONTRIBUTING.md
-    - https://open.edx.org/getting-help
     irc-missing: true
     mailing-list-missing: true
     security: true
