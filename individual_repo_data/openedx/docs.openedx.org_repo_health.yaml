@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-01
+TIMESTAMP: 2026-12-02
 dependabot:
     exists: true
     has_ecosystem:
@@ -22,41 +22,40 @@ dependencies:
         list: ''
     pypi:
         count: 53
-        list: '["charset-normalizer==3.5.2", "sphinxcontrib-images==1.0.1", "sphinx-tags==0.4",
-            "babel==2.18.0", "myst-parser==5.1.0", "pygments==2.21.0", "fspath==20230629",
-            "h11==0.16.0", "soupsieve==3.0.4", "sphinxcontrib-jsmath==2.0.0", "sphinxcontrib-serializinghtml==2.0.0",
-            "mdit-py-plugins==0.6.1", "packaging==26.3", "alabaster==1.0.0", "sphinxcontrib-devhelp==2.0.0",
-            "mdurl==0.1.2", "click==8.5.0", "colorama==0.4.6", "requests==2.34.2",
-            "anyio==4.15.1", "sphinx-book-theme==1.4.0", "sphinxcontrib-htmlhelp==2.1.0",
-            "uvicorn==0.54.0", "certifi==2026.10.23", "pyyaml==6.0.3", "snowballstemmer==3.1.1",
-            "linuxdoc==20260504", "sphinx-copybutton==0.5.2", "markupsafe==3.0.4",
-            "accessible-pygments==0.0.5", "sphinxcontrib-qthelp==2.0.0", "urllib3==2.8.0",
-            "sphinx-notfound-page==1.1.0", "websockets==17.4", "starlette==1.10.0",
-            "sphinxcontrib-applehelp==2.0.0", "typing-extensions==4.16.0", "pydata-sphinx-theme==0.20.0",
-            "sphinx-autobuild==2025.8.25", "watchfiles==1.3.0", "docutils==0.22.4",
-            "jinja2==3.1.6", "roman-numerals==4.1.0", "idna==3.20", "sphinx==9.1.1",
-            "sphinxcontrib-youtube==1.5.0", "markdown-it-py==4.2.0", "sphinxext-rediraffe==0.3.0",
-            "imagesize==2.0.1", "beautifulsoup4==4.15.0", "sphinx-design==0.7.0",
-            "sphinxemoji==0.3.2", "six==1.17.0"]'
+        list: '["websockets==17.4", "snowballstemmer==3.1.1", "markupsafe==3.0.4",
+            "docutils==0.22.4", "pygments==2.21.0", "sphinx-book-theme==1.4.0", "sphinx-tags==0.4",
+            "certifi==2026.10.23", "colorama==0.4.6", "urllib3==2.8.0", "sphinxcontrib-serializinghtml==2.0.0",
+            "mdurl==0.1.2", "requests==2.34.2", "pydata-sphinx-theme==0.20.0", "sphinx-notfound-page==1.1.0",
+            "sphinxcontrib-devhelp==2.0.0", "sphinxcontrib-youtube==1.5.0", "six==1.17.0",
+            "soupsieve==3.0.4", "sphinxcontrib-htmlhelp==2.1.0", "sphinxcontrib-applehelp==2.0.0",
+            "markdown-it-py==4.2.0", "mdit-py-plugins==0.6.1", "babel==2.18.0", "pyyaml==6.0.3",
+            "h11==0.16.0", "packaging==26.3", "myst-parser==5.1.0", "uvicorn==0.54.0",
+            "sphinx-design==0.7.0", "charset-normalizer==3.5.2", "sphinxcontrib-jsmath==2.0.0",
+            "sphinxcontrib-qthelp==2.0.0", "watchfiles==1.3.0", "typing-extensions==4.16.0",
+            "sphinx-autobuild==2025.8.25", "idna==3.20", "click==8.5.0", "beautifulsoup4==4.15.0",
+            "sphinxcontrib-images==1.0.1", "sphinx-copybutton==0.5.2", "sphinxext-rediraffe==0.3.0",
+            "accessible-pygments==0.0.5", "fspath==20230629", "alabaster==1.0.0",
+            "anyio==4.15.1", "starlette==1.10.0", "sphinxemoji==0.3.2", "linuxdoc==20260504",
+            "sphinx==9.1.1", "roman-numerals==4.1.0", "imagesize==2.0.1", "jinja2==3.1.6"]'
     pypi_all:
         count: 59
-        list: '["charset-normalizer==3.5.2", "sphinxcontrib-images==1.0.1", "sphinx-tags==0.4",
-            "babel==2.18.0", "myst-parser==5.1.0", "pygments==2.21.0", "fspath==20230629",
-            "h11==0.16.0", "soupsieve==3.0.4", "pip==26.2.2", "setuptools==84.2.1",
-            "pip-tools==7.6.2", "sphinxcontrib-jsmath==2.0.0", "sphinxcontrib-serializinghtml==2.0.0",
-            "packaging==26.3", "mdit-py-plugins==0.6.1", "alabaster==1.0.0", "sphinxcontrib-devhelp==2.0.0",
-            "mdurl==0.1.2", "click==8.5.0", "colorama==0.4.6", "requests==2.34.2",
-            "anyio==4.15.1", "sphinx-book-theme==1.4.0", "sphinxcontrib-htmlhelp==2.1.0",
-            "uvicorn==0.54.0", "certifi==2026.10.23", "build==1.6.1", "pyyaml==6.0.3",
-            "snowballstemmer==3.1.1", "linuxdoc==20260504", "sphinx-copybutton==0.5.2",
-            "markupsafe==3.0.4", "accessible-pygments==0.0.5", "sphinxcontrib-qthelp==2.0.0",
-            "urllib3==2.8.0", "wheel==0.48.0", "sphinx-notfound-page==1.1.0", "websockets==17.4",
-            "starlette==1.10.0", "pyproject-hooks==1.3.3", "sphinxcontrib-applehelp==2.0.0",
-            "typing-extensions==4.16.0", "pydata-sphinx-theme==0.20.0", "sphinx-autobuild==2025.8.25",
-            "watchfiles==1.3.0", "docutils==0.22.4", "jinja2==3.1.6", "roman-numerals==4.1.0",
-            "idna==3.20", "sphinx==9.1.1", "sphinxcontrib-youtube==1.5.0", "markdown-it-py==4.2.0",
-            "sphinxext-rediraffe==0.3.0", "imagesize==2.0.1", "beautifulsoup4==4.15.0",
-            "sphinx-design==0.7.0", "sphinxemoji==0.3.2", "six==1.17.0"]'
+        list: '["websockets==17.4", "snowballstemmer==3.1.1", "markupsafe==3.0.4",
+            "imagesize==2.0.1", "docutils==0.22.4", "pygments==2.21.0", "sphinx-book-theme==1.4.0",
+            "sphinx-tags==0.4", "certifi==2026.10.23", "setuptools==84.2.1", "colorama==0.4.6",
+            "urllib3==2.8.0", "sphinxcontrib-serializinghtml==2.0.0", "mdurl==0.1.2",
+            "requests==2.34.2", "pydata-sphinx-theme==0.20.0", "sphinx-notfound-page==1.1.0",
+            "sphinxcontrib-devhelp==2.0.0", "build==1.6.1", "sphinxcontrib-youtube==1.5.0",
+            "six==1.17.0", "soupsieve==3.0.4", "sphinxcontrib-htmlhelp==2.1.0", "sphinxcontrib-applehelp==2.0.0",
+            "markdown-it-py==4.2.0", "mdit-py-plugins==0.6.1", "babel==2.18.0", "pyyaml==6.0.3",
+            "h11==0.16.0", "packaging==26.3", "myst-parser==5.1.0", "uvicorn==0.54.0",
+            "sphinx-design==0.7.0", "charset-normalizer==3.5.2", "pip==26.2.2", "sphinxcontrib-jsmath==2.0.0",
+            "sphinxcontrib-qthelp==2.0.0", "watchfiles==1.3.0", "typing-extensions==4.16.0",
+            "sphinx-autobuild==2025.8.25", "idna==3.20", "beautifulsoup4==4.15.0",
+            "sphinxcontrib-images==1.0.1", "sphinx-copybutton==0.5.2", "sphinxext-rediraffe==0.3.0",
+            "accessible-pygments==0.0.5", "pyproject-hooks==1.3.3", "wheel==0.48.0",
+            "fspath==20230629", "alabaster==1.0.0", "anyio==4.15.1", "starlette==1.10.0",
+            "sphinxemoji==0.3.2", "linuxdoc==20260504", "pip-tools==7.6.2", "sphinx==9.1.1",
+            "roman-numerals==4.1.0", "click==8.5.0", "jinja2==3.1.6"]'
 django_packages:
     django_42:
         count: 0
@@ -91,8 +90,8 @@ exists:
     transifex_config: false
 git:
     absence_factor_365d: 2
-    commits_365d: 167
-    lockfile_age_days: 28
+    commits_365d: 166
+    lockfile_age_days: 29
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
@@ -135,11 +134,11 @@ github:
     last_push: 2026-11-29 00:31:19
     license: Other
     median_issue_first_response_seconds: 2982
-    median_pr_response_seconds: 244914
+    median_pr_response_seconds: 298961
     median_pr_time_to_merge_seconds: 157102
-    oldest_open_pr_days: 300
-    pr_closure_ratio_90d: 0.7429
-    pr_opened_90d: 35
+    oldest_open_pr_days: 301
+    pr_closure_ratio_90d: 0.7353
+    pr_opened_90d: 34
     prs_open: 10
     pulls_count: 10
     release_count_12mo: 0

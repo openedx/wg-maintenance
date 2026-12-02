@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-01
+TIMESTAMP: 2026-12-02
 dependabot:
     exists: true
     has_ecosystem:
@@ -7,36 +7,31 @@ dependabot:
         pip: false
 dependabot_alerts: {}
 dependencies:
-    count: 48
+    count: 33
     github:
         count: 0
         list: ''
     js:
-        count: 35
-        list: '{"@edx/brand": "npm:@openedx/brand-openedx@^1.2.3", "@edx/browserslist-config":
-            "1.5.1", "@edx/frontend-component-footer": "^14.6.0", "@edx/frontend-component-header":
-            "^8.2.1", "@edx/frontend-lib-special-exams": "^5.0.0", "@edx/frontend-platform":
-            "^8.7.0", "@edx/openedx-atlas": "^0.7.0", "@fortawesome/free-brands-svg-icons":
-            "5.15.4", "@fortawesome/free-regular-svg-icons": "5.15.4", "@fortawesome/free-solid-svg-icons":
-            "5.15.4", "@fortawesome/react-fontawesome": "^0.1.4", "@openedx/frontend-plugin-framework":
-            "^1.7.0", "@openedx/paragon": "^23.4.5", "@popperjs/core": "2.11.8", "@tanstack/react-query":
-            "^5.90.19", "buffer": "^6.0.3", "classnames": "2.5.1", "copy-webpack-plugin":
-            "^14.0.0", "joi": "^18.0.0", "js-cookie": "3.0.8", "lodash": "^4.17.21",
-            "lodash.camelcase": "4.3.0", "postcss-loader": "^8.1.1", "prop-types":
-            "15.8.1", "query-string": "^7.1.3", "react": "^18.3.1", "react-dom": "^18.3.1",
-            "react-helmet": "6.1.0", "react-router": "^6.30.6", "react-router-dom":
-            "^6.30.6", "react-share": "4.4.1", "sass": "^1.79.3", "sass-loader": "^16.0.2",
-            "source-map-loader": "^5.0.0", "truncate-html": "1.2.2"}'
+        count: 16
+        list: '{"@edx/frontend-lib-special-exams": "^5.0.0", "@edx/openedx-atlas":
+            "^0.7.0", "@fortawesome/fontawesome-svg-core": "^6.7.2", "@fortawesome/free-brands-svg-icons":
+            "^5.15.4", "@fortawesome/free-regular-svg-icons": "^5.15.4", "@fortawesome/free-solid-svg-icons":
+            "^5.15.4", "@fortawesome/react-fontawesome": "^0.2.6", "classnames": "^2.5.1",
+            "joi": "^18.0.0", "js-cookie": "^3.0.8", "lodash": "^4.17.21", "lodash.camelcase":
+            "^4.3.0", "prop-types": "^15.8.1", "react-helmet": "^6.1.0", "react-share":
+            "^4.4.1", "truncate-html": "^1.2.2"}'
     js.all:
         count: 0
         list: '{}'
     js.dev:
-        count: 13
-        list: '{"@openedx/frontend-build": "^14.6.6", "@pact-foundation/pact": "^13.0.0",
-            "@testing-library/jest-dom": "^6.6.3", "@testing-library/react": "^16.2.0",
-            "@testing-library/user-event": "14.6.8", "@types/react": "^18", "@types/react-dom":
-            "^18", "axios-mock-adapter": "2.1.0", "bundlewatch": "^0.4.0", "eslint-import-resolver-webpack":
-            "^0.13.9", "jest-when": "^3.6.0", "rosie": "2.1.1", "ts-jest": "29.4.15"}'
+        count: 17
+        list: '{"@edx/browserslist-config": "^1.5.0", "@openedx/frontend-base": "^2.0.0-alpha.20
+            || 0.0.0-dev", "@openedx/paragon": "^23 || 0.0.0-dev", "@testing-library/jest-dom":
+            "^6.9.1", "@testing-library/react": "^16.3.0", "@testing-library/user-event":
+            "^14.6.1", "@types/jest": "^29.5.14", "@types/react": "^18", "@types/react-dom":
+            "^18", "axios-mock-adapter": "^2.1.0", "jest": "^29", "jest-fail-on-console":
+            "^3.3.4", "nodemon": "^3.1.14", "rosie": "^2.1.1", "tsc-alias": "^1.8.16",
+            "turbo": "^2.9.2", "typescript": "^5.9.3"}'
     pypi:
         count: 0
         list: ''
@@ -77,29 +72,29 @@ exists:
     transifex_config: false
 git:
     absence_factor_365d: 1
-    commits_365d: 98
-    lockfile_age_days: 1
+    commits_365d: 99
+    lockfile_age_days: 0
 github:
     allows_merge_commit: false
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 77
-    build_details: '{"total_duration": "1 minutes 24 seconds", "checks": [{"name":
-        "Dependabot", "duration": "1 minutes 8 seconds"}, {"name": "Dependabot", "duration":
-        "1 minutes 7 seconds"}, {"name": "Dependabot", "duration": "1 minutes 4 seconds"},
-        {"name": "Dependabot", "duration": "0 minutes 59 seconds"}, {"name": "Dependabot",
-        "duration": "0 minutes 46 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
-        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
-        "duration": "-1 minutes 53 seconds"}]}'
+    branch_count: 73
+    build_details: '{"total_duration": "3 minutes 57 seconds", "checks": [{"name":
+        "Dependabot", "duration": "3 minutes 27 seconds"}, {"name": "tests", "duration":
+        "2 minutes 53 seconds"}, {"name": "Release", "duration": "1 minutes 59 seconds"},
+        {"name": "Dependabot", "duration": "1 minutes 13 seconds"}, {"name": "Dependabot",
+        "duration": "0 minutes 49 seconds"}, {"name": "Dependabot", "duration": "0
+        minutes 46 seconds"}, {"name": "version-check / version-check", "duration":
+        "0 minutes 5 seconds"}]}'
     code_of_conduct: Other
-    contributor_count_90d: 9
+    contributor_count_90d: 10
     created_at: 2019-04-30 20:28:43
     default_branch: master
+    default_branch_ci_state: FAILURE
     description: Front-end for the Open edX course experience, implemented using React
         and Paragon.
-    disk_usage_kb: 23632
-    first_timer_median_first_response_seconds: 737269
+    disk_usage_kb: 23264
+    first_timer_median_first_response_seconds: 720410
     first_timer_prs_90d: 12
     fork_count: 342
     good_first_issues_open: 0
@@ -110,28 +105,28 @@ github:
     is_fork: false
     is_locked: false
     is_private: false
-    issue_closure_ratio_90d: 0.3956
+    issue_closure_ratio_90d: 0.4091
     issues_open: 95
-    issues_opened_90d: 91
+    issues_opened_90d: 88
     issues_stale_open_180d: 0
-    last_push: 2026-11-30 00:41:37
+    last_push: 2026-12-01 17:14:10
     license: GNU AGPLv3
     median_issue_first_response_seconds: 2581121
-    median_pr_response_seconds: 230504
-    median_pr_time_to_merge_seconds: 98309
-    oldest_open_pr_days: 1370
-    pr_closure_ratio_90d: 0.76
+    median_pr_response_seconds: 245718
+    median_pr_time_to_merge_seconds: 102072
+    oldest_open_pr_days: 1330
+    pr_closure_ratio_90d: 0.81
     pr_opened_90d: 100
-    prs_open: 49
-    pulls_count: 49
-    release_count_12mo: 2
+    prs_open: 43
+    pulls_count: 43
+    release_count_12mo: 3
 github_actions: true
 language_bytes:
-    css: 128
+    css: 0
     dockerfile: 0
-    html: 752
-    javascript: 1147180
-    makefile: 2076
+    html: 261
+    javascript: 1129337
+    makefile: 1786
     python: 0
     shell: 0
 makefile:
@@ -143,7 +138,7 @@ makefile:
     test-js: false
     test-python: false
     upgrade: false
-npm_package: '@edx/frontend-app-learning'
+npm_package: ''
 org_name: openedx
 ownership:
     component_type: website
@@ -151,36 +146,29 @@ ownership:
     owner: group:committers-frontend-app-learning
     owner_kind: group
     owner_name: committers-frontend-app-learning
-    release: master
+    release: legacy-mfe
 pinned_python_dependencies: 0
 readme:
     bad_links:
-    - 'http://local.openedx.io: HTTPConnectionPool(host=''local.openedx.io'', port=80):
-        Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host=''local.openedx.io'',
+    - 'http://apps.local.openedx.io: HTTPConnectionPool(host=''apps.local.openedx.io'',
+        port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host=''apps.local.openedx.io'',
         port=80): Failed to establish a new connection: [Errno 111] Connection refused"))'
-    - 'https://support.edx.org/hc/en-us/articles/360000038428-Entering-math-expressions-in-assignments-or-the-calculator:
-        403'
-    - 'https://support.edx.org/hc/en-us/articles/206503858-How-do-I-verify-my-identity:
-        403'
-    - 'https://support.edx.org/hc/en-us/articles/206502008-What-is-a-verified-certificate:
-        403'
+    - 'https://support.example.com: HTTPSConnectionPool(host=''support.example.com'',
+        port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host=''support.example.com'',
+        port=443): Failed to resolve ''support.example.com'' ([Errno -5] No address
+        associated with hostname)"))'
     - 'https://openedx.slack.com/: 403'
     - 'https://openedx.slack.com/archives/C04BM6YC7A6: 403'
     getting-help: false
     good_links:
-    - https://codecov.io/gh/edx/frontend-app-learning/branch/master/graph/badge.svg?token=3z7XvuzTq3
-    - https://codecov.io/gh/edx/frontend-app-learning
-    - https://img.shields.io/badge/license-AGPL-informational
-    - https://github.com/openedx/frontend-app-account/blob/master/LICENSE
+    - https://github.com/openedx/frontend-base
+    - https://docs.openedx.org/projects/openedx-proposals/en/latest/processes/oep-0010/decisions/0002-frontend-stable-branches.html
+    - https://github.com/openedx/frontend-app-learning/tree/legacy-mfe
     - https://github.com/overhangio/tutor
-    - https://github.com/overhangio/tutor-mfe
     - https://github.com/openedx/frontend-app-learning.git
     - https://github.com/nvm-sh/nvm
-    - https://github.com/openedx/frontend-build
-    - https://openedx.github.io/frontend-platform/
-    - https://github.com/openedx/frontend-plugin-framework
-    - https://openedx.atlassian.net/browse/TNL-8678
-    - https://twitter.com/openedx
+    - https://github.com/openedx/frontend-base/blob/main/docs/how_tos/migrate-frontend-app.md
+    - https://github.com/openedx/frontend-base/blob/main/docs/how_tos/i18n.rst
     - https://github.com/openedx/frontend-app-learning/issues
     - https://openedx.org/slack
     - https://openedx.org/community/connect
@@ -188,6 +176,14 @@ readme:
     - https://openedx.org/r/how-to-contribute
     - https://github.com/openedx/.github/blob/master/AI_POLICY.md
     - https://openedx.org/code-of-conduct/
+    - https://img.shields.io/badge/license-AGPL-informational
+    - https://github.com/openedx/frontend-app-learning/blob/master/LICENSE
+    - https://github.com/openedx/frontend-app-learning/actions/workflows/ci.yml/badge.svg
+    - https://github.com/openedx/frontend-app-learning/actions/workflows/ci.yml
+    - https://codecov.io/github/openedx/frontend-app-learning/coverage.svg?branch=master
+    - https://codecov.io/github/openedx/frontend-app-learning?branch=master
+    - https://img.shields.io/badge/%20%20%F0%9F%93%A6%F0%9F%9A%80-semantic--release-e10079.svg
+    - https://github.com/semantic-release/semantic-release
     irc-missing: true
     mailing-list-missing: true
     security: true
@@ -198,8 +194,8 @@ readthedocs_config:
 renovate:
     configured: true
     last_pr: '2026-10-21'
-    oldest_open_pr_date: '2023-03-01'
-    total_open_prs: 1
+    oldest_open_pr_date: null
+    total_open_prs: 0
 requires:
     django: false
     pytest: false

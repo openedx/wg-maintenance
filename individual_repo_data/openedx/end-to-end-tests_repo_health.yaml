@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-01
+TIMESTAMP: 2026-12-02
 dependabot:
     exists: true
     has_ecosystem:
@@ -63,43 +63,49 @@ exists:
     transifex_config: false
 git:
     absence_factor_365d: 1
-    commits_365d: 409
-    lockfile_age_days: 0
+    commits_365d: 412
+    lockfile_age_days: 1
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 13
-    build_details: '{"total_duration": "441 minutes 46 seconds", "checks": [{"name":
-        "Docker: main environment / default 4/4", "duration": "32 minutes 21 seconds"},
-        {"name": "Docker: main environment / default 2/4", "duration": "28 minutes
-        2 seconds"}, {"name": "Docker: main environment / default 3/4", "duration":
-        "26 minutes 19 seconds"}, {"name": "main aspects images", "duration": "23
-        minutes 42 seconds"}, {"name": "Docker: main environment / default 1/4", "duration":
-        "23 minutes 35 seconds"}, {"name": "Docker: main environment / aspects 1/1",
-        "duration": "21 minutes 38 seconds"}, {"name": "main stock images", "duration":
-        "18 minutes 30 seconds"}, {"name": "main lti images", "duration": "16 minutes
-        8 seconds"}, {"name": "Docker: main environment / lti 1/1", "duration": "10
-        minutes 11 seconds"}, {"name": "Docker: main environment / extended 1/1",
-        "duration": "10 minutes 4 seconds"}, {"name": "verawood aspects images", "duration":
-        "5 minutes 14 seconds"}, {"name": "Lint, types & unit tests", "duration":
-        "1 minutes 50 seconds"}, {"name": "Docker: main environment / plan", "duration":
-        "0 minutes 6 seconds"}, {"name": "Docker: last release (verawood) / plan",
-        "duration": "0 minutes 6 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels / add_label",
-        "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels / remove_label",
-        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
-        "duration": "-1 minutes 52 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "-1 minutes 52 seconds"}, {"name": "add_remove_labels / add_label",
-        "duration": "-1 minutes 49 seconds"}]}'
+    branch_count: 17
+    build_details: '{"total_duration": "299 minutes 54 seconds", "checks": [{"name":
+        "Docker: main environment / default 4/4", "duration": "30 minutes 48 seconds"},
+        {"name": "Docker: main environment / default 3/4", "duration": "26 minutes
+        17 seconds"}, {"name": "Docker: last release (verawood) / aspects 1/1", "duration":
+        "24 minutes 1 seconds"}, {"name": "main aspects images", "duration": "21 minutes
+        43 seconds"}, {"name": "Docker: main environment / default 2/4", "duration":
+        "20 minutes 28 seconds"}, {"name": "Docker: last release (verawood) / default
+        3/4", "duration": "20 minutes 22 seconds"}, {"name": "main stock images",
+        "duration": "20 minutes 6 seconds"}, {"name": "Docker: main environment /
+        default 1/4", "duration": "19 minutes 8 seconds"}, {"name": "Docker: last
+        release (verawood) / default 4/4", "duration": "17 minutes 11 seconds"}, {"name":
+        "Docker: main environment / aspects 1/1", "duration": "16 minutes 10 seconds"},
+        {"name": "Docker: main environment / extended 1/1", "duration": "12 minutes
+        17 seconds"}, {"name": "main lti images", "duration": "12 minutes 13 seconds"},
+        {"name": "verawood aspects images", "duration": "5 minutes 1 seconds"}, {"name":
+        "Docker: last release (verawood) / plan", "duration": "0 minutes 7 seconds"},
+        {"name": "self_assign_by_comment / add_assignee", "duration": "0 minutes 0
+        seconds"}, {"name": "add_remove_labels / remove_label", "duration": "-1 minutes
+        59 seconds"}, {"name": "self_assign_by_comment / add_assignee", "duration":
+        "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label", "duration":
+        "-1 minutes 59 seconds"}, {"name": "routeissue / add_label", "duration": "-1
+        minutes 59 seconds"}, {"name": "routeissue / add_and_notify", "duration":
+        "-1 minutes 54 seconds"}, {"name": "add_remove_labels / remove_label", "duration":
+        "-1 minutes 53 seconds"}, {"name": "add_remove_labels / add_label", "duration":
+        "-1 minutes 53 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "duration": "-1 minutes 52 seconds"}, {"name": "add_remove_labels / remove_label",
+        "duration": "-1 minutes 51 seconds"}, {"name": "add_remove_labels / add_label",
+        "duration": "-1 minutes 50 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 8
     created_at: 2026-06-18 19:35:55
     default_branch: main
     default_branch_ci_state: SUCCESS
     description: A repository of end-to-end Tests for the Open edX Platform
-    disk_usage_kb: 3832
-    first_timer_median_first_response_seconds: 28057
+    disk_usage_kb: 4028
+    first_timer_median_first_response_seconds: 56618
     first_timer_prs_90d: 9
     fork_count: 8
     good_first_issues_open: 0
@@ -110,19 +116,19 @@ github:
     is_fork: false
     is_locked: false
     is_private: false
-    issue_closure_ratio_90d: 0.2381
-    issues_open: 66
-    issues_opened_90d: 84
+    issue_closure_ratio_90d: 0.2133
+    issues_open: 67
+    issues_opened_90d: 75
     issues_stale_open_180d: 0
-    last_push: 2026-11-30 20:10:06
+    last_push: 2026-12-01 21:03:37
     license: Apache License 2.0
-    median_pr_response_seconds: 156745
-    median_pr_time_to_merge_seconds: 338700
-    oldest_open_pr_days: 91
-    pr_closure_ratio_90d: 0.89
+    median_pr_response_seconds: 150162
+    median_pr_time_to_merge_seconds: 335999
+    oldest_open_pr_days: 92
+    pr_closure_ratio_90d: 0.86
     pr_opened_90d: 100
-    prs_open: 12
-    pulls_count: 12
+    prs_open: 15
+    pulls_count: 15
     release_count_12mo: 0
 github_actions: true
 language_bytes:
