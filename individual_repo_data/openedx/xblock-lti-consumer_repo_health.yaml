@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-01
+TIMESTAMP: 2026-12-02
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,7 +61,7 @@ exists:
 git:
     absence_factor_365d: 1
     commits_365d: 45
-    lockfile_age_days: 5
+    lockfile_age_days: 6
 github:
     allows_merge_commit: true
     allows_rebase_merge: false
@@ -79,12 +79,12 @@ github:
         {"name": "run_tests / quality", "duration": "0 minutes 44 seconds"}, {"name":
         "publish_to_pypi", "duration": "0 minutes 26 seconds"}]}'
     code_of_conduct: Other
-    contributor_count_90d: 9
+    contributor_count_90d: 8
     created_at: 2015-11-09 15:21:44
     default_branch: master
     default_branch_ci_state: SUCCESS
     description: ''
-    disk_usage_kb: 3546
+    disk_usage_kb: 3560
     first_timer_median_first_response_seconds: 371169
     first_timer_prs_90d: 10
     fork_count: 99
@@ -96,16 +96,16 @@ github:
     is_fork: false
     is_locked: false
     is_private: false
-    issue_closure_ratio_90d: 0.0667
+    issue_closure_ratio_90d: 0.0345
     issues_open: 41
-    issues_opened_90d: 30
+    issues_opened_90d: 29
     issues_stale_open_180d: 10
-    last_push: 2026-11-30 22:00:25
+    last_push: 2026-12-01 15:23:12
     license: GNU AGPLv3
     median_issue_first_response_seconds: 414831
-    median_pr_response_seconds: 786620
+    median_pr_response_seconds: 820975
     median_pr_time_to_merge_seconds: 646287
-    oldest_open_pr_days: 257
+    oldest_open_pr_days: 258
     pr_closure_ratio_90d: 0.5283
     pr_opened_90d: 53
     prs_open: 33

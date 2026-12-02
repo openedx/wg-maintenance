@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-01
+TIMESTAMP: 2026-12-02
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,7 +61,7 @@ exists:
 git:
     absence_factor_365d: 1
     commits_365d: 6
-    lockfile_age_days: 0
+    lockfile_age_days: 1
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
@@ -98,8 +98,8 @@ github:
     last_push: 2026-11-30 14:48:01
     license: Apache License 2.0
     median_pr_response_seconds: 230742
-    median_pr_time_to_merge_seconds: 107432
-    oldest_open_pr_days: 95
+    median_pr_time_to_merge_seconds: 107331
+    oldest_open_pr_days: 96
     pr_closure_ratio_90d: 0.8966
     pr_opened_90d: 29
     prs_open: 4
