@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-02
+TIMESTAMP: 2026-12-03
 dependabot:
     exists: true
     has_ecosystem:
@@ -7,13 +7,13 @@ dependabot:
         pip: false
 dependabot_alerts: {}
 dependencies:
-    count: 16
+    count: 15
     github:
         count: 0
         list: ''
     js:
-        count: 2
-        list: '{"@edx/openedx-atlas": "^0.7.0", "react-helmet": "^6.1.0"}'
+        count: 1
+        list: '{"@edx/openedx-atlas": "^0.7.0"}'
     js.all:
         count: 0
         list: '{}'
@@ -65,32 +65,34 @@ exists:
     transifex_config: false
 git:
     absence_factor_365d: 1
-    commits_365d: 1
+    commits_365d: 2
     lockfile_age_days: 0
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 1
-    build_details: '{"total_duration": "488 minutes 26 seconds", "checks": [{"name":
-        "test", "duration": "0 minutes 51 seconds"}, {"name": "Release", "duration":
-        "0 minutes 33 seconds"}, {"name": "Dependabot", "duration": "0 minutes 32
-        seconds"}, {"name": "Dependabot", "duration": "0 minutes 24 seconds"}, {"name":
-        "version-check / version-check", "duration": "0 minutes 6 seconds"}, {"name":
-        "self_assign_by_comment / add_assignee", "duration": "0 minutes 0 seconds"},
-        {"name": "add_remove_labels / remove_label", "duration": "0 minutes 0 seconds"},
-        {"name": "add_remove_labels / add_label", "duration": "0 minutes 0 seconds"},
-        {"name": "self_assign_by_comment / add_assignee", "duration": "-1 minutes
-        54 seconds"}]}'
+    build_details: '{"total_duration": "444 minutes 5 seconds", "checks": [{"name":
+        "test", "duration": "0 minutes 56 seconds"}, {"name": "Release", "duration":
+        "0 minutes 36 seconds"}, {"name": "version-check / version-check", "duration":
+        "0 minutes 6 seconds"}, {"name": "add_remove_labels / add_label", "duration":
+        "0 minutes 0 seconds"}, {"name": "add_remove_labels / remove_label", "duration":
+        "0 minutes 0 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "duration": "-1 minutes 59 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
+        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
+        "duration": "-1 minutes 51 seconds"}, {"name": "add_remove_labels / add_label",
+        "duration": "-1 minutes 50 seconds"}, {"name": "add_remove_labels / remove_label",
+        "duration": "-1 minutes 49 seconds"}]}'
     code_of_conduct: Other
-    contributor_count_90d: 1
+    contributor_count_90d: 2
     created_at: 2026-12-01 18:01:41
     default_branch: main
     default_branch_ci_state: FAILURE
     description: Open edX frontend app for competency-based learning.
-    disk_usage_kb: 196
+    disk_usage_kb: 200
     first_timer_prs_90d: 1
-    fork_count: 1
+    fork_count: 3
     good_first_issues_open: 0
     has_issues: true
     has_wiki: false
@@ -102,11 +104,13 @@ github:
     issues_open: 0
     issues_opened_90d: 0
     issues_stale_open_180d: 0
-    last_push: 2026-12-01 18:01:53
+    last_push: 2026-12-02 14:01:54
     license: GNU AGPLv3
+    median_pr_response_seconds: 37459
+    median_pr_time_to_merge_seconds: 42806
     oldest_open_pr_days: 0
-    pr_closure_ratio_90d: 0.0
-    pr_opened_90d: 1
+    pr_closure_ratio_90d: 0.5
+    pr_opened_90d: 2
     prs_open: 1
     pulls_count: 1
     release_count_12mo: 0
@@ -114,7 +118,7 @@ github_actions: true
 language_bytes:
     css: 0
     dockerfile: 0
-    html: 256
+    html: 248
     javascript: 1118
     makefile: 1786
     python: 0
@@ -140,38 +144,42 @@ ownership:
 pinned_python_dependencies: 0
 readme:
     bad_links:
-    - 'http://apps.local.openedx.io: HTTPConnectionPool(host=''apps.local.openedx.io'',
-        port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host=''apps.local.openedx.io'',
-        port=80): Failed to establish a new connection: [Errno 111] Connection refused"))'
     - 'https://openedx.slack.com/: 403'
+    - 'https://openedx.slack.com/archives/C09A1BN1CSE: 403'
     - 'https://openedx.slack.com/archives/C04BM6YC7A6: 403'
-    - 'https://open-edx-backstage.herokuapp.com/catalog/default/component/frontend-template-application:
+    - 'https://open-edx-backstage.herokuapp.com/catalog/default/component/frontend-app-competencies:
         404'
     getting-help: true
     good_links:
+    - https://img.shields.io/github/license/openedx/frontend-app-competencies.svg
+    - https://github.com/openedx/frontend-app-competencies/blob/main/LICENSE
+    - https://img.shields.io/badge/Status-Experimental-orange
+    - https://github.com/openedx/frontend-app-competencies/actions/workflows/ci.yml/badge.svg
+    - https://github.com/openedx/frontend-app-competencies/actions/workflows/ci.yml
+    - https://codecov.io/github/openedx/frontend-app-competencies/coverage.svg?branch=main
+    - https://codecov.io/github/openedx/frontend-app-competencies?branch=main
     - https://github.com/openedx/frontend-base
-    - https://github.com/openedx/frontend-template-application/tree/legacy-mfe
     - https://github.com/overhangio/tutor
     - https://github.com/overhangio/tutor-mfe
-    - https://github.com/nvm-sh/nvm
-    - https://docs.npmjs.com/trusted-publishers
-    - https://docs.openedx.org/projects/openedx-proposals/en/latest/processes/oep-0055-proc-project-maintainers.html
-    - https://docs.openedx.org/projects/openedx-proposals/en/latest/processes/oep-0010/decisions/0002-frontend-stable-branches.html
+    - https://github.com/openedx/openedx-platform
+    - https://github.com/openedx/openedx-core
     - https://github.com/openedx/frontend-base/blob/main/docs/how_tos/migrate-frontend-app.md
+    - https://github.com/openedx/frontend-base/blob/main/docs/decisions/0017-bundled-app-config-defaults.rst
     - https://github.com/openedx/frontend-base/blob/main/docs/how_tos/i18n.rst
+    - https://docs.openedx.org/projects/openedx-proposals/en/latest/processes/oep-0010/decisions/0002-frontend-stable-branches.html
+    - https://github.com/openedx/frontend-base/blob/main/docs/decisions/0009-slot-naming-and-lifecycle.rst
+    - https://github.com/openedx/openedx-core/issues/730
+    - https://github.com/openedx/openedx-core/issues/736
+    - https://github.com/openedx/openedx-core/issues/742
+    - https://github.com/openedx/openedx-core/issues/745
+    - https://github.com/openedx/openedx-core/issues/749
+    - https://github.com/openedx/openedx-core/issues/753
     - https://discuss.openedx.org
-    - https://github.com/openedx/frontend-template-application/issues
+    - https://github.com/openedx/frontend-app-competencies/issues
     - https://openedx.org/slack
     - https://openedx.org/getting-help
     - https://openedx.org/r/how-to-contribute
     - https://openedx.org/code-of-conduct/
-    - https://img.shields.io/github/license/openedx/frontend-template-application.svg
-    - https://github.com/openedx/frontend-template-application/blob/main/LICENSE
-    - https://img.shields.io/badge/Status-Maintained-brightgreen
-    - https://github.com/openedx/frontend-template-application/actions/workflows/ci.yml/badge.svg
-    - https://github.com/openedx/frontend-template-application/actions/workflows/ci.yml
-    - https://codecov.io/github/openedx/frontend-template-application/coverage.svg?branch=main
-    - https://codecov.io/github/openedx/frontend-template-application?branch=main
     irc-missing: true
     mailing-list-missing: true
     security: true
