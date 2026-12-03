@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-02
+TIMESTAMP: 2026-12-03
 dependabot:
     exists: true
     has_ecosystem:
@@ -60,44 +60,43 @@ exists:
     transifex_config: false
 git:
     absence_factor_365d: 4
-    commits_365d: 151
-    lockfile_age_days: 1
+    commits_365d: 153
+    lockfile_age_days: 2
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 20
-    build_details: '{"total_duration": "1527 minutes 57 seconds", "checks": [{"name":
-        "run_tests / tests (ubuntu-latest, 3.12, django52, 8)", "duration": "6 minutes
-        38 seconds"}, {"name": "tests (ubuntu-latest, 3.12, django52, 8)", "duration":
-        "5 minutes 35 seconds"}, {"name": "run_tests / tests (ubuntu-latest, 3.12,
-        quality, 8)", "duration": "1 minutes 39 seconds"}, {"name": "release", "duration":
-        "1 minutes 30 seconds"}, {"name": "tests (ubuntu-latest, 3.12, quality, 8)",
-        "duration": "1 minutes 21 seconds"}, {"name": "tests (ubuntu-latest, 3.12,
-        docs, 8)", "duration": "1 minutes 13 seconds"}, {"name": "run_tests / tests
-        (ubuntu-latest, 3.12, package, 8)", "duration": "0 minutes 52 seconds"}, {"name":
-        "run_tests / tests (ubuntu-latest, 3.12, docs, 8)", "duration": "0 minutes
-        51 seconds"}, {"name": "tests (ubuntu-latest, 3.12, package, 8)", "duration":
-        "0 minutes 50 seconds"}, {"name": "publish_to_pypi", "duration": "0 minutes
-        0 seconds"}, {"name": "add_remove_labels / remove_label", "duration": "-1
-        minutes 59 seconds"}, {"name": "self_assign_by_comment / add_assignee", "duration":
-        "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label", "duration":
-        "-1 minutes 59 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+    branch_count: 21
+    build_details: '{"total_duration": "7 minutes 29 seconds", "checks": [{"name":
+        "run_tests / tests (ubuntu-latest, 3.12, django52, 8)", "duration": "5 minutes
+        10 seconds"}, {"name": "tests (ubuntu-latest, 3.12, django52, 8)", "duration":
+        "4 minutes 34 seconds"}, {"name": "release", "duration": "1 minutes 47 seconds"},
+        {"name": "run_tests / tests (ubuntu-latest, 3.12, quality, 8)", "duration":
+        "1 minutes 46 seconds"}, {"name": "tests (ubuntu-latest, 3.12, quality, 8)",
+        "duration": "1 minutes 36 seconds"}, {"name": "tests (ubuntu-latest, 3.12,
+        docs, 8)", "duration": "0 minutes 59 seconds"}, {"name": "run_tests / tests
+        (ubuntu-latest, 3.12, docs, 8)", "duration": "0 minutes 58 seconds"}, {"name":
+        "run_tests / tests (ubuntu-latest, 3.12, package, 8)", "duration": "0 minutes
+        53 seconds"}, {"name": "tests (ubuntu-latest, 3.12, package, 8)", "duration":
+        "0 minutes 45 seconds"}, {"name": "publish_to_pypi", "duration": "0 minutes
+        26 seconds"}, {"name": "add_remove_labels / add_label", "duration": "0 minutes
+        0 seconds"}, {"name": "self_assign_by_comment / add_assignee", "duration":
+        "0 minutes 0 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
+        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
         "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
         "duration": "-1 minutes 59 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
-        "duration": "-1 minutes 52 seconds"}, {"name": "add_remove_labels / remove_label",
-        "duration": "-1 minutes 49 seconds"}, {"name": "add_remove_labels / remove_label",
-        "duration": "-1 minutes 49 seconds"}]}'
+        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
+        "duration": "-1 minutes 53 seconds"}, {"name": "add_remove_labels / add_label",
+        "duration": "-1 minutes 50 seconds"}]}'
     code_of_conduct: Other
-    contributor_count_90d: 18
+    contributor_count_90d: 19
     created_at: 2021-12-12 17:41:35
     default_branch: main
     default_branch_ci_state: SUCCESS
     description: Foundational Django models and APIs for a teaching and learning platform.
-    disk_usage_kb: 4357
-    first_timer_median_first_response_seconds: 951658
-    first_timer_prs_90d: 6
+    disk_usage_kb: 4371
+    first_timer_prs_90d: 1
     fork_count: 37
     good_first_issues_open: 0
     has_issues: true
@@ -107,21 +106,21 @@ github:
     is_fork: false
     is_locked: false
     is_private: false
-    issue_closure_ratio_90d: 0.2879
-    issues_open: 193
-    issues_opened_90d: 66
+    issue_closure_ratio_90d: 0.3134
+    issues_open: 192
+    issues_opened_90d: 67
     issues_stale_open_180d: 0
-    last_push: 2026-11-30 14:47:22
+    last_push: 2026-12-02 22:41:52
     license: GNU AGPLv3
-    median_issue_first_response_seconds: 607091
-    median_pr_response_seconds: 160497
-    median_pr_time_to_merge_seconds: 256702
-    oldest_open_pr_days: 300
+    median_issue_first_response_seconds: 613544
+    median_pr_response_seconds: 169957
+    median_pr_time_to_merge_seconds: 264590
+    oldest_open_pr_days: 301
     pr_closure_ratio_90d: 0.78
     pr_opened_90d: 100
     prs_open: 30
     pulls_count: 30
-    release_count_12mo: 65
+    release_count_12mo: 67
 github_actions: true
 language_bytes:
     css: 0
@@ -129,7 +128,7 @@ language_bytes:
     html: 0
     javascript: 0
     makefile: 3037
-    python: 2794077
+    python: 2888103
     shell: 0
 makefile:
     pip-installed: false
