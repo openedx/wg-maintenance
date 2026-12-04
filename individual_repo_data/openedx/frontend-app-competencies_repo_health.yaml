@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-03
+TIMESTAMP: 2026-12-04
 dependabot:
     exists: true
     has_ecosystem:
@@ -66,7 +66,7 @@ exists:
 git:
     absence_factor_365d: 1
     commits_365d: 2
-    lockfile_age_days: 0
+    lockfile_age_days: 1
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
@@ -91,6 +91,7 @@ github:
     default_branch_ci_state: FAILURE
     description: Open edX frontend app for competency-based learning.
     disk_usage_kb: 200
+    first_timer_median_first_response_seconds: 96962
     first_timer_prs_90d: 1
     fork_count: 3
     good_first_issues_open: 0
@@ -106,9 +107,9 @@ github:
     issues_stale_open_180d: 0
     last_push: 2026-12-02 14:01:54
     license: GNU AGPLv3
-    median_pr_response_seconds: 37459
+    median_pr_response_seconds: 67210
     median_pr_time_to_merge_seconds: 42806
-    oldest_open_pr_days: 0
+    oldest_open_pr_days: 1
     pr_closure_ratio_90d: 0.5
     pr_opened_90d: 2
     prs_open: 1

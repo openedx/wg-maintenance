@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-03
+TIMESTAMP: 2026-12-04
 dependabot:
     exists: true
     has_ecosystem:
@@ -22,71 +22,69 @@ dependencies:
         list: ''
     pypi:
         count: 58
-        list: '["semantic-version==2.10.0", "pydantic==2.14.4", "meilisearch==0.43.0",
-            "django-waffle==5.0.0", "django-elasticsearch-dsl==7.4", "elasticsearch-dsl==7.4.1",
-            "edx-opaque-keys==5.0.0", "edx-django-utils==8.2.1", "typing-inspection==0.4.5",
-            "cryptography==50.0.2", "rpds-py==2026.9.1", "pymongo==4.20.2", "pyjwt[crypto]==2.15.1",
-            "python-dateutil==4.0.0", "camel-converter[pydantic]==6.0.2", "referencing==0.37.0",
-            "requests==2.34.2", "urllib3==1.26.20", "certifi==2026.11.20", "gunicorn==27.0.1",
-            "packaging==26.4", "tzdata==2026.6", "dnspython==2.9.2", "drf-jwt==1.19.2",
-            "edx-drf-extensions==10.11.0", "click==8.5.1", "charset-normalizer==3.5.3",
-            "edx-django-release-util==1.5.0", "elasticsearch==7.13.4", "path==17.1.1",
-            "idna==3.20", "pydantic-core==2.50.5", "pynacl==1.6.2", "jsonschema-specifications==2025.9.1",
-            "six==1.17.0", "jsonschema==4.26.0", "django-elasticsearch-dsl-drf==0.22.5",
-            "mysqlclient==2.3.2", "uritemplate==4.2.0", "cffi==2.1.1", "annotated-types==0.8.0",
-            "asgiref==3.13.0", "drf-spectacular==0.30.0", "setuptools==84.2.1", "stevedore==5.10.0",
-            "typing-extensions==4.16.0", "pyyaml==6.0.4", "attrs==26.1.0", "inflection==0.5.1",
-            "django-crum==0.7.9", "django-cors-headers==4.9.0", "path-py==12.5.0",
-            "djangorestframework==3.18.3", "psutil==7.2.2", "sqlparse==0.6.1", "django-nine==0.2.7",
-            "pycparser==3.12", "django==5.2.19"]'
+        list: '["django-crum==0.7.9", "camel-converter[pydantic]==6.0.2", "djangorestframework==3.18.3",
+            "edx-drf-extensions==10.11.0", "jsonschema-specifications==2025.9.1",
+            "python-dateutil==4.0.0", "pyyaml==6.0.4", "pyjwt[crypto]==2.15.1", "referencing==0.37.0",
+            "requests==2.34.2", "idna==3.20", "tzdata==2026.6", "annotated-types==0.8.0",
+            "sqlparse==0.6.1", "pymongo==4.20.2", "django-waffle==5.0.0", "path==17.1.1",
+            "django-nine==0.2.7", "django==5.2.19", "pydantic-core==2.50.5", "drf-jwt==1.19.2",
+            "pydantic==2.14.4", "edx-django-utils==8.2.1", "click==8.5.1", "typing-inspection==0.4.5",
+            "charset-normalizer==3.5.3", "inflection==0.5.1", "meilisearch==0.43.0",
+            "cryptography==50.0.2", "elasticsearch-dsl==7.4.1", "path-py==12.5.0",
+            "django-elasticsearch-dsl-drf==0.22.5", "psutil==7.2.2", "gunicorn==27.0.1",
+            "rpds-py==2026.9.1", "pynacl==1.6.2", "typing-extensions==4.16.0", "pycparser==3.12",
+            "edx-django-release-util==1.5.0", "mysqlclient==2.3.2", "urllib3==1.26.20",
+            "stevedore==5.10.0", "semantic-version==2.10.0", "uritemplate==4.2.0",
+            "attrs==26.1.0", "django-elasticsearch-dsl==7.4", "drf-spectacular==0.30.0",
+            "asgiref==3.13.0", "jsonschema==4.26.0", "setuptools==84.2.1", "certifi==2026.11.20",
+            "packaging==26.4", "elasticsearch==7.13.4", "cffi==2.1.1", "edx-opaque-keys==5.0.0",
+            "django-cors-headers==4.9.0", "six==1.17.0", "dnspython==2.9.2"]'
     pypi_all:
         count: 105
-        list: '["semantic-version==2.10.0", "pytest-cov==7.1.0", "more-itertools==11.2.1",
-            "typing-inspection==0.4.5", "edx-opaque-keys==5.0.0", "jinja2==3.1.6",
-            "tomlkit==0.15.3", "requests==2.34.2", "certifi==2026.11.20", "python-slugify==9.2.0",
-            "edx-lint==6.3.1", "path==17.1.1", "idna==3.20", "django-elasticsearch-dsl-drf==0.22.5",
-            "pep8==1.7.1", "pyproject-hooks==1.3.3", "stevedore==5.10.0", "dill==0.4.1",
-            "psutil==7.2.2", "path-py==12.5.0", "sqlparse==0.6.1", "chardet==7.7.0",
-            "pydantic==2.14.4", "elasticsearch-dsl==7.4.1", "click-log==0.4.0", "python-dateutil==4.0.0",
-            "pycodestyle==2.15.0", "charset-normalizer==3.5.3", "virtualenv==21.15.14",
-            "build==1.6.1", "jsonschema-specifications==2025.9.1", "isort==9.0.2",
-            "mysqlclient==2.3.2", "uritemplate==4.2.0", "cffi==2.1.1", "asgiref==3.13.0",
-            "code-annotations==3.1.0", "python-discovery==1.9.8", "inflection==0.5.1",
-            "factory-boy==3.3.3", "meilisearch==0.43.0", "django-elasticsearch-dsl==7.4",
-            "mccabe==0.7.0", "rpds-py==2026.9.1", "pyjwt[crypto]==2.15.1", "camel-converter[pydantic]==6.0.2",
-            "referencing==0.37.0", "pylint-celery==0.3", "packaging==26.4", "platformdirs==4.14.9",
-            "dnspython==2.9.2", "click==8.5.1", "edx-django-release-util==1.5.0",
-            "elasticsearch==7.13.4", "jsonschema==4.26.0", "cachetools==8.0.4", "drf-spectacular==0.30.0",
-            "pyproject-api==1.12.6", "setuptools==84.2.1", "typing-extensions==4.16.0",
-            "pyyaml==6.0.4", "faker==40.63.0", "attrs==26.1.0", "pip==26.2.2", "tox==4.67.17",
-            "pluggy==1.7.0", "pytest-django==4.14.0", "pynacl==1.6.2", "annotated-types==0.8.0",
-            "ddt==1.7.2", "django==5.2.19", "pylint-django==2.8.0", "pip-tools==7.7.0",
-            "pylint==4.1.5", "pytest==9.2.0", "filelock==4.3.2", "pylint-plugin-utils==0.9.0",
-            "django-waffle==5.0.0", "edx-django-utils==8.2.1", "cryptography==50.0.2",
-            "diff-cover==11.0.5", "pymongo==4.20.2", "colorama==0.4.6", "urllib3==1.26.20",
-            "iniconfig==2.3.1", "text-unidecode==1.3", "gunicorn==27.0.1", "tzdata==2026.6",
-            "drf-jwt==1.19.2", "edx-drf-extensions==10.11.0", "coverage[toml]==7.18.0",
-            "mypy-extensions==1.2.0", "markupsafe==3.0.4", "pydantic-core==2.50.5",
-            "tomli-w==1.2.0", "six==1.17.0", "wheel==0.48.0", "distlib==0.4.4", "pygments==2.21.0",
-            "django-crum==0.7.9", "django-cors-headers==4.9.0", "djangorestframework==3.18.3",
-            "django-nine==0.2.7", "pycparser==3.12", "astroid==4.3.4"]'
+        list: '["jsonschema-specifications==2025.9.1", "pytest==9.2.0", "pygments==2.21.0",
+            "pycodestyle==2.15.0", "ddt==1.7.2", "python-discovery==1.9.8", "path==17.1.1",
+            "django-nine==0.2.7", "coverage[toml]==7.18.0", "edx-django-utils==8.2.1",
+            "pluggy==1.7.0", "filelock==4.3.2", "dnspython==2.9.2", "django-elasticsearch-dsl-drf==0.22.5",
+            "rpds-py==2026.9.1", "gunicorn==27.0.1", "pynacl==1.6.2", "pip-tools==7.7.0",
+            "attrs==26.1.0", "django-elasticsearch-dsl==7.4", "drf-spectacular==0.30.0",
+            "pytest-cov==7.1.0", "pylint-celery==0.3", "elasticsearch==7.13.4", "tomli-w==1.2.0",
+            "django-cors-headers==4.9.0", "django-crum==0.7.9", "camel-converter[pydantic]==6.0.2",
+            "djangorestframework==3.18.3", "edx-lint==6.3.1", "pylint==4.1.5", "pyjwt[crypto]==2.15.1",
+            "pep8==1.7.1", "sqlparse==0.6.1", "markupsafe==3.0.4", "pydantic-core==2.50.5",
+            "diff-cover==11.0.5", "django==5.2.19", "click-log==0.4.0", "typing-extensions==4.16.0",
+            "build==1.6.1", "isort==9.0.2", "stevedore==5.10.0", "semantic-version==2.10.0",
+            "pip==26.2.2", "uritemplate==4.2.0", "asgiref==3.13.0", "mypy-extensions==1.2.0",
+            "edx-opaque-keys==5.0.0", "python-dateutil==4.0.0", "chardet==7.7.0",
+            "jinja2==3.1.6", "more-itertools==11.2.1", "idna==3.20", "tzdata==2026.6",
+            "iniconfig==2.3.1", "annotated-types==0.8.0", "cachetools==8.0.4", "pymongo==4.20.2",
+            "virtualenv==21.15.14", "click==8.5.1", "typing-inspection==0.4.5", "text-unidecode==1.3",
+            "cryptography==50.0.2", "elasticsearch-dsl==7.4.1", "psutil==7.2.2", "dill==0.4.1",
+            "edx-django-release-util==1.5.0", "mysqlclient==2.3.2", "python-slugify==9.2.0",
+            "jsonschema==4.26.0", "platformdirs==4.14.9", "packaging==26.4", "cffi==2.1.1",
+            "tomlkit==0.15.3", "tox==4.67.17", "six==1.17.0", "edx-drf-extensions==10.11.0",
+            "pytest-django==4.14.0", "pyyaml==6.0.4", "referencing==0.37.0", "requests==2.34.2",
+            "code-annotations==3.1.0", "django-waffle==5.0.0", "distlib==0.4.4", "drf-jwt==1.19.2",
+            "pydantic==2.14.4", "astroid==4.3.4", "pylint-django==2.8.0", "charset-normalizer==3.5.3",
+            "inflection==0.5.1", "meilisearch==0.43.0", "pycparser==3.12", "pylint-plugin-utils==0.9.0",
+            "pyproject-hooks==1.3.3", "urllib3==1.26.20", "mccabe==0.7.0", "pyproject-api==1.12.6",
+            "wheel==0.48.0", "colorama==0.4.6", "faker==40.63.0", "setuptools==84.2.1",
+            "certifi==2026.11.20", "factory-boy==3.3.3", "path-py==12.5.0"]'
 django_packages:
     django_42:
         count: 11
-        list: '["edx-django-release-util", "edx-django-utils", "django-cors-headers",
-            "edx-drf-extensions", "django-waffle", "code-annotations", "djangorestframework",
-            "factory-boy", "pylint-django", "edx-opaque-keys", "pytest-django"]'
+        list: '["code-annotations", "django-waffle", "pylint-django", "edx-drf-extensions",
+            "edx-django-utils", "factory-boy", "pytest-django", "django-cors-headers",
+            "edx-django-release-util", "edx-opaque-keys", "djangorestframework"]'
     total:
         count: 16
-        list: '["edx-django-release-util", "edx-django-utils", "django-cors-headers",
-            "django-elasticsearch-dsl-drf", "django-nine", "django-elasticsearch-dsl",
-            "django-crum", "edx-drf-extensions", "django-waffle", "code-annotations",
-            "djangorestframework", "factory-boy", "pylint-django", "edx-opaque-keys",
-            "pytest-django", "drf-jwt"]'
+        list: '["code-annotations", "django-waffle", "pylint-django", "edx-drf-extensions",
+            "edx-django-utils", "drf-jwt", "factory-boy", "django-elasticsearch-dsl-drf",
+            "django-crum", "pytest-django", "django-cors-headers", "edx-django-release-util",
+            "django-elasticsearch-dsl", "django-nine", "edx-opaque-keys", "djangorestframework"]'
     upgraded:
         count: 7
-        list: '["edx-django-release-util", "edx-django-utils", "django-cors-headers",
-            "edx-drf-extensions", "django-waffle", "code-annotations", "edx-opaque-keys"]'
+        list: '["code-annotations", "django-waffle", "edx-drf-extensions", "edx-django-utils",
+            "django-cors-headers", "edx-django-release-util", "edx-opaque-keys"]'
 docs:
     build_badge: false
     python_version: null
@@ -112,7 +110,7 @@ exists:
 git:
     absence_factor_365d: 2
     commits_365d: 3
-    lockfile_age_days: 2
+    lockfile_age_days: 3
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
@@ -158,7 +156,7 @@ github:
     license: GNU AGPLv3
     median_pr_response_seconds: 337557
     median_pr_time_to_merge_seconds: 21670
-    oldest_open_pr_days: 785
+    oldest_open_pr_days: 786
     pr_closure_ratio_90d: 0.9057
     pr_opened_90d: 53
     prs_open: 6

@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-03
+TIMESTAMP: 2026-12-04
 dependabot:
     exists: true
     has_ecosystem:
@@ -60,29 +60,28 @@ exists:
     transifex_config: false
 git:
     absence_factor_365d: 2
-    commits_365d: 126
-    lockfile_age_days: 2
+    commits_365d: 127
+    lockfile_age_days: 3
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 26
-    build_details: '{"total_duration": "131 minutes 29 seconds", "checks": [{"name":
-        "run_tests / tests (ubuntu-latest, 3.12, django52)", "duration": "4 minutes
-        14 seconds"}, {"name": "release", "duration": "1 minutes 36 seconds"}, {"name":
+    build_details: '{"total_duration": "135 minutes 21 seconds", "checks": [{"name":
+        "run_tests / tests (ubuntu-latest, 3.12, django52)", "duration": "3 minutes
+        42 seconds"}, {"name": "copilot-pull-request-reviewer", "duration": "2 minutes
+        41 seconds"}, {"name": "copilot-pull-request-reviewer", "duration": "1 minutes
+        30 seconds"}, {"name": "release", "duration": "1 minutes 18 seconds"}, {"name":
         "run_tests / tests (ubuntu-latest, 3.12, quality)", "duration": "0 minutes
-        40 seconds"}, {"name": "run_tests / tests (ubuntu-latest, 3.12, docs)", "duration":
-        "0 minutes 39 seconds"}, {"name": "publish_to_pypi", "duration": "0 minutes
-        20 seconds"}, {"name": "run_tests / tests (ubuntu-latest, 3.12, pii_check)",
-        "duration": "0 minutes 19 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "0 minutes 0 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels / remove_label",
-        "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels / remove_label",
-        "duration": "-1 minutes 59 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
-        "duration": "-1 minutes 54 seconds"}, {"name": "add_remove_labels / add_label",
-        "duration": "-1 minutes 54 seconds"}, {"name": "add_remove_labels / add_label",
-        "duration": "-1 minutes 51 seconds"}, {"name": "add_remove_labels / add_label",
+        50 seconds"}, {"name": "run_tests / tests (ubuntu-latest, 3.12, docs)", "duration":
+        "0 minutes 40 seconds"}, {"name": "run_tests / tests (ubuntu-latest, 3.12,
+        pii_check)", "duration": "0 minutes 19 seconds"}, {"name": "self_assign_by_comment
+        / add_assignee", "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels
+        / remove_label", "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels
+        / remove_label", "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels
+        / add_label", "duration": "0 minutes 0 seconds"}, {"name": "self_assign_by_comment
+        / add_assignee", "duration": "0 minutes 0 seconds"}, {"name": "publish_to_pypi",
+        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
         "duration": "-1 minutes 51 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 14
@@ -92,7 +91,7 @@ github:
     description: Specifications for the authorization model, policy data structures,
         and enforcement APIs that define how access control is evaluated and managed
         across the Open edX ecosystem.
-    disk_usage_kb: 2358
+    disk_usage_kb: 2360
     first_timer_prs_90d: 0
     fork_count: 10
     good_first_issues_open: 0
@@ -103,20 +102,20 @@ github:
     is_fork: false
     is_locked: false
     is_private: false
-    issue_closure_ratio_90d: 0.48
-    issues_open: 97
+    issue_closure_ratio_90d: 0.52
+    issues_open: 94
     issues_opened_90d: 100
     issues_stale_open_180d: 0
-    last_push: 2026-12-02 22:36:46
+    last_push: 2026-12-03 21:13:16
     license: GNU AGPLv3
     median_issue_first_response_seconds: 1981337
-    median_pr_response_seconds: 184998
-    median_pr_time_to_merge_seconds: 531562
-    oldest_open_pr_days: 440
-    pr_closure_ratio_90d: 0.9381
-    pr_opened_90d: 97
-    prs_open: 7
-    pulls_count: 7
+    median_pr_response_seconds: 182782
+    median_pr_time_to_merge_seconds: 531510
+    oldest_open_pr_days: 441
+    pr_closure_ratio_90d: 0.92
+    pr_opened_90d: 100
+    prs_open: 9
+    pulls_count: 9
     release_count_12mo: 75
 github_actions: true
 language_bytes:
@@ -125,7 +124,7 @@ language_bytes:
     html: 873
     javascript: 0
     makefile: 5578
-    python: 2116837
+    python: 2116899
     shell: 0
 makefile:
     pip-installed: false

@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-03
+TIMESTAMP: 2026-12-04
 dependabot:
     exists: true
     has_ecosystem:
@@ -72,21 +72,23 @@ exists:
     transifex_config: false
 git:
     absence_factor_365d: 1
-    commits_365d: 101
-    lockfile_age_days: 0
+    commits_365d: 102
+    lockfile_age_days: 1
 github:
     allows_merge_commit: false
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 73
-    build_details: '{"total_duration": "301 minutes 41 seconds", "checks": [{"name":
-        "tests", "duration": "3 minutes 37 seconds"}, {"name": "Release", "duration":
-        "1 minutes 28 seconds"}, {"name": "Dependabot", "duration": "0 minutes 44
-        seconds"}, {"name": "Dependabot", "duration": "0 minutes 41 seconds"}, {"name":
-        "version-check / version-check", "duration": "0 minutes 14 seconds"}, {"name":
-        "self_assign_by_comment / add_assignee", "duration": "-1 minutes 59 seconds"},
-        {"name": "add_remove_labels / remove_label", "duration": "-1 minutes 59 seconds"},
-        {"name": "add_remove_labels / add_label", "duration": "-1 minutes 50 seconds"}]}'
+    build_details: '{"total_duration": "15 minutes 21 seconds", "checks": [{"name":
+        "tests", "duration": "2 minutes 6 seconds"}, {"name": "Release", "duration":
+        "0 minutes 32 seconds"}, {"name": "version-check / version-check", "duration":
+        "0 minutes 8 seconds"}, {"name": "add_remove_labels / add_label", "duration":
+        "0 minutes 0 seconds"}, {"name": "add_remove_labels / remove_label", "duration":
+        "0 minutes 0 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "duration": "0 minutes 0 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
+        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
+        "duration": "-1 minutes 53 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 10
     created_at: 2019-04-30 20:28:43
@@ -94,7 +96,7 @@ github:
     default_branch_ci_state: SUCCESS
     description: Front-end for the Open edX course experience, implemented using React
         and Paragon.
-    disk_usage_kb: 23173
+    disk_usage_kb: 23175
     first_timer_median_first_response_seconds: 720410
     first_timer_prs_90d: 12
     fork_count: 341
@@ -110,12 +112,12 @@ github:
     issues_open: 73
     issues_opened_90d: 88
     issues_stale_open_180d: 0
-    last_push: 2026-12-03 01:43:29
+    last_push: 2026-12-03 15:05:00
     license: GNU AGPLv3
     median_issue_first_response_seconds: 3754812
-    median_pr_response_seconds: 347531
-    median_pr_time_to_merge_seconds: 73652
-    oldest_open_pr_days: 1331
+    median_pr_response_seconds: 345028
+    median_pr_time_to_merge_seconds: 65209
+    oldest_open_pr_days: 1332
     pr_closure_ratio_90d: 0.8
     pr_opened_90d: 100
     prs_open: 44
@@ -126,7 +128,7 @@ language_bytes:
     css: 0
     dockerfile: 0
     html: 261
-    javascript: 1129337
+    javascript: 1129470
     makefile: 1786
     python: 0
     shell: 0
