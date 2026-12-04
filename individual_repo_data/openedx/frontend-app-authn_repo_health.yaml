@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-03
+TIMESTAMP: 2026-12-04
 dependabot:
     exists: true
     has_ecosystem:
@@ -72,7 +72,7 @@ exists:
 git:
     absence_factor_365d: 1
     commits_365d: 80
-    lockfile_age_days: 42
+    lockfile_age_days: 43
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
@@ -113,7 +113,7 @@ github:
     license: GNU AGPLv3
     median_pr_response_seconds: 1438475
     median_pr_time_to_merge_seconds: 196076
-    oldest_open_pr_days: 1660
+    oldest_open_pr_days: 1661
     pr_closure_ratio_90d: 0.6667
     pr_opened_90d: 6
     prs_open: 9
@@ -153,7 +153,7 @@ readme:
         port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host=''apps.local.openedx.io'',
         port=80): Failed to establish a new connection: [Errno 111] Connection refused"))'
     - 'https://openedx.slack.com/: 403'
-    - 'https://openedx.slack.com/archives/C04BM6YC7A6: 429'
+    - 'https://openedx.slack.com/archives/C04BM6YC7A6: 403'
     getting-help: true
     good_links:
     - https://github.com/openedx/frontend-base

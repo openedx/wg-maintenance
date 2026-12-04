@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-03
+TIMESTAMP: 2026-12-04
 dependabot:
     exists: true
     has_ecosystem:
@@ -67,30 +67,31 @@ exists:
     transifex_config: false
 git:
     absence_factor_365d: 2
-    commits_365d: 81
-    lockfile_age_days: 1
+    commits_365d: 82
+    lockfile_age_days: 2
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 23
-    build_details: '{"total_duration": "292 minutes 59 seconds", "checks": [{"name":
-        "test", "duration": "1 minutes 58 seconds"}, {"name": "Release", "duration":
-        "0 minutes 39 seconds"}, {"name": "version-check / version-check", "duration":
-        "0 minutes 3 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels / remove_label",
-        "duration": "0 minutes 0 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels / remove_label",
-        "duration": "-1 minutes 53 seconds"}, {"name": "add_remove_labels / add_label",
-        "duration": "-1 minutes 52 seconds"}, {"name": "add_remove_labels / add_label",
-        "duration": "-1 minutes 51 seconds"}]}'
+    branch_count: 22
+    build_details: '{"total_duration": "389 minutes 21 seconds", "checks": [{"name":
+        "test", "duration": "1 minutes 53 seconds"}, {"name": "Release", "duration":
+        "1 minutes 18 seconds"}, {"name": "version-check / version-check", "duration":
+        "0 minutes 11 seconds"}, {"name": "routeissue / add_and_notify", "duration":
+        "0 minutes 0 seconds"}, {"name": "routeissue / add_label", "duration": "0
+        minutes 0 seconds"}, {"name": "add_remove_labels / remove_label", "duration":
+        "0 minutes 0 seconds"}, {"name": "add_remove_labels / add_label", "duration":
+        "0 minutes 0 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
+        "duration": "-1 minutes 54 seconds"}, {"name": "add_remove_labels / remove_label",
+        "duration": "-1 minutes 50 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 10
     created_at: 2025-09-23 11:32:49
     default_branch: master
-    default_branch_ci_state: SUCCESS
+    default_branch_ci_state: FAILURE
     description: Administrator console for the Open edX application
-    disk_usage_kb: 1463
+    disk_usage_kb: 1477
     first_timer_prs_90d: 0
     fork_count: 13
     good_first_issues_open: 0
@@ -101,21 +102,21 @@ github:
     is_fork: false
     is_locked: false
     is_private: false
-    issue_closure_ratio_90d: 0.5556
-    issues_open: 12
-    issues_opened_90d: 18
+    issue_closure_ratio_90d: 0.5263
+    issues_open: 13
+    issues_opened_90d: 19
     issues_stale_open_180d: 3
-    last_push: 2026-12-02 22:16:04
+    last_push: 2026-12-03 22:41:02
     license: GNU AGPLv3
     median_issue_first_response_seconds: 926308
     median_pr_response_seconds: 224435
-    median_pr_time_to_merge_seconds: 405214
-    oldest_open_pr_days: 247
-    pr_closure_ratio_90d: 0.7273
+    median_pr_time_to_merge_seconds: 426155
+    oldest_open_pr_days: 248
+    pr_closure_ratio_90d: 0.7424
     pr_opened_90d: 66
-    prs_open: 19
-    pulls_count: 19
-    release_count_12mo: 24
+    prs_open: 18
+    pulls_count: 18
+    release_count_12mo: 25
 github_actions: true
 language_bytes:
     css: 0

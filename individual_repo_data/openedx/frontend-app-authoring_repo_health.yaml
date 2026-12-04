@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-03
+TIMESTAMP: 2026-12-04
 dependabot:
     exists: true
     has_ecosystem:
@@ -101,7 +101,7 @@ exists:
 git:
     absence_factor_365d: 7
     commits_365d: 250
-    lockfile_age_days: 0
+    lockfile_age_days: 1
 github:
     allows_merge_commit: false
     allows_rebase_merge: true
@@ -135,16 +135,16 @@ github:
     is_fork: false
     is_locked: false
     is_private: false
-    issue_closure_ratio_90d: 0.1071
-    issues_open: 273
-    issues_opened_90d: 28
+    issue_closure_ratio_90d: 0.0968
+    issues_open: 276
+    issues_opened_90d: 31
     issues_stale_open_180d: 23
     last_push: 2026-12-03 02:32:04
     license: GNU AGPLv3
     median_issue_first_response_seconds: 137762
     median_pr_response_seconds: 96884
     median_pr_time_to_merge_seconds: 249821
-    oldest_open_pr_days: 949
+    oldest_open_pr_days: 950
     pr_closure_ratio_90d: 0.71
     pr_opened_90d: 100
     prs_open: 48
