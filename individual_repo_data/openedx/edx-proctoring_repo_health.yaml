@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-04
+TIMESTAMP: 2026-12-05
 dependabot:
     exists: true
     has_ecosystem:
@@ -67,12 +67,12 @@ exists:
 git:
     absence_factor_365d: 2
     commits_365d: 26
-    lockfile_age_days: 30
+    lockfile_age_days: 31
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 46
+    branch_count: 47
     build_details: '{"total_duration": "8 minutes 48 seconds", "checks": [{"name":
         "release", "duration": "1 minutes 29 seconds"}, {"name": "Dependabot", "duration":
         "1 minutes 6 seconds"}, {"name": "Dependabot", "duration": "0 minutes 58 seconds"},
@@ -96,7 +96,7 @@ github:
     default_branch: master
     default_branch_ci_state: SUCCESS
     description: ''
-    disk_usage_kb: 13404
+    disk_usage_kb: 13536
     first_timer_prs_90d: 1
     fork_count: 97
     good_first_issues_open: 0
@@ -111,15 +111,15 @@ github:
     issues_open: 9
     issues_opened_90d: 1
     issues_stale_open_180d: 8
-    last_push: 2026-12-01 15:24:20
+    last_push: 2026-12-04 10:29:26
     license: GNU AGPLv3
     median_pr_response_seconds: 174243
     median_pr_time_to_merge_seconds: 307627
-    oldest_open_pr_days: 1851
-    pr_closure_ratio_90d: 0.7
-    pr_opened_90d: 40
-    prs_open: 16
-    pulls_count: 16
+    oldest_open_pr_days: 1852
+    pr_closure_ratio_90d: 0.6829
+    pr_opened_90d: 41
+    prs_open: 17
+    pulls_count: 17
     release_count_12mo: 10
 github_actions: true
 language_bytes:

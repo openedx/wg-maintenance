@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-04
+TIMESTAMP: 2026-12-05
 dependabot:
     exists: true
     has_ecosystem:
@@ -7,7 +7,7 @@ dependabot:
         pip: false
 dependabot_alerts: {}
 dependencies:
-    count: 21
+    count: 18
     github:
         count: 0
         list: ''
@@ -18,15 +18,15 @@ dependencies:
         count: 0
         list: '{}'
     js.dev:
-        count: 19
+        count: 16
         list: '{"@edx/browserslist-config": "^1.1.1", "@edx/eslint-config": "^4.3.0",
-            "@edx/typescript-config": "^1.1.0", "@openedx/frontend-build": "14.6.16",
+            "@edx/typescript-config": "^1.1.0", "@openedx/frontend-build": "14.6.17",
             "@testing-library/jest-dom": "^6.6.3", "@testing-library/react": "^16.0.0",
             "@testing-library/user-event": "^14.6.1", "eslint": "^8.57.1", "eslint-config-airbnb":
             "^19.0.4", "eslint-plugin-import": "^2.31.0", "eslint-plugin-jsx-a11y":
             "^6.10.2", "eslint-plugin-react": "^7.37.5", "eslint-plugin-react-hooks":
-            "^4.6.2", "glob": "13.0.6", "husky": "9.1.7", "jest": "30.3.0", "react-test-renderer":
-            "^18.3.1", "ts-jest": "^29.4.0", "typescript": "^4.9.5"}'
+            "^4.6.2", "husky": "9.1.7", "react-test-renderer": "^18.3.1", "typescript":
+            "^4.9.5"}'
     pypi:
         count: 0
         list: ''
@@ -67,28 +67,21 @@ exists:
     transifex_config: false
 git:
     absence_factor_365d: 1
-    commits_365d: 12
-    lockfile_age_days: 4
+    commits_365d: 13
+    lockfile_age_days: 0
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 8
-    build_details: '{"total_duration": "2640 minutes 32 seconds", "checks": [{"name":
-        "Dependabot", "duration": "1 minutes 15 seconds"}, {"name": "Dependabot",
-        "duration": "0 minutes 38 seconds"}, {"name": "Dependabot", "duration": "0
-        minutes 33 seconds"}, {"name": "Dependabot", "duration": "0 minutes 31 seconds"},
-        {"name": "Dependabot", "duration": "0 minutes 23 seconds"}, {"name": "self_assign_by_comment
-        / add_assignee", "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels
-        / add_label", "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels
-        / remove_label", "duration": "-1 minutes 59 seconds"}, {"name": "self_assign_by_comment
-        / add_assignee", "duration": "-1 minutes 54 seconds"}]}'
+    branch_count: 7
+    build_details: '{"total_duration": "0 minutes 36 seconds", "checks": [{"name":
+        "Dependabot", "duration": "0 minutes 36 seconds"}]}'
     code_of_conduct: Other
-    contributor_count_90d: 3
+    contributor_count_90d: 4
     created_at: 2025-03-21 15:08:32
     default_branch: main
     description: Frontend plugins for Aspects
-    disk_usage_kb: 2016
+    disk_usage_kb: 1746
     first_timer_median_first_response_seconds: 751796
     first_timer_prs_90d: 1
     fork_count: 6
@@ -104,15 +97,15 @@ github:
     issues_open: 2
     issues_opened_90d: 1
     issues_stale_open_180d: 0
-    last_push: 2026-12-02 21:16:03
+    last_push: 2026-12-04 19:55:28
     license: GNU AGPLv3
     median_pr_response_seconds: 377672
-    median_pr_time_to_merge_seconds: 296
-    oldest_open_pr_days: 45
-    pr_closure_ratio_90d: 0.8718
+    median_pr_time_to_merge_seconds: 448
+    oldest_open_pr_days: 46
+    pr_closure_ratio_90d: 0.8974
     pr_opened_90d: 39
-    prs_open: 5
-    pulls_count: 5
+    prs_open: 4
+    pulls_count: 4
     release_count_12mo: 3
 github_actions: true
 language_bytes:
