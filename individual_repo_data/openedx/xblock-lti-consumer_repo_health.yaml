@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-05
+TIMESTAMP: 2026-12-06
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,7 +61,7 @@ exists:
 git:
     absence_factor_365d: 1
     commits_365d: 45
-    lockfile_age_days: 9
+    lockfile_age_days: 10
 github:
     allows_merge_commit: true
     allows_rebase_merge: false
@@ -105,7 +105,7 @@ github:
     median_issue_first_response_seconds: 850481
     median_pr_response_seconds: 820975
     median_pr_time_to_merge_seconds: 646287
-    oldest_open_pr_days: 261
+    oldest_open_pr_days: 262
     pr_closure_ratio_90d: 0.5185
     pr_opened_90d: 54
     prs_open: 34
@@ -141,6 +141,7 @@ ownership:
 pinned_python_dependencies: 0
 readme:
     bad_links:
+    - 'https://lti-ri.imsglobal.org/lti/tools/: 502'
     - 'https://openedx.slack.com/: 403'
     getting-help: true
     good_links:
@@ -151,7 +152,6 @@ readme:
     - https://docs.openedx.org/en/latest/educators/how-tos/course_development/exercise_tools/set_up_lti_1_1_component.html
     - https://saltire.lti.app/tool
     - https://saltire.lti.app/tool?norefresh
-    - https://lti-ri.imsglobal.org/lti/tools/
     - https://lti-ri.imsglobal.org/lti/tools
     - https://lti-ri.imsglobal.org/keygen/index
     - https://docs.openedx.org/en/latest/educators/how-tos/course_development/exercise_tools/set_up_lti_1_3_component.html

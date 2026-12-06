@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-05
+TIMESTAMP: 2026-12-06
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,21 +61,22 @@ exists:
 git:
     absence_factor_365d: 1
     commits_365d: 6
-    lockfile_age_days: 29
+    lockfile_age_days: 30
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 23
-    build_details: '{"total_duration": "5500 minutes 16 seconds", "checks": [{"name":
+    build_details: '{"total_duration": "7225 minutes 52 seconds", "checks": [{"name":
         "release", "duration": "1 minutes 27 seconds"}, {"name": "Dependabot", "duration":
         "1 minutes 6 seconds"}, {"name": "Dependabot", "duration": "1 minutes 2 seconds"},
         {"name": "Dependabot", "duration": "1 minutes 0 seconds"}, {"name": "Dependabot",
-        "duration": "0 minutes 59 seconds"}, {"name": "Dependabot", "duration": "0
-        minutes 55 seconds"}, {"name": "Dependabot", "duration": "0 minutes 55 seconds"},
-        {"name": "Dependabot", "duration": "0 minutes 54 seconds"}, {"name": "run_ci
-        / Tests (ubuntu-latest, 3.12, docs)", "duration": "0 minutes 24 seconds"},
-        {"name": "run_ci / Tests (ubuntu-latest, 3.12, django52-celery53-drflatest)",
+        "duration": "0 minutes 59 seconds"}, {"name": "call-upgrade-python-requirements-workflow
+        / upgrade_requirements", "duration": "0 minutes 57 seconds"}, {"name": "Dependabot",
+        "duration": "0 minutes 55 seconds"}, {"name": "Dependabot", "duration": "0
+        minutes 55 seconds"}, {"name": "Dependabot", "duration": "0 minutes 54 seconds"},
+        {"name": "run_ci / Tests (ubuntu-latest, 3.12, docs)", "duration": "0 minutes
+        24 seconds"}, {"name": "run_ci / Tests (ubuntu-latest, 3.12, django52-celery53-drflatest)",
         "duration": "0 minutes 22 seconds"}, {"name": "run_ci / Tests (ubuntu-latest,
         3.12, quality)", "duration": "0 minutes 19 seconds"}, {"name": "run_ci / Tests
         (ubuntu-latest, 3.12, pii_check)", "duration": "0 minutes 16 seconds"}, {"name":
@@ -86,7 +87,7 @@ github:
     default_branch: master
     default_branch_ci_state: SUCCESS
     description: Generic CSV Processor
-    disk_usage_kb: 1609
+    disk_usage_kb: 1612
     first_timer_prs_90d: 0
     fork_count: 11
     good_first_issues_open: 0
@@ -100,13 +101,13 @@ github:
     issues_open: 0
     issues_opened_90d: 0
     issues_stale_open_180d: 0
-    last_push: 2026-12-04 10:31:19
+    last_push: 2026-12-05 15:16:40
     license: Apache License 2.0
     median_pr_response_seconds: 519555
     median_pr_time_to_merge_seconds: 398494
-    oldest_open_pr_days: 60
-    pr_closure_ratio_90d: 0.4583
-    pr_opened_90d: 24
+    oldest_open_pr_days: 61
+    pr_closure_ratio_90d: 0.48
+    pr_opened_90d: 25
     prs_open: 13
     pulls_count: 13
     release_count_12mo: 2
