@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-05
+TIMESTAMP: 2026-12-06
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,12 +61,12 @@ exists:
 git:
     absence_factor_365d: 2
     commits_365d: 8
-    lockfile_age_days: 16
+    lockfile_age_days: 17
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 10
+    branch_count: 11
     build_details: '{"total_duration": "5051 minutes 31 seconds", "checks": [{"name":
         "release", "duration": "1 minutes 33 seconds"}, {"name": "call-upgrade-python-requirements-workflow
         / upgrade_requirements", "duration": "0 minutes 53 seconds"}, {"name": "Dependabot",
@@ -93,7 +93,7 @@ github:
     default_branch: master
     default_branch_ci_state: SUCCESS
     description: Library and utilities for feature toggles
-    disk_usage_kb: 1233
+    disk_usage_kb: 1236
     first_timer_prs_90d: 0
     fork_count: 17
     good_first_issues_open: 1
@@ -107,15 +107,15 @@ github:
     issues_open: 12
     issues_opened_90d: 0
     issues_stale_open_180d: 12
-    last_push: 2026-12-04 10:17:17
+    last_push: 2026-12-05 08:51:39
     license: GNU AGPLv3
     median_pr_response_seconds: 80920
     median_pr_time_to_merge_seconds: 107020
-    oldest_open_pr_days: 1
-    pr_closure_ratio_90d: 0.8947
-    pr_opened_90d: 19
-    prs_open: 2
-    pulls_count: 2
+    oldest_open_pr_days: 2
+    pr_closure_ratio_90d: 0.85
+    pr_opened_90d: 20
+    prs_open: 3
+    pulls_count: 3
     release_count_12mo: 4
 github_actions: true
 language_bytes:
