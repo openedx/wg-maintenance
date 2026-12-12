@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-06
+TIMESTAMP: 2026-12-12
 dependabot:
     exists: true
     has_ecosystem:
@@ -7,14 +7,10 @@ dependabot:
         pip: false
 dependabot_alerts: {}
 dependencies:
-    count: 90
+    count: 0
     github:
-        count: 1
-        list: '["github-py @ git+https://github.com/ShineyDev/github.py.git@8e3514010eb35a91e012f2935f48138b3c35cef6",
-            "github-py @ git+https://github.com/ShineyDev/github.py.git@8e3514010eb35a91e012f2935f48138b3c35cef6",
-            "github-py @ git+https://github.com/ShineyDev/github.py.git@8e3514010eb35a91e012f2935f48138b3c35cef6",
-            "github-py @ git+https://github.com/ShineyDev/github.py.git@8e3514010eb35a91e012f2935f48138b3c35cef6",
-            "github-py @ git+https://github.com/ShineyDev/github.py.git@8e3514010eb35a91e012f2935f48138b3c35cef6"]'
+        count: 0
+        list: ''
     js:
         count: 0
         list: ''
@@ -25,49 +21,21 @@ dependencies:
         count: 0
         list: ''
     pypi:
-        count: 21
-        list: '["iniconfig==2.3.1", "propcache==0.5.4", "pygments==2.21.0", "idna==3.20",
-            "pytest-asyncio==1.4.1.post1", "pytest-aiohttp==1.1.1", "pytest==9.2.0",
-            "typing-extensions==4.16.0", "smmap==5.0.3", "yarl==1.25.1", "frozenlist==1.8.0",
-            "gitdb==4.0.12", "multidict==7.2.1", "aiohappyeyeballs==2.7.1", "gitpython==3.2.1",
-            "pyyaml==6.0.3", "aiosignal==1.4.0", "packaging==26.3", "attrs==26.1.0",
-            "aiohttp==3.14.5", "pluggy==1.7.0"]'
+        count: 0
+        list: ''
     pypi_all:
-        count: 89
-        list: '["alabaster==1.0.0", "pydocstyle==6.3.0", "propcache==0.5.4", "babel==2.18.0",
-            "snowballstemmer==3.1.1", "pycodestyle==2.15.0", "pytest-asyncio==1.4.1.post1",
-            "pytest==9.2.0", "click-log==0.4.0", "pyproject-hooks==1.3.3", "sphinxcontrib-applehelp==2.0.0",
-            "python-discovery==1.9.5", "roman-numerals==4.1.0", "tomlkit==0.15.2",
-            "urllib3==2.8.0", "pylint==4.1.3", "click==8.5.1", "wheel==0.48.0", "mccabe==0.7.0",
-            "aiohappyeyeballs==2.7.1", "mypy-extensions==1.2.0", "aiosignal==1.4.0",
-            "markupsafe==3.0.4", "iniconfig==2.3.1", "edx-lint==6.2.0", "doc8==2.0.0",
-            "sphinxcontrib-htmlhelp==2.1.0", "idna==3.20", "nh3==0.3.7", "docutils==0.21.2",
-            "certifi==2026.10.23", "pip==26.2.2", "six==1.17.0", "virtualenv==21.15.6",
-            "pluggy==1.7.0", "sphinx-book-theme==1.4.0", "imagesize==2.0.1", "dill==0.4.1",
-            "pyproject-api==1.12.5", "attrs==26.1.0", "cachetools==8.0.0", "pygments==2.21.0",
-            "distlib==0.4.4", "diff-cover==11.0.1", "stevedore==5.9.1", "jinja2==3.1.6",
-            "frozenlist==1.8.0", "restructuredtext-lint==2.0.2", "multidict==7.2.1",
-            "pip-tools==7.6.2", "setuptools==84.2.1", "sphinxcontrib-serializinghtml==2.0.0",
-            "sphinxcontrib-jsmath==2.0.0", "astroid==4.3.4", "gitpython==3.2.1", "packaging==26.3",
-            "platformdirs==4.14.5", "aiohttp==3.14.5", "code-annotations==3.0.0",
-            "python-slugify==9.1.3", "pydata-sphinx-theme==0.20.0", "coverage[toml]==7.17.2",
-            "pylint-django==2.8.0", "soupsieve==4.1", "chardet==7.7.0", "pytest-aiohttp==1.1.1",
-            "text-unidecode==1.3", "typing-extensions==4.16.0", "sphinxcontrib-devhelp==2.0.0",
-            "smmap==5.0.3", "yarl==1.25.1", "accessible-pygments==0.0.5", "charset-normalizer==3.5.2",
-            "gitdb==4.0.12", "colorama==0.4.6", "sphinx==9.1.1", "sphinxcontrib-qthelp==2.0.0",
-            "pytest-cov==7.1.0", "pylint-plugin-utils==0.9.0", "tomli-w==1.2.0", "beautifulsoup4==4.15.0",
-            "pylint-celery==0.3", "pyyaml==6.0.3", "filelock==4.2.10", "build==1.6.1",
-            "tox==4.67.13", "requests==2.34.2", "isort==9.0.2", "readme-renderer==46.0"]'
+        count: 0
+        list: ''
 django_packages:
     django_42:
-        count: 2
-        list: '["code-annotations", "pylint-django"]'
+        count: 0
+        list: '[]'
     total:
-        count: 2
-        list: '["code-annotations", "pylint-django"]'
+        count: 0
+        list: '[]'
     upgraded:
-        count: 1
-        list: '["code-annotations"]'
+        count: 0
+        list: '[]'
 docs:
     build_badge: false
     python_version: null
@@ -84,44 +52,41 @@ exists:
     openedx.yaml: true
     package.json: false
     pylintrc: true
-    pyproject.toml: false
-    requirements: true
+    pyproject.toml: true
+    requirements: false
     setup.cfg: false
-    setup.py: true
+    setup.py: false
     tox.ini: true
     transifex_config: false
 git:
     absence_factor_365d: 1
     commits_365d: 10
-    lockfile_age_days: 23
+    lockfile_age_days: 5
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 11
-    build_details: '{"total_duration": "18410 minutes 18 seconds", "checks": [{"name":
-        "call-upgrade-python-requirements-workflow / upgrade_requirements", "duration":
-        "1 minutes 11 seconds"}, {"name": "call-upgrade-python-requirements-workflow
-        / upgrade_requirements", "duration": "1 minutes 7 seconds"}, {"name": "update-pip-graph",
-        "duration": "0 minutes 40 seconds"}, {"name": "tests (ubuntu-latest, 3.12,
-        quality)", "duration": "0 minutes 33 seconds"}, {"name": "Dependabot", "duration":
-        "0 minutes 30 seconds"}, {"name": "Dependabot", "duration": "0 minutes 29
-        seconds"}, {"name": "tests (ubuntu-latest, 3.12, py)", "duration": "0 minutes
-        25 seconds"}, {"name": "add_remove_labels / add_label", "duration": "0 minutes
-        0 seconds"}, {"name": "self_assign_by_comment / add_assignee", "duration":
-        "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label", "duration":
-        "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label", "duration":
-        "-1 minutes 53 seconds"}, {"name": "add_remove_labels / add_label", "duration":
-        "-1 minutes 51 seconds"}]}'
+    branch_count: 13
+    build_details: '{"total_duration": "2 minutes 38 seconds", "checks": [{"name":
+        "release", "duration": "1 minutes 24 seconds"}, {"name": "tests (ubuntu-latest,
+        3.12, py)", "duration": "0 minutes 20 seconds"}, {"name": "tests (ubuntu-latest,
+        3.12, docs)", "duration": "0 minutes 20 seconds"}, {"name": "run_ci / tests
+        (ubuntu-latest, 3.12, quality)", "duration": "0 minutes 18 seconds"}, {"name":
+        "tests (ubuntu-latest, 3.12, build)", "duration": "0 minutes 17 seconds"},
+        {"name": "run_ci / tests (ubuntu-latest, 3.12, build)", "duration": "0 minutes
+        17 seconds"}, {"name": "tests (ubuntu-latest, 3.12, quality)", "duration":
+        "0 minutes 14 seconds"}, {"name": "run_ci / tests (ubuntu-latest, 3.12, py)",
+        "duration": "0 minutes 14 seconds"}, {"name": "run_ci / tests (ubuntu-latest,
+        3.12, docs)", "duration": "0 minutes 13 seconds"}, {"name": "publish_to_pypi",
+        "duration": "-1 minutes 59 seconds"}]}'
     code_of_conduct: Other
-    contributor_count_90d: 3
+    contributor_count_90d: 4
     created_at: 2020-03-16 16:53:00
     default_branch: master
     default_branch_ci_state: SUCCESS
     description: ''
-    disk_usage_kb: 460
-    first_timer_median_first_response_seconds: 193630
-    first_timer_prs_90d: 1
+    disk_usage_kb: 919
+    first_timer_prs_90d: 0
     fork_count: 9
     good_first_issues_open: 0
     has_issues: true
@@ -134,15 +99,15 @@ github:
     issues_open: 1
     issues_opened_90d: 0
     issues_stale_open_180d: 1
-    last_push: 2026-12-02 00:35:08
+    last_push: 2026-12-11 19:51:36
     license: GNU AGPLv3
     median_pr_response_seconds: 193630
-    median_pr_time_to_merge_seconds: 42372
-    oldest_open_pr_days: 369
-    pr_closure_ratio_90d: 0.8
-    pr_opened_90d: 10
-    prs_open: 3
-    pulls_count: 3
+    median_pr_time_to_merge_seconds: 272549
+    oldest_open_pr_days: 375
+    pr_closure_ratio_90d: 0.8235
+    pr_opened_90d: 17
+    prs_open: 4
+    pulls_count: 4
     release_count_12mo: 3
 github_actions: true
 language_bytes:
@@ -150,11 +115,11 @@ language_bytes:
     dockerfile: 0
     html: 0
     javascript: 0
-    makefile: 2689
-    python: 31739
+    makefile: 1760
+    python: 25005
     shell: 0
 makefile:
-    pip-installed: true
+    pip-installed: false
     quality: true
     quality-js: false
     quality-python: false
@@ -176,6 +141,8 @@ readme:
     bad_links:
     - 'https://ci.appveyor.com/api/projects/status/github/edx/pytest-repo-health?branch=master:
         405'
+    - 'https://github.com/ShineyDev/github.py.git@8e3514010eb35a91e012f2935f48138b3c35cef6:
+        404'
     - 'https://github.com/openedx/pytest-repo-health/blob/master/.github/PULL_REQUEST_TEMPLATE.md:
         404'
     - 'https://github.com/openedx/pytest-repo-health/blob/master/.github/ISSUE_TEMPLATE.md:
@@ -190,6 +157,7 @@ readme:
     - https://github.com/openedx/pytest-repo-health/workflows/Python%20CI/badge.svg?branch=master
     - https://github.com/openedx/pytest-repo-health/actions?query=workflow%3A%22Python+CI%22
     - https://ci.appveyor.com/project/edx/pytest-repo-health/branch/master
+    - https://github.com/openedx/pytest-repo-health.git
     - https://github.com/openedx/.github/blob/master/CONTRIBUTING.md
     - https://open.edx.org/getting-help
     - https://github.com/openedx/edx-repo-health
@@ -201,6 +169,7 @@ readme:
     - https://github.com/openedx/pytest-repo-health/issues
     - https://github.com/pytest-dev/pytest
     - https://tox.readthedocs.io/en/latest/
+    - https://docs.astral.sh/uv/
     - https://pypi.org/project/pip/
     irc-missing: true
     mailing-list-missing: true
@@ -216,14 +185,10 @@ renovate:
     total_open_prs: null
 requires:
     django: false
-    pytest: true
+    pytest: false
 setup_py:
-    py312_classifiers: true
-    pypi_name: pytest-repo-health
-    python_versions:
-    - '3'
-    - '3.12'
-    repo_url: https://github.com/edX/pytest-repo-health
+    py312_classifiers: false
+    python_versions: []
 tox_ini:
     has_section:
         testenv: true

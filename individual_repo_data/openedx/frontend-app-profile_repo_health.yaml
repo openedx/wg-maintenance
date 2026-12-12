@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-06
+TIMESTAMP: 2026-12-12
 dependabot:
     exists: true
     has_ecosystem:
@@ -71,29 +71,26 @@ exists:
     transifex_config: false
 git:
     absence_factor_365d: 1
-    commits_365d: 27
-    lockfile_age_days: 6
+    commits_365d: 26
+    lockfile_age_days: 5
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 65
-    build_details: '{"total_duration": "1 minutes 14 seconds", "checks": [{"name":
-        "Dependabot", "duration": "0 minutes 47 seconds"}, {"name": "Dependabot",
-        "duration": "0 minutes 46 seconds"}, {"name": "Dependabot", "duration": "0
-        minutes 42 seconds"}, {"name": "Dependabot", "duration": "0 minutes 40 seconds"},
-        {"name": "Dependabot", "duration": "0 minutes 40 seconds"}, {"name": "add_remove_labels
-        / remove_label", "duration": "0 minutes 0 seconds"}, {"name": "self_assign_by_comment
-        / add_assignee", "duration": "-1 minutes 54 seconds"}, {"name": "add_remove_labels
-        / add_label", "duration": "-1 minutes 50 seconds"}]}'
+    build_details: '{"total_duration": "3 minutes 15 seconds", "checks": [{"name":
+        "tests", "duration": "2 minutes 22 seconds"}, {"name": "Release", "duration":
+        "1 minutes 54 seconds"}, {"name": "version-check / version-check", "duration":
+        "0 minutes 6 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 4
     created_at: 2019-01-10 17:55:59
     default_branch: master
+    default_branch_ci_state: SUCCESS
     description: Open edX micro-frontend application for managing user profile information.
-    disk_usage_kb: 24449
-    first_timer_median_first_response_seconds: 582035
-    first_timer_prs_90d: 4
+    disk_usage_kb: 24676
+    first_timer_median_first_response_seconds: 7077
+    first_timer_prs_90d: 2
     fork_count: 157
     good_first_issues_open: 0
     has_issues: true
@@ -107,13 +104,13 @@ github:
     issues_open: 10
     issues_opened_90d: 5
     issues_stale_open_180d: 6
-    last_push: 2026-12-05 22:03:10
+    last_push: 2026-12-11 19:26:31
     license: GNU AGPLv3
-    median_pr_response_seconds: 582505
+    median_pr_response_seconds: 532140
     median_pr_time_to_merge_seconds: 207
-    oldest_open_pr_days: 726
-    pr_closure_ratio_90d: 0.6154
-    pr_opened_90d: 39
+    oldest_open_pr_days: 732
+    pr_closure_ratio_90d: 0.6286
+    pr_opened_90d: 35
     prs_open: 36
     pulls_count: 36
     release_count_12mo: 3

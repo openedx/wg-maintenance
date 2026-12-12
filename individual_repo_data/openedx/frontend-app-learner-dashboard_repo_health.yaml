@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-06
+TIMESTAMP: 2026-12-12
 dependabot:
     exists: true
     has_ecosystem:
@@ -23,7 +23,7 @@ dependencies:
         list: '{}'
     js.dev:
         count: 17
-        list: '{"@edx/browserslist-config": "^1.5.0", "@openedx/frontend-base": "^2.0.0-alpha.15
+        list: '{"@edx/browserslist-config": "^1.5.0", "@openedx/frontend-base": "^2.0.0-alpha.19
             || 0.0.0-dev", "@openedx/paragon": "^23 || 0.0.0-dev", "@testing-library/jest-dom":
             "^6.6.3", "@testing-library/react": "^16.3.0", "@testing-library/user-event":
             "^14.6.1", "@types/jest": "^29.5.14", "identity-obj-proxy": "^3.0.0",
@@ -70,33 +70,33 @@ exists:
     transifex_config: false
 git:
     absence_factor_365d: 1
-    commits_365d: 87
-    lockfile_age_days: 45
+    commits_365d: 89
+    lockfile_age_days: 1
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 21
-    build_details: '{"total_duration": "2 minutes 15 seconds", "checks": [{"name":
-        "tests", "duration": "2 minutes 15 seconds"}, {"name": "Release", "duration":
-        "1 minutes 49 seconds"}, {"name": "version-check / version-check", "duration":
-        "0 minutes 6 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+    build_details: '{"total_duration": "1 minutes 36 seconds", "checks": [{"name":
+        "tests", "duration": "1 minutes 36 seconds"}, {"name": "Release", "duration":
+        "0 minutes 58 seconds"}, {"name": "version-check / version-check", "duration":
+        "0 minutes 4 seconds"}, {"name": "add_remove_labels / remove_label", "duration":
+        "0 minutes 0 seconds"}, {"name": "self_assign_by_comment / add_assignee",
         "duration": "0 minutes 0 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels / remove_label",
-        "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels / add_label",
-        "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels / remove_label",
         "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
-        "duration": "-1 minutes 53 seconds"}]}'
+        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
+        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
+        "duration": "-1 minutes 54 seconds"}]}'
     code_of_conduct: Other
-    contributor_count_90d: 4
+    contributor_count_90d: 5
     created_at: 2022-06-03 14:59:36
     default_branch: master
     default_branch_ci_state: SUCCESS
     description: Learner Dashboard MFE
-    disk_usage_kb: 10660
-    first_timer_median_first_response_seconds: 359034
-    first_timer_prs_90d: 8
-    fork_count: 209
+    disk_usage_kb: 10905
+    first_timer_median_first_response_seconds: 662248
+    first_timer_prs_90d: 3
+    fork_count: 210
     good_first_issues_open: 1
     has_issues: true
     has_wiki: false
@@ -109,22 +109,22 @@ github:
     issues_open: 22
     issues_opened_90d: 5
     issues_stale_open_180d: 12
-    last_push: 2026-12-01 17:18:10
+    last_push: 2026-12-12 03:05:44
     license: GNU AGPLv3
-    median_pr_response_seconds: 172200
-    median_pr_time_to_merge_seconds: 288964
-    oldest_open_pr_days: 565
-    pr_closure_ratio_90d: 0.5385
-    pr_opened_90d: 13
-    prs_open: 10
-    pulls_count: 10
-    release_count_12mo: 24
+    median_pr_response_seconds: 265617
+    median_pr_time_to_merge_seconds: 354841
+    oldest_open_pr_days: 571
+    pr_closure_ratio_90d: 0.7143
+    pr_opened_90d: 14
+    prs_open: 8
+    pulls_count: 8
+    release_count_12mo: 26
 github_actions: true
 language_bytes:
     css: 0
     dockerfile: 0
     html: 281
-    javascript: 404478
+    javascript: 410885
     makefile: 2164
     python: 0
     shell: 0

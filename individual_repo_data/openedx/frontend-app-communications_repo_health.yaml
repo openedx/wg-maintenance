@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-06
+TIMESTAMP: 2026-12-12
 dependabot:
     exists: false
     has_ecosystem:
@@ -70,14 +70,15 @@ exists:
 git:
     absence_factor_365d: 2
     commits_365d: 14
-    lockfile_age_days: 4
+    lockfile_age_days: 10
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 23
-    build_details: '{"total_duration": "2 minutes 6 seconds", "checks": [{"name":
-        "tests", "duration": "2 minutes 6 seconds"}, {"name": "Release", "duration":
+    build_details: '{"total_duration": "6295 minutes 19 seconds", "checks": [{"name":
+        "tests", "duration": "2 minutes 6 seconds"}, {"name": "update-browserslist
+        / update-dep", "duration": "1 minutes 34 seconds"}, {"name": "Release", "duration":
         "0 minutes 38 seconds"}, {"name": "version-check / version-check", "duration":
         "0 minutes 3 seconds"}]}'
     code_of_conduct: Other
@@ -86,7 +87,7 @@ github:
     default_branch: master
     default_branch_ci_state: SUCCESS
     description: Frontend to manage instructor-learner communications
-    disk_usage_kb: 5290
+    disk_usage_kb: 5489
     first_timer_prs_90d: 0
     fork_count: 65
     good_first_issues_open: 0
@@ -101,11 +102,11 @@ github:
     issues_open: 3
     issues_opened_90d: 5
     issues_stale_open_180d: 0
-    last_push: 2026-12-02 15:15:04
+    last_push: 2026-12-07 00:10:27
     license: GNU AGPLv3
     median_pr_response_seconds: 42666
     median_pr_time_to_merge_seconds: 1195871
-    oldest_open_pr_days: 821
+    oldest_open_pr_days: 827
     pr_closure_ratio_90d: 1.0
     pr_opened_90d: 3
     prs_open: 2

@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-06
+TIMESTAMP: 2026-12-12
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,32 +61,36 @@ exists:
 git:
     absence_factor_365d: 1
     commits_365d: 45
-    lockfile_age_days: 10
+    lockfile_age_days: 16
 github:
     allows_merge_commit: true
     allows_rebase_merge: false
     allows_squash_merge: true
     branch_count: 81
-    build_details: '{"total_duration": "7 minutes 32 seconds", "checks": [{"name":
-        "run_tests / django52", "duration": "5 minutes 8 seconds"}, {"name": "django52",
-        "duration": "3 minutes 57 seconds"}, {"name": "release", "duration": "1 minutes
-        53 seconds"}, {"name": "Dependabot", "duration": "1 minutes 6 seconds"}, {"name":
-        "Dependabot", "duration": "1 minutes 3 seconds"}, {"name": "Dependabot", "duration":
-        "1 minutes 3 seconds"}, {"name": "Dependabot", "duration": "1 minutes 2 seconds"},
-        {"name": "Dependabot", "duration": "0 minutes 55 seconds"}, {"name": "Dependabot",
-        "duration": "0 minutes 52 seconds"}, {"name": "Dependabot", "duration": "0
-        minutes 48 seconds"}, {"name": "quality", "duration": "0 minutes 46 seconds"},
-        {"name": "run_tests / quality", "duration": "0 minutes 44 seconds"}, {"name":
-        "publish_to_pypi", "duration": "0 minutes 26 seconds"}]}'
+    build_details: '{"total_duration": "6 minutes 51 seconds", "checks": [{"name":
+        "run_tests / django52", "duration": "4 minutes 2 seconds"}, {"name": "django52",
+        "duration": "3 minutes 53 seconds"}, {"name": "Dependabot", "duration": "1
+        minutes 13 seconds"}, {"name": "release", "duration": "1 minutes 12 seconds"},
+        {"name": "Dependabot", "duration": "0 minutes 59 seconds"}, {"name": "run_tests
+        / quality", "duration": "0 minutes 57 seconds"}, {"name": "quality", "duration":
+        "0 minutes 48 seconds"}, {"name": "Dependabot", "duration": "0 minutes 46
+        seconds"}, {"name": "publish_to_pypi", "duration": "0 minutes 0 seconds"},
+        {"name": "add_remove_labels / remove_label", "duration": "-1 minutes 59 seconds"},
+        {"name": "add_remove_labels / remove_label", "duration": "-1 minutes 59 seconds"},
+        {"name": "add_remove_labels / add_label", "duration": "-1 minutes 59 seconds"},
+        {"name": "self_assign_by_comment / add_assignee", "duration": "-1 minutes
+        59 seconds"}, {"name": "add_remove_labels / add_label", "duration": "-1 minutes
+        52 seconds"}, {"name": "self_assign_by_comment / add_assignee", "duration":
+        "-1 minutes 51 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 8
     created_at: 2015-11-09 15:21:44
     default_branch: master
     default_branch_ci_state: SUCCESS
     description: ''
-    disk_usage_kb: 3661
-    first_timer_median_first_response_seconds: 371169
-    first_timer_prs_90d: 10
+    disk_usage_kb: 3747
+    first_timer_median_first_response_seconds: 326587
+    first_timer_prs_90d: 8
     fork_count: 99
     good_first_issues_open: 0
     has_issues: true
@@ -99,15 +103,15 @@ github:
     issue_closure_ratio_90d: 0.0345
     issues_open: 41
     issues_opened_90d: 29
-    issues_stale_open_180d: 10
-    last_push: 2026-12-04 12:20:04
+    issues_stale_open_180d: 11
+    last_push: 2026-12-08 15:18:12
     license: GNU AGPLv3
     median_issue_first_response_seconds: 850481
-    median_pr_response_seconds: 820975
-    median_pr_time_to_merge_seconds: 646287
-    oldest_open_pr_days: 262
-    pr_closure_ratio_90d: 0.5185
-    pr_opened_90d: 54
+    median_pr_response_seconds: 752266
+    median_pr_time_to_merge_seconds: 524256
+    oldest_open_pr_days: 268
+    pr_closure_ratio_90d: 0.5536
+    pr_opened_90d: 56
     prs_open: 34
     pulls_count: 34
     release_count_12mo: 24
@@ -141,7 +145,6 @@ ownership:
 pinned_python_dependencies: 0
 readme:
     bad_links:
-    - 'https://lti-ri.imsglobal.org/lti/tools/: 502'
     - 'https://openedx.slack.com/: 403'
     getting-help: true
     good_links:
@@ -152,6 +155,7 @@ readme:
     - https://docs.openedx.org/en/latest/educators/how-tos/course_development/exercise_tools/set_up_lti_1_1_component.html
     - https://saltire.lti.app/tool
     - https://saltire.lti.app/tool?norefresh
+    - https://lti-ri.imsglobal.org/lti/tools/
     - https://lti-ri.imsglobal.org/lti/tools
     - https://lti-ri.imsglobal.org/keygen/index
     - https://docs.openedx.org/en/latest/educators/how-tos/course_development/exercise_tools/set_up_lti_1_3_component.html

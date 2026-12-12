@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-06
+TIMESTAMP: 2026-12-12
 dependabot:
     exists: true
     has_ecosystem:
@@ -60,32 +60,37 @@ exists:
     transifex_config: false
 git:
     absence_factor_365d: 1
-    commits_365d: 23
-    lockfile_age_days: 29
+    commits_365d: 25
+    lockfile_age_days: 35
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 68
-    build_details: '{"total_duration": "9 minutes 2 seconds", "checks": [{"name":
-        "Dependabot", "duration": "1 minutes 46 seconds"}, {"name": "release", "duration":
-        "1 minutes 23 seconds"}, {"name": "Dependabot", "duration": "1 minutes 13
-        seconds"}, {"name": "Dependabot", "duration": "1 minutes 8 seconds"}, {"name":
-        "Dependabot", "duration": "1 minutes 7 seconds"}, {"name": "Dependabot", "duration":
-        "1 minutes 4 seconds"}, {"name": "Dependabot", "duration": "1 minutes 2 seconds"},
-        {"name": "run_ci / Tests (ubuntu-latest, 3.12, django52)", "duration": "0
-        minutes 56 seconds"}, {"name": "Dependabot", "duration": "0 minutes 53 seconds"},
-        {"name": "Dependabot", "duration": "0 minutes 49 seconds"}, {"name": "run_ci
-        / Tests (ubuntu-latest, 3.12, quality)", "duration": "0 minutes 41 seconds"},
-        {"name": "publish_to_pypi", "duration": "0 minutes 0 seconds"}]}'
+    branch_count: 67
+    build_details: '{"total_duration": "6516 minutes 47 seconds", "checks": [{"name":
+        "release", "duration": "1 minutes 34 seconds"}, {"name": "run_ci / Tests (ubuntu-latest,
+        3.12, django52)", "duration": "0 minutes 59 seconds"}, {"name": "call-upgrade-python-requirements-workflow
+        / upgrade_requirements", "duration": "0 minutes 56 seconds"}, {"name": "Dependabot",
+        "duration": "0 minutes 46 seconds"}, {"name": "run_ci / Tests (ubuntu-latest,
+        3.12, quality)", "duration": "0 minutes 41 seconds"}, {"name": "publish_to_pypi",
+        "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels / add_label",
+        "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels / remove_label",
+        "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels / add_label",
+        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
+        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
+        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
+        "duration": "-1 minutes 59 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "duration": "-1 minutes 54 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "duration": "-1 minutes 53 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "duration": "-1 minutes 50 seconds"}]}'
     code_of_conduct: Other
-    contributor_count_90d: 6
+    contributor_count_90d: 7
     created_at: 2014-07-08 20:11:27
     default_branch: master
     default_branch_ci_state: SUCCESS
     description: ''
-    disk_usage_kb: 3074
-    first_timer_prs_90d: 1
+    disk_usage_kb: 3077
+    first_timer_prs_90d: 0
     fork_count: 40
     good_first_issues_open: 0
     has_issues: true
@@ -99,15 +104,15 @@ github:
     issues_open: 4
     issues_opened_90d: 1
     issues_stale_open_180d: 2
-    last_push: 2026-12-05 14:31:52
+    last_push: 2026-12-11 02:29:40
     license: GNU AGPLv3
-    median_pr_response_seconds: 90274
+    median_pr_response_seconds: 522268
     median_pr_time_to_merge_seconds: 172496
-    oldest_open_pr_days: 1853
-    pr_closure_ratio_90d: 0.5
-    pr_opened_90d: 32
-    prs_open: 20
-    pulls_count: 20
+    oldest_open_pr_days: 1859
+    pr_closure_ratio_90d: 0.5882
+    pr_opened_90d: 34
+    prs_open: 18
+    pulls_count: 18
     release_count_12mo: 5
 github_actions: true
 language_bytes:
@@ -132,9 +137,9 @@ org_name: openedx
 ownership:
     component_type: service
     lifecycle: production
-    owner: group:2u-aurora
+    owner: group:openedx-unmaintained
     owner_kind: group
-    owner_name: 2u-aurora
+    owner_name: openedx-unmaintained
     release: ''
 pinned_python_dependencies: 0
 readme:

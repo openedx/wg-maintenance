@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-06
+TIMESTAMP: 2026-12-12
 dependabot:
     exists: false
     has_ecosystem:
@@ -76,26 +76,22 @@ exists:
 git:
     absence_factor_365d: 1
     commits_365d: 38
-    lockfile_age_days: 6
+    lockfile_age_days: 5
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 75
-    build_details: '{"total_duration": "1981 minutes 23 seconds", "checks": [{"name":
-        "add_remove_labels / remove_label", "duration": "0 minutes 0 seconds"}, {"name":
-        "add_remove_labels / remove_label", "duration": "0 minutes 0 seconds"}, {"name":
-        "add_remove_labels / add_label", "duration": "-1 minutes 59 seconds"}, {"name":
+    build_details: '{"total_duration": "-1 minutes 59 seconds", "checks": [{"name":
         "self_assign_by_comment / add_assignee", "duration": "-1 minutes 59 seconds"},
-        {"name": "self_assign_by_comment / add_assignee", "duration": "-1 minutes
-        53 seconds"}, {"name": "add_remove_labels / add_label", "duration": "-1 minutes
-        50 seconds"}]}'
+        {"name": "add_remove_labels / remove_label", "duration": "-1 minutes 59 seconds"},
+        {"name": "add_remove_labels / add_label", "duration": "-1 minutes 59 seconds"}]}'
     code_of_conduct: Other
-    contributor_count_90d: 7
+    contributor_count_90d: 5
     created_at: 2019-04-23 15:40:26
     default_branch: master
     description: Open edX micro-frontend application for managing user account information.
-    disk_usage_kb: 21776
+    disk_usage_kb: 21777
     first_timer_prs_90d: 1
     fork_count: 187
     good_first_issues_open: 2
@@ -106,18 +102,17 @@ github:
     is_fork: false
     is_locked: false
     is_private: false
-    issue_closure_ratio_90d: 0.5
+    issue_closure_ratio_90d: 0.5714
     issues_open: 21
-    issues_opened_90d: 8
+    issues_opened_90d: 7
     issues_stale_open_180d: 14
-    last_push: 2026-11-30 00:38:35
+    last_push: 2026-12-07 00:36:50
     license: GNU AGPLv3
-    median_issue_first_response_seconds: 1683647
     median_pr_response_seconds: 189838
-    median_pr_time_to_merge_seconds: 258428
-    oldest_open_pr_days: 1882
-    pr_closure_ratio_90d: 0.875
-    pr_opened_90d: 16
+    median_pr_time_to_merge_seconds: 262
+    oldest_open_pr_days: 1888
+    pr_closure_ratio_90d: 0.8824
+    pr_opened_90d: 17
     prs_open: 17
     pulls_count: 17
     release_count_12mo: 4

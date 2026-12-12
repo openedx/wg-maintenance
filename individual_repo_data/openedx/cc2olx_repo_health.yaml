@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-06
+TIMESTAMP: 2026-12-12
 dependabot:
     exists: true
     has_ecosystem:
@@ -7,10 +7,10 @@ dependabot:
         pip: false
 dependabot_alerts: {}
 dependencies:
-    count: 67
+    count: 0
     github:
         count: 0
-        list: '[]'
+        list: ''
     js:
         count: 0
         list: ''
@@ -21,37 +21,18 @@ dependencies:
         count: 0
         list: ''
     pypi:
-        count: 11
-        list: '["youtube-dl==2021.12.17", "attrs==26.1.0", "idna==3.11", "urllib3==2.6.3",
-            "sqlparse==0.5.5", "certifi==2026.10.19", "lxml==6.0.2", "charset-normalizer==3.4.7",
-            "django==5.2.13", "asgiref==3.11.1", "requests==2.33.1"]'
+        count: 0
+        list: ''
     pypi_all:
-        count: 67
-        list: '["filelock==3.25.2", "docutils==0.22.4", "youtube-dl==2021.12.17",
-            "cachetools==7.0.5", "more-itertools==11.0.1", "pytest==9.0.2", "requests-toolbelt==1.0.0",
-            "sqlparse==0.5.5", "pathspec==1.0.4", "xmlformatter==0.2.8", "setuptools==82.0.1",
-            "pygments==2.20.0", "platformdirs==4.9.4", "bump2version==1.0.1", "id==1.6.1",
-            "asgiref==3.11.1", "pip==26.2.2", "tomli-w==1.2.0", "pyflakes==3.4.0",
-            "pyproject-api==1.10.0", "jaraco-context==6.1.2", "secretstorage==3.5.0",
-            "jeepney==0.9.0", "pyproject-hooks==1.2.0", "lxml==6.0.2", "charset-normalizer==3.4.7",
-            "build==1.4.2", "readme-renderer==44.0", "django==5.2.13", "wheel==0.46.3",
-            "iniconfig==2.3.0", "mccabe==0.7.0", "idna==3.11", "jaraco-classes==3.4.0",
-            "black==26.3.1", "twine==6.2.0", "flake8==7.3.0", "mypy-extensions==1.1.0",
-            "pip-tools==7.6.2", "pycparser==3.0", "nh3==0.3.4", "cffi==2.0.0", "click==8.3.2",
-            "keyring==25.7.0", "python-discovery==1.2.1", "pytest-django==4.12.0",
-            "pytest-mock==3.15.1", "tox==4.52.0", "markdown-it-py==4.0.0", "rich==14.3.3",
-            "virtualenv==21.2.0", "attrs==26.1.0", "cryptography==46.0.6", "jaraco-functools==4.4.0",
-            "mdurl==0.1.2", "pycodestyle==2.14.0", "urllib3==2.6.3", "rfc3986==2.0.0",
-            "packaging==26.0", "coverage[toml]==7.13.5", "pytokens==0.4.1", "distlib==0.4.0",
-            "pytest-cov==7.1.0", "colorama==0.4.6", "certifi==2026.10.19", "pluggy==1.6.0",
-            "requests==2.33.1"]'
+        count: 0
+        list: ''
 django_packages:
     django_42:
-        count: 1
-        list: '["pytest-django"]'
+        count: 0
+        list: '[]'
     total:
-        count: 1
-        list: '["pytest-django"]'
+        count: 0
+        list: '[]'
     upgraded:
         count: 0
         list: '[]'
@@ -59,7 +40,7 @@ docs:
     build_badge: false
     python_version: null
 exists:
-    .coveragerc: true
+    .coveragerc: false
     .editorconfig: true
     .gitignore: true
     .pii_annotations.yml: false
@@ -71,45 +52,42 @@ exists:
     openedx.yaml: true
     package.json: false
     pylintrc: false
-    pyproject.toml: false
-    requirements: true
-    setup.cfg: true
-    setup.py: true
+    pyproject.toml: true
+    requirements: false
+    setup.cfg: false
+    setup.py: false
     tox.ini: true
     transifex_config: false
 git:
-    absence_factor_365d: 1
-    commits_365d: 2
-    lockfile_age_days: 44
+    absence_factor_365d: 2
+    commits_365d: 3
+    lockfile_age_days: 5
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 54
-    build_details: '{"total_duration": "1474 minutes 43 seconds", "checks": [{"name":
-        "call-upgrade-python-requirements-workflow / upgrade_requirements", "duration":
-        "1 minutes 10 seconds"}, {"name": "Dependabot", "duration": "0 minutes 48
-        seconds"}, {"name": "Tests (ubuntu-latest, 3.12, django52)", "duration": "0
-        minutes 40 seconds"}, {"name": "Dependabot", "duration": "0 minutes 38 seconds"},
-        {"name": "Tests (ubuntu-latest, 3.12, formatting)", "duration": "0 minutes
-        32 seconds"}, {"name": "Tests (ubuntu-latest, 3.12, quality)", "duration":
-        "0 minutes 30 seconds"}, {"name": "add_remove_labels / remove_label", "duration":
-        "0 minutes 0 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "0 minutes 0 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
-        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
-        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
-        "duration": "-1 minutes 54 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "-1 minutes 50 seconds"}]}'
+    branch_count: 65
+    build_details: '{"total_duration": "2 minutes 48 seconds", "checks": [{"name":
+        "release", "duration": "1 minutes 46 seconds"}, {"name": "Dependabot", "duration":
+        "1 minutes 5 seconds"}, {"name": "Dependabot", "duration": "1 minutes 1 seconds"},
+        {"name": "Dependabot", "duration": "1 minutes 0 seconds"}, {"name": "Dependabot",
+        "duration": "0 minutes 59 seconds"}, {"name": "Dependabot", "duration": "0
+        minutes 47 seconds"}, {"name": "Dependabot", "duration": "0 minutes 45 seconds"},
+        {"name": "update-uv-graph", "duration": "0 minutes 44 seconds"}, {"name":
+        "update-pip-graph", "duration": "0 minutes 37 seconds"}, {"name": "publish_to_pypi",
+        "duration": "0 minutes 21 seconds"}, {"name": "run_ci / Tests (ubuntu-latest,
+        3.12, django52)", "duration": "0 minutes 20 seconds"}, {"name": "run_ci /
+        Tests (ubuntu-latest, 3.12, quality)", "duration": "0 minutes 18 seconds"},
+        {"name": "run_ci / Tests (ubuntu-latest, 3.12, formatting)", "duration": "0
+        minutes 15 seconds"}]}'
     code_of_conduct: Other
-    contributor_count_90d: 5
+    contributor_count_90d: 6
     created_at: 2020-06-29 20:14:54
     default_branch: master
     default_branch_ci_state: SUCCESS
     description: A library to convert Common Cartridge Courses to OLX.
-    disk_usage_kb: 43150
-    first_timer_median_first_response_seconds: 9012
-    first_timer_prs_90d: 1
+    disk_usage_kb: 43826
+    first_timer_prs_90d: 0
     fork_count: 18
     good_first_issues_open: 0
     has_issues: true
@@ -122,27 +100,27 @@ github:
     issues_open: 0
     issues_opened_90d: 0
     issues_stale_open_180d: 0
-    last_push: 2026-12-01 15:23:10
+    last_push: 2026-12-08 15:17:47
     license: GNU AGPLv3
     median_pr_response_seconds: 9012
-    median_pr_time_to_merge_seconds: 38650
-    oldest_open_pr_days: 1852
-    pr_closure_ratio_90d: 0.9
-    pr_opened_90d: 10
-    prs_open: 3
-    pulls_count: 3
-    release_count_12mo: 1
+    median_pr_time_to_merge_seconds: 74669
+    oldest_open_pr_days: 1858
+    pr_closure_ratio_90d: 0.4762
+    pr_opened_90d: 21
+    prs_open: 13
+    pulls_count: 13
+    release_count_12mo: 3
 github_actions: true
 language_bytes:
     css: 0
-    dockerfile: 111
+    dockerfile: 184
     html: 7120
     javascript: 0
-    makefile: 3811
-    python: 268868
+    makefile: 2409
+    python: 262735
     shell: 0
 makefile:
-    pip-installed: true
+    pip-installed: false
     quality: false
     quality-js: false
     quality-python: false
@@ -159,13 +137,13 @@ ownership:
     owner_kind: ''
     owner_name: ''
     release: ''
-pinned_python_dependencies: 5
+pinned_python_dependencies: 0
 readme:
     bad_links: []
     getting-help: false
     good_links:
-    - https://github.com/openedx/cc2olx/workflows/Python%20CI/badge.svg?branch=master
-    - https://github.com/openedx/cc2olx/actions?query=workflow%3A%22Python+CI%22
+    - https://github.com/openedx/cc2olx/actions/workflows/release.yml/badge.svg?branch=master
+    - https://github.com/openedx/cc2olx/actions/workflows/release.yml
     - https://www.imsglobal.org/activity/common-cartridge
     - https://github.com/raccoongang/xblock-pdf
     - https://github.com/openedx/xblock-google-drive
@@ -175,6 +153,7 @@ readme:
     - https://lor.instructure.com/resources/faa3332ffd834070ad81d97bdb236649
     - https://s3.amazonaws.com/public-imscc/d933c048da6d4fd5a9cb552148d628cb.imscc
     - https://lor.instructure.com/resources/d933c048da6d4fd5a9cb552148d628cb
+    - https://github.com/openedx/cc2olx/blob/master/src/cc2olx/tools/README.rst
     irc-missing: true
     mailing-list-missing: true
     security: false
@@ -188,15 +167,11 @@ renovate:
     oldest_open_pr_date: null
     total_open_prs: null
 requires:
-    django: true
-    pytest: true
+    django: false
+    pytest: false
 setup_py:
-    py312_classifiers: true
-    pypi_name: cc2olx
-    python_versions:
-    - '3'
-    - '3.12'
-    repo_url: https://github.com/openedx/cc2olx
+    py312_classifiers: false
+    python_versions: []
 tox_ini:
     has_section:
         testenv: true

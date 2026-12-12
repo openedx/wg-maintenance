@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-06
+TIMESTAMP: 2026-12-12
 dependabot:
     exists: true
     has_ecosystem:
@@ -68,20 +68,26 @@ exists:
 git:
     absence_factor_365d: 1
     commits_365d: 13
-    lockfile_age_days: 1
+    lockfile_age_days: 5
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 7
-    build_details: '{"total_duration": "0 minutes 36 seconds", "checks": [{"name":
-        "Dependabot", "duration": "0 minutes 36 seconds"}]}'
+    build_details: '{"total_duration": "2953 minutes 46 seconds", "checks": [{"name":
+        "Dependabot", "duration": "0 minutes 36 seconds"}, {"name": "add_remove_labels
+        / add_label", "duration": "-1 minutes 59 seconds"}, {"name": "self_assign_by_comment
+        / add_assignee", "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels
+        / remove_label", "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels
+        / add_label", "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels
+        / remove_label", "duration": "-1 minutes 54 seconds"}, {"name": "self_assign_by_comment
+        / add_assignee", "duration": "-1 minutes 52 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 4
     created_at: 2025-03-21 15:08:32
     default_branch: main
     description: Frontend plugins for Aspects
-    disk_usage_kb: 1746
+    disk_usage_kb: 1964
     first_timer_median_first_response_seconds: 751796
     first_timer_prs_90d: 1
     fork_count: 6
@@ -97,13 +103,13 @@ github:
     issues_open: 2
     issues_opened_90d: 1
     issues_stale_open_180d: 0
-    last_push: 2026-12-04 19:55:28
+    last_push: 2026-12-07 14:53:06
     license: GNU AGPLv3
     median_pr_response_seconds: 377672
-    median_pr_time_to_merge_seconds: 448
-    oldest_open_pr_days: 47
-    pr_closure_ratio_90d: 0.8974
-    pr_opened_90d: 39
+    median_pr_time_to_merge_seconds: 601
+    oldest_open_pr_days: 53
+    pr_closure_ratio_90d: 0.8889
+    pr_opened_90d: 36
     prs_open: 4
     pulls_count: 4
     release_count_12mo: 3

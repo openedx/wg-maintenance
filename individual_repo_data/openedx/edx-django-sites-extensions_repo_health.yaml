@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-06
+TIMESTAMP: 2026-12-12
 dependabot:
     exists: true
     has_ecosystem:
@@ -59,21 +59,18 @@ exists:
     tox.ini: true
     transifex_config: false
 git:
-    absence_factor_365d: 2
-    commits_365d: 9
-    lockfile_age_days: 32
+    absence_factor_365d: 1
+    commits_365d: 8
+    lockfile_age_days: 38
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 11
-    build_details: '{"total_duration": "18 minutes 3 seconds", "checks": [{"name":
-        "release", "duration": "1 minutes 40 seconds"}, {"name": "Dependabot", "duration":
-        "1 minutes 4 seconds"}, {"name": "Dependabot", "duration": "0 minutes 53 seconds"},
-        {"name": "Dependabot", "duration": "0 minutes 52 seconds"}, {"name": "Dependabot",
-        "duration": "0 minutes 39 seconds"}, {"name": "run_ci / tests (ubuntu-latest,
-        3.12, quality)", "duration": "0 minutes 29 seconds"}, {"name": "run_ci / tests
-        (ubuntu-latest, 3.12, py)", "duration": "0 minutes 24 seconds"}, {"name":
+    build_details: '{"total_duration": "9 minutes 12 seconds", "checks": [{"name":
+        "release", "duration": "1 minutes 34 seconds"}, {"name": "run_ci / tests (ubuntu-latest,
+        3.12, quality)", "duration": "0 minutes 22 seconds"}, {"name": "run_ci / tests
+        (ubuntu-latest, 3.12, py)", "duration": "0 minutes 20 seconds"}, {"name":
         "run_ci / tests (ubuntu-latest, 3.12, docs)", "duration": "0 minutes 16 seconds"},
         {"name": "publish_to_pypi", "duration": "-1 minutes 59 seconds"}]}'
     code_of_conduct: Other
@@ -82,7 +79,7 @@ github:
     default_branch: master
     default_branch_ci_state: SUCCESS
     description: ''
-    disk_usage_kb: 550
+    disk_usage_kb: 614
     first_timer_prs_90d: 0
     fork_count: 15
     good_first_issues_open: 0
@@ -96,13 +93,13 @@ github:
     issues_open: 0
     issues_opened_90d: 0
     issues_stale_open_180d: 0
-    last_push: 2026-11-30 14:49:14
+    last_push: 2026-12-11 19:26:56
     license: GNU AGPLv3
     median_pr_response_seconds: 546246
-    median_pr_time_to_merge_seconds: 263694
-    oldest_open_pr_days: 32
-    pr_closure_ratio_90d: 0.7222
-    pr_opened_90d: 18
+    median_pr_time_to_merge_seconds: 355979
+    oldest_open_pr_days: 11
+    pr_closure_ratio_90d: 0.7619
+    pr_opened_90d: 21
     prs_open: 5
     pulls_count: 5
     release_count_12mo: 2
