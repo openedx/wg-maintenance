@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-06
+TIMESTAMP: 2026-12-12
 dependabot:
     exists: false
     has_ecosystem:
@@ -52,42 +52,34 @@ exists:
     openedx.yaml: false
     package.json: false
     pylintrc: false
-    pyproject.toml: false
+    pyproject.toml: true
     requirements: false
-    setup.cfg: true
+    setup.cfg: false
     setup.py: false
-    tox.ini: false
+    tox.ini: true
     transifex_config: false
 git:
-    absence_factor_365d: 1
-    commits_365d: 1
+    absence_factor_365d: 2
+    commits_365d: 3
+    lockfile_age_days: 5
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 7
-    build_details: '{"total_duration": "250257 minutes 44 seconds", "checks": [{"name":
-        "Run Tests (3.12)", "duration": "0 minutes 27 seconds"}, {"name": "Run Tests
-        (3.11)", "duration": "0 minutes 25 seconds"}, {"name": "self_assign_by_comment
-        / add_assignee", "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels
-        / add_label", "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels
-        / remove_label", "duration": "0 minutes 0 seconds"}, {"name": "self_assign_by_comment
-        / add_assignee", "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels
-        / add_label", "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels
-        / remove_label", "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels
-        / add_label", "duration": "-1 minutes 51 seconds"}, {"name": "self_assign_by_comment
-        / add_assignee", "duration": "-1 minutes 51 seconds"}, {"name": "add_remove_labels
-        / remove_label", "duration": "-1 minutes 50 seconds"}]}'
+    build_details: '{"total_duration": "0 minutes 21 seconds", "checks": [{"name":
+        "quality", "duration": "0 minutes 21 seconds"}, {"name": "py311", "duration":
+        "0 minutes 11 seconds"}, {"name": "py312", "duration": "0 minutes 10 seconds"}]}'
     code_of_conduct: Other
-    contributor_count_90d: 0
+    contributor_count_90d: 2
     created_at: 2020-04-06 17:49:34
     default_branch: master
     default_branch_ci_state: SUCCESS
     description: A flask web application to handle pull request webhook events and
         send notification when watched files are changed
-    disk_usage_kb: 78
+    disk_usage_kb: 176
     first_timer_median_first_response_seconds: 102205
-    first_timer_prs_90d: 1
+    first_timer_prs_90d: 2
     fork_count: 4
     good_first_issues_open: 0
     has_issues: true
@@ -100,14 +92,14 @@ github:
     issues_open: 0
     issues_opened_90d: 0
     issues_stale_open_180d: 0
-    last_push: 2026-05-30 15:32:44
+    last_push: 2026-12-06 20:16:02
     license: GNU AGPLv3
     median_pr_response_seconds: 102205
-    oldest_open_pr_days: 19
-    pr_closure_ratio_90d: 0.0
-    pr_opened_90d: 1
-    prs_open: 1
-    pulls_count: 1
+    median_pr_time_to_merge_seconds: 881034
+    pr_closure_ratio_90d: 1.0
+    pr_opened_90d: 2
+    prs_open: 0
+    pulls_count: 0
     release_count_12mo: 0
 github_actions: true
 language_bytes:
@@ -115,9 +107,9 @@ language_bytes:
     dockerfile: 0
     html: 0
     javascript: 0
-    makefile: 618
-    python: 27452
-    shell: 453
+    makefile: 679
+    python: 27459
+    shell: 735
 makefile:
     pip-installed: false
     quality: false
@@ -126,7 +118,7 @@ makefile:
     test: true
     test-js: false
     test-python: false
-    upgrade: false
+    upgrade: true
 npm_package: ''
 org_name: openedx
 ownership:
@@ -143,6 +135,7 @@ readme:
     getting-help: false
     good_links:
     - https://developer.github.com/webhooks/creating/
+    - https://docs.astral.sh/uv/
     - https://github.com/settings/tokens
     - https://github.com/lgp171188/custom_templates
     irc-missing: true
@@ -165,7 +158,7 @@ setup_py:
     python_versions: []
 tox_ini:
     has_section:
-        testenv: false
-        testenv:quality: false
-        tox: false
+        testenv: true
+        testenv:quality: true
+        tox: true
     uses_whitelist_externals: false

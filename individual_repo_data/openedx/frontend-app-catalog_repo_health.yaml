@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-06
+TIMESTAMP: 2026-12-12
 dependabot:
     exists: true
     has_ecosystem:
@@ -66,33 +66,27 @@ exists:
     transifex_config: false
 git:
     absence_factor_365d: 1
-    commits_365d: 37
-    lockfile_age_days: 45
+    commits_365d: 38
+    lockfile_age_days: 51
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 5
-    build_details: '{"total_duration": "1646 minutes 49 seconds", "checks": [{"name":
-        "test", "duration": "1 minutes 42 seconds"}, {"name": "Release", "duration":
-        "0 minutes 30 seconds"}, {"name": "version-check / version-check", "duration":
-        "0 minutes 9 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
-        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
-        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
-        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
-        "duration": "-1 minutes 53 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "-1 minutes 51 seconds"}]}'
+    build_details: '{"total_duration": "4 minutes 19 seconds", "checks": [{"name":
+        "test", "duration": "2 minutes 3 seconds"}, {"name": "Release", "duration":
+        "1 minutes 20 seconds"}, {"name": "version-check / version-check", "duration":
+        "0 minutes 5 seconds"}]}'
     code_of_conduct: Other
-    contributor_count_90d: 5
+    contributor_count_90d: 6
     created_at: 2025-05-05 20:11:00
     default_branch: master
     default_branch_ci_state: SUCCESS
     description: ''
-    disk_usage_kb: 40656
-    first_timer_median_first_response_seconds: 235296
-    first_timer_prs_90d: 7
-    fork_count: 26
+    disk_usage_kb: 40684
+    first_timer_median_first_response_seconds: 236583
+    first_timer_prs_90d: 6
+    fork_count: 25
     good_first_issues_open: 0
     has_issues: true
     has_wiki: false
@@ -102,25 +96,25 @@ github:
     is_locked: false
     is_private: false
     issue_closure_ratio_90d: 0.0
-    issues_open: 25
-    issues_opened_90d: 6
+    issues_open: 26
+    issues_opened_90d: 7
     issues_stale_open_180d: 9
-    last_push: 2026-12-01 18:06:22
+    last_push: 2026-12-11 19:23:37
     license: GNU AGPLv3
-    median_pr_response_seconds: 218238
-    median_pr_time_to_merge_seconds: 316759
-    oldest_open_pr_days: 206
-    pr_closure_ratio_90d: 0.5263
-    pr_opened_90d: 19
-    prs_open: 14
-    pulls_count: 14
-    release_count_12mo: 14
+    median_pr_response_seconds: 226123
+    median_pr_time_to_merge_seconds: 1676836
+    oldest_open_pr_days: 212
+    pr_closure_ratio_90d: 0.6667
+    pr_opened_90d: 21
+    prs_open: 10
+    pulls_count: 10
+    release_count_12mo: 17
 github_actions: true
 language_bytes:
     css: 0
     dockerfile: 0
     html: 256
-    javascript: 4273
+    javascript: 4228
     makefile: 1705
     python: 0
     shell: 0

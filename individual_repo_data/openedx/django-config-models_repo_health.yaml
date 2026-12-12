@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-06
+TIMESTAMP: 2026-12-12
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,33 +61,27 @@ exists:
 git:
     absence_factor_365d: 3
     commits_365d: 5
-    lockfile_age_days: 29
+    lockfile_age_days: 35
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 21
-    build_details: '{"total_duration": "5538 minutes 52 seconds", "checks": [{"name":
-        "release", "duration": "1 minutes 30 seconds"}, {"name": "Dependabot", "duration":
-        "0 minutes 56 seconds"}, {"name": "Dependabot", "duration": "0 minutes 56
-        seconds"}, {"name": "Dependabot", "duration": "0 minutes 56 seconds"}, {"name":
-        "Dependabot", "duration": "0 minutes 54 seconds"}, {"name": "Dependabot",
-        "duration": "0 minutes 53 seconds"}, {"name": "Dependabot", "duration": "0
-        minutes 51 seconds"}, {"name": "Dependabot", "duration": "0 minutes 48 seconds"},
-        {"name": "Dependabot", "duration": "0 minutes 42 seconds"}, {"name": "run_ci
-        / tests (ubuntu-latest, 3.12, docs)", "duration": "0 minutes 28 seconds"},
-        {"name": "run_ci / tests (ubuntu-latest, 3.12, quality)", "duration": "0 minutes
-        26 seconds"}, {"name": "run_ci / tests (ubuntu-latest, 3.12, django52-drflatest)",
-        "duration": "0 minutes 22 seconds"}, {"name": "run_ci / tests (ubuntu-latest,
-        3.12, check_keywords)", "duration": "0 minutes 15 seconds"}, {"name": "publish_to_pypi",
-        "duration": "-1 minutes 59 seconds"}]}'
+    build_details: '{"total_duration": "6 minutes 33 seconds", "checks": [{"name":
+        "release", "duration": "1 minutes 34 seconds"}, {"name": "run_ci / tests (ubuntu-latest,
+        3.12, docs)", "duration": "0 minutes 31 seconds"}, {"name": "run_ci / tests
+        (ubuntu-latest, 3.12, quality)", "duration": "0 minutes 28 seconds"}, {"name":
+        "run_ci / tests (ubuntu-latest, 3.12, django52-drflatest)", "duration": "0
+        minutes 18 seconds"}, {"name": "run_ci / tests (ubuntu-latest, 3.12, check_keywords)",
+        "duration": "0 minutes 15 seconds"}, {"name": "publish_to_pypi", "duration":
+        "0 minutes 0 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 5
     created_at: 2016-10-06 17:42:39
     default_branch: master
     default_branch_ci_state: SUCCESS
     description: Configuration models for Django allowing config management with auditing.
-    disk_usage_kb: 1667
+    disk_usage_kb: 1678
     first_timer_prs_90d: 0
     fork_count: 23
     good_first_issues_open: 0
@@ -98,16 +92,17 @@ github:
     is_fork: false
     is_locked: false
     is_private: false
-    issues_open: 4
-    issues_opened_90d: 0
+    issue_closure_ratio_90d: 0.0
+    issues_open: 5
+    issues_opened_90d: 1
     issues_stale_open_180d: 4
-    last_push: 2026-12-04 11:04:20
+    last_push: 2026-12-11 19:23:02
     license: GNU AGPLv3
     median_pr_response_seconds: 159078
-    median_pr_time_to_merge_seconds: 281024
-    oldest_open_pr_days: 29
-    pr_closure_ratio_90d: 0.5385
-    pr_opened_90d: 26
+    median_pr_time_to_merge_seconds: 280809
+    oldest_open_pr_days: 35
+    pr_closure_ratio_90d: 0.5862
+    pr_opened_90d: 29
     prs_open: 12
     pulls_count: 12
     release_count_12mo: 2

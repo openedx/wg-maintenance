@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-06
+TIMESTAMP: 2026-12-12
 dependabot:
     exists: true
     has_ecosystem:
@@ -59,35 +59,47 @@ exists:
     tox.ini: true
     transifex_config: false
 git:
-    absence_factor_365d: 2
-    commits_365d: 7
-    lockfile_age_days: 1
+    absence_factor_365d: 1
+    commits_365d: 9
+    lockfile_age_days: 7
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 6
-    build_details: '{"total_duration": "312 minutes 0 seconds", "checks": [{"name":
-        "release", "duration": "1 minutes 29 seconds"}, {"name": "Dependabot", "duration":
-        "0 minutes 39 seconds"}, {"name": "run_ci / tests (ubuntu-latest, 3.12, docs)",
-        "duration": "0 minutes 24 seconds"}, {"name": "run_ci / tests (ubuntu-latest,
-        3.12, quality)", "duration": "0 minutes 22 seconds"}, {"name": "run_ci / tests
-        (ubuntu-latest, 3.12, django52)", "duration": "0 minutes 20 seconds"}, {"name":
-        "run_ci / tests (ubuntu-latest, 3.12, django60)", "duration": "0 minutes 17
-        seconds"}, {"name": "publish_to_pypi", "duration": "0 minutes 13 seconds"},
-        {"name": "run_ci / tests (ubuntu-latest, 3.12, pii_check)", "duration": "0
-        minutes 11 seconds"}, {"name": "run_ci / all required checks passed", "duration":
-        "0 minutes 3 seconds"}]}'
+    branch_count: 5
+    build_details: '{"total_duration": "1059 minutes 6 seconds", "checks": [{"name":
+        "release", "duration": "1 minutes 34 seconds"}, {"name": "run_ci / tests (ubuntu-latest,
+        3.12, quality)", "duration": "0 minutes 25 seconds"}, {"name": "run_ci / tests
+        (ubuntu-latest, 3.12, docs)", "duration": "0 minutes 25 seconds"}, {"name":
+        "run_ci / tests (ubuntu-latest, 3.12, pii_check)", "duration": "0 minutes
+        23 seconds"}, {"name": "run_ci / tests (ubuntu-latest, 3.12, django52)", "duration":
+        "0 minutes 21 seconds"}, {"name": "run_ci / tests (ubuntu-latest, 3.12, django60)",
+        "duration": "0 minutes 18 seconds"}, {"name": "publish_to_pypi", "duration":
+        "0 minutes 14 seconds"}, {"name": "run_ci / all required checks passed", "duration":
+        "0 minutes 3 seconds"}, {"name": "add_remove_labels / add_label", "duration":
+        "0 minutes 0 seconds"}, {"name": "add_remove_labels / add_label", "duration":
+        "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label", "duration":
+        "-1 minutes 59 seconds"}, {"name": "routeissue / add_and_notify", "duration":
+        "-1 minutes 59 seconds"}, {"name": "routeissue / add_label", "duration": "-1
+        minutes 59 seconds"}, {"name": "add_remove_labels / remove_label", "duration":
+        "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label", "duration":
+        "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label", "duration":
+        "-1 minutes 59 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "duration": "-1 minutes 55 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "duration": "-1 minutes 53 seconds"}, {"name": "add_remove_labels / add_label",
+        "duration": "-1 minutes 52 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "duration": "-1 minutes 50 seconds"}, {"name": "add_remove_labels / remove_label",
+        "duration": "-1 minutes 50 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 7
     created_at: 2026-09-02 13:48:15
     default_branch: main
     default_branch_ci_state: FAILURE
     description: This is intended to be a long-term successor to edx-search.
-    disk_usage_kb: 364
+    disk_usage_kb: 402
     first_timer_median_first_response_seconds: 4494316
     first_timer_prs_90d: 2
-    fork_count: 4
+    fork_count: 5
     good_first_issues_open: 0
     has_issues: true
     has_wiki: false
@@ -96,21 +108,21 @@ github:
     is_fork: false
     is_locked: false
     is_private: false
-    issue_closure_ratio_90d: 0.3571
-    issues_open: 9
-    issues_opened_90d: 14
+    issue_closure_ratio_90d: 0.4118
+    issues_open: 10
+    issues_opened_90d: 17
     issues_stale_open_180d: 0
-    last_push: 2026-12-05 05:32:22
+    last_push: 2026-12-10 21:34:11
     license: GNU AGPLv3
     median_issue_first_response_seconds: 4134520
-    median_pr_response_seconds: 170474
-    median_pr_time_to_merge_seconds: 425812
-    oldest_open_pr_days: 63
-    pr_closure_ratio_90d: 0.6667
-    pr_opened_90d: 27
-    prs_open: 9
-    pulls_count: 9
-    release_count_12mo: 10
+    median_pr_response_seconds: 86958
+    median_pr_time_to_merge_seconds: 425989
+    oldest_open_pr_days: 69
+    pr_closure_ratio_90d: 0.6471
+    pr_opened_90d: 34
+    prs_open: 12
+    pulls_count: 12
+    release_count_12mo: 13
 github_actions: true
 language_bytes:
     css: 0
@@ -118,7 +130,7 @@ language_bytes:
     html: 0
     javascript: 0
     makefile: 3110
-    python: 135969
+    python: 143055
     shell: 0
 makefile:
     pip-installed: false

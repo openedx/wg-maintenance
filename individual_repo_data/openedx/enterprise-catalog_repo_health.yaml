@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-06
+TIMESTAMP: 2026-12-12
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,35 +61,23 @@ exists:
 git:
     absence_factor_365d: 1
     commits_365d: 23
-    lockfile_age_days: 44
+    lockfile_age_days: 4
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 84
-    build_details: '{"total_duration": "5617 minutes 12 seconds", "checks": [{"name":
-        "build (3.12, django52)", "duration": "4 minutes 49 seconds"}, {"name": "check
-        migration for MySql8 (ubuntu-latest, 3.12)", "duration": "0 minutes 18 seconds"},
-        {"name": "add_remove_labels / add_label", "duration": "0 minutes 0 seconds"},
-        {"name": "add_remove_labels / remove_label", "duration": "0 minutes 0 seconds"},
-        {"name": "add_remove_labels / add_label", "duration": "-1 minutes 59 seconds"},
-        {"name": "add_remove_labels / remove_label", "duration": "-1 minutes 59 seconds"},
-        {"name": "self_assign_by_comment / add_assignee", "duration": "-1 minutes
-        59 seconds"}, {"name": "add_remove_labels / add_label", "duration": "-1 minutes
-        59 seconds"}, {"name": "add_remove_labels / remove_label", "duration": "-1
-        minutes 59 seconds"}, {"name": "self_assign_by_comment / add_assignee", "duration":
-        "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label", "duration":
-        "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label", "duration":
-        "-1 minutes 54 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "-1 minutes 52 seconds"}]}'
+    branch_count: 82
+    build_details: '{"total_duration": "4 minutes 36 seconds", "checks": [{"name":
+        "build (3.12, django52)", "duration": "4 minutes 36 seconds"}, {"name": "check
+        migration for MySql8 (ubuntu-latest, 3.12)", "duration": "0 minutes 58 seconds"}]}'
     code_of_conduct: Other
-    contributor_count_90d: 9
+    contributor_count_90d: 10
     created_at: 2019-12-10 15:58:48
     default_branch: master
-    default_branch_ci_state: FAILURE
+    default_branch_ci_state: SUCCESS
     description: A Django-based microservice for handling Enterprise catalogs, associating
         enterprise customers with curated courses from the full course catalog.
-    disk_usage_kb: 48824
+    disk_usage_kb: 48830
     first_timer_prs_90d: 0
     fork_count: 28
     good_first_issues_open: 0
@@ -103,15 +91,15 @@ github:
     issues_open: 0
     issues_opened_90d: 0
     issues_stale_open_180d: 0
-    last_push: 2026-11-30 02:15:50
+    last_push: 2026-12-07 14:57:20
     license: GNU AGPLv3
     median_pr_response_seconds: 72193
-    median_pr_time_to_merge_seconds: 35881
-    oldest_open_pr_days: 2112
-    pr_closure_ratio_90d: 0.8889
-    pr_opened_90d: 27
-    prs_open: 15
-    pulls_count: 15
+    median_pr_time_to_merge_seconds: 35984
+    oldest_open_pr_days: 2118
+    pr_closure_ratio_90d: 0.9655
+    pr_opened_90d: 29
+    prs_open: 13
+    pulls_count: 13
     release_count_12mo: 3
 github_actions: true
 language_bytes:
@@ -120,7 +108,7 @@ language_bytes:
     html: 0
     javascript: 0
     makefile: 6737
-    python: 1433834
+    python: 1434019
     shell: 2683
 makefile:
     pip-installed: false

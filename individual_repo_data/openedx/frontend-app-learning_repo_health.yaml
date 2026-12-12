@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-06
+TIMESTAMP: 2026-12-12
 dependabot:
     exists: true
     has_ecosystem:
@@ -13,7 +13,7 @@ dependencies:
         list: ''
     js:
         count: 16
-        list: '{"@edx/frontend-lib-special-exams": "^5.0.0", "@edx/openedx-atlas":
+        list: '{"@edx/frontend-lib-special-exams": "^5.0.0 || 0.0.0-dev", "@edx/openedx-atlas":
             "^0.7.0", "@fortawesome/fontawesome-svg-core": "^6.7.2", "@fortawesome/free-brands-svg-icons":
             "^5.15.4", "@fortawesome/free-regular-svg-icons": "^5.15.4", "@fortawesome/free-solid-svg-icons":
             "^5.15.4", "@fortawesome/react-fontawesome": "^0.2.6", "classnames": "^2.5.1",
@@ -25,7 +25,7 @@ dependencies:
         list: '{}'
     js.dev:
         count: 17
-        list: '{"@edx/browserslist-config": "^1.5.0", "@openedx/frontend-base": "^2.0.0-alpha.20
+        list: '{"@edx/browserslist-config": "^1.5.0", "@openedx/frontend-base": "^2.0.0-alpha.23
             || 0.0.0-dev", "@openedx/paragon": "^23 || 0.0.0-dev", "@testing-library/jest-dom":
             "^6.9.1", "@testing-library/react": "^16.3.0", "@testing-library/user-event":
             "^14.6.1", "@types/jest": "^29.5.14", "@types/react": "^18", "@types/react-dom":
@@ -72,34 +72,31 @@ exists:
     transifex_config: false
 git:
     absence_factor_365d: 1
-    commits_365d: 102
-    lockfile_age_days: 3
+    commits_365d: 109
+    lockfile_age_days: 0
 github:
     allows_merge_commit: false
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 73
-    build_details: '{"total_duration": "15 minutes 21 seconds", "checks": [{"name":
-        "tests", "duration": "2 minutes 6 seconds"}, {"name": "Release", "duration":
-        "0 minutes 32 seconds"}, {"name": "version-check / version-check", "duration":
-        "0 minutes 8 seconds"}, {"name": "add_remove_labels / add_label", "duration":
-        "0 minutes 0 seconds"}, {"name": "add_remove_labels / remove_label", "duration":
-        "0 minutes 0 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "0 minutes 0 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
-        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
-        "duration": "-1 minutes 53 seconds"}]}'
+    build_details: '{"total_duration": "2 minutes 38 seconds", "checks": [{"name":
+        "tests", "duration": "2 minutes 38 seconds"}, {"name": "Release", "duration":
+        "1 minutes 55 seconds"}, {"name": "version-check / version-check", "duration":
+        "0 minutes 4 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels / remove_label",
+        "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels / add_label",
+        "duration": "0 minutes 0 seconds"}]}'
     code_of_conduct: Other
-    contributor_count_90d: 10
+    contributor_count_90d: 12
     created_at: 2019-04-30 20:28:43
     default_branch: master
     default_branch_ci_state: SUCCESS
     description: Front-end for the Open edX course experience, implemented using React
         and Paragon.
-    disk_usage_kb: 23175
-    first_timer_median_first_response_seconds: 720410
-    first_timer_prs_90d: 12
-    fork_count: 341
+    disk_usage_kb: 23680
+    first_timer_median_first_response_seconds: 1394467
+    first_timer_prs_90d: 6
+    fork_count: 343
     good_first_issues_open: 0
     has_issues: true
     has_wiki: false
@@ -108,27 +105,27 @@ github:
     is_fork: false
     is_locked: false
     is_private: false
-    issue_closure_ratio_90d: 0.6477
+    issue_closure_ratio_90d: 0.6667
     issues_open: 73
-    issues_opened_90d: 88
+    issues_opened_90d: 87
     issues_stale_open_180d: 0
-    last_push: 2026-12-03 15:05:00
+    last_push: 2026-12-12 03:30:17
     license: GNU AGPLv3
     median_issue_first_response_seconds: 3754812
-    median_pr_response_seconds: 345028
-    median_pr_time_to_merge_seconds: 65209
-    oldest_open_pr_days: 1334
-    pr_closure_ratio_90d: 0.8
+    median_pr_response_seconds: 347531
+    median_pr_time_to_merge_seconds: 66571
+    oldest_open_pr_days: 1340
+    pr_closure_ratio_90d: 0.82
     pr_opened_90d: 100
-    prs_open: 44
-    pulls_count: 44
-    release_count_12mo: 3
+    prs_open: 41
+    pulls_count: 41
+    release_count_12mo: 8
 github_actions: true
 language_bytes:
     css: 0
     dockerfile: 0
     html: 261
-    javascript: 1129470
+    javascript: 1132318
     makefile: 1786
     python: 0
     shell: 0

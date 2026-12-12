@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-06
+TIMESTAMP: 2026-12-12
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,20 +61,20 @@ exists:
 git:
     absence_factor_365d: 3
     commits_365d: 15
-    lockfile_age_days: 32
+    lockfile_age_days: 38
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 25
-    build_details: '{"total_duration": "5911 minutes 11 seconds", "checks": [{"name":
-        "release", "duration": "1 minutes 27 seconds"}, {"name": "run_ci / tests (ubuntu-latest,
-        3.12, docs)", "duration": "0 minutes 27 seconds"}, {"name": "run_ci / tests
-        (ubuntu-latest, 3.12, quality)", "duration": "0 minutes 23 seconds"}, {"name":
-        "run_ci / tests (ubuntu-latest, 3.12, django42)", "duration": "0 minutes 19
+    build_details: '{"total_duration": "74 minutes 40 seconds", "checks": [{"name":
+        "release", "duration": "1 minutes 15 seconds"}, {"name": "run_ci / tests (ubuntu-latest,
+        3.12, docs)", "duration": "0 minutes 31 seconds"}, {"name": "run_ci / tests
+        (ubuntu-latest, 3.12, quality)", "duration": "0 minutes 28 seconds"}, {"name":
+        "run_ci / tests (ubuntu-latest, 3.12, django42)", "duration": "0 minutes 20
         seconds"}, {"name": "run_ci / tests (ubuntu-latest, 3.12, django52)", "duration":
-        "0 minutes 18 seconds"}, {"name": "publish_to_pypi", "duration": "-1 minutes
-        59 seconds"}, {"name": "self_assign_by_comment / add_assignee", "duration":
+        "0 minutes 19 seconds"}, {"name": "publish_to_pypi", "duration": "0 minutes
+        0 seconds"}, {"name": "self_assign_by_comment / add_assignee", "duration":
         "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label", "duration":
         "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label", "duration":
         "-1 minutes 59 seconds"}]}'
@@ -84,8 +84,8 @@ github:
     default_branch: main
     default_branch_ci_state: SUCCESS
     description: Open edX events from the Hooks Extensions Framework
-    disk_usage_kb: 1682
-    first_timer_median_first_response_seconds: 1453469
+    disk_usage_kb: 1687
+    first_timer_median_first_response_seconds: 860851
     first_timer_prs_90d: 2
     fork_count: 34
     good_first_issues_open: 0
@@ -99,13 +99,13 @@ github:
     issues_open: 50
     issues_opened_90d: 0
     issues_stale_open_180d: 49
-    last_push: 2026-11-30 14:49:07
+    last_push: 2026-12-07 14:50:43
     license: Apache License 2.0
-    median_pr_response_seconds: 1453469
-    median_pr_time_to_merge_seconds: 54882
-    oldest_open_pr_days: 1935
-    pr_closure_ratio_90d: 0.8696
-    pr_opened_90d: 23
+    median_pr_response_seconds: 860851
+    median_pr_time_to_merge_seconds: 50888
+    oldest_open_pr_days: 1941
+    pr_closure_ratio_90d: 0.88
+    pr_opened_90d: 25
     prs_open: 10
     pulls_count: 10
     release_count_12mo: 5

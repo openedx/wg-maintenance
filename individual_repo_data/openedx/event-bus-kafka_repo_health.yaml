@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-06
+TIMESTAMP: 2026-12-12
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,37 +61,37 @@ exists:
 git:
     absence_factor_365d: 2
     commits_365d: 24
-    lockfile_age_days: 44
+    lockfile_age_days: 50
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 10
-    build_details: '{"total_duration": "690 minutes 7 seconds", "checks": [{"name":
-        "release", "duration": "1 minutes 21 seconds"}, {"name": "call-upgrade-python-requirements-workflow
-        / upgrade_requirements", "duration": "1 minutes 16 seconds"}, {"name": "run_tests
-        / docs", "duration": "0 minutes 28 seconds"}, {"name": "run_tests / django52",
-        "duration": "0 minutes 28 seconds"}, {"name": "run_tests / quality", "duration":
-        "0 minutes 27 seconds"}, {"name": "run_tests / django42", "duration": "0 minutes
-        22 seconds"}, {"name": "run_tests / pii_check", "duration": "0 minutes 15
+    build_details: '{"total_duration": "685 minutes 44 seconds", "checks": [{"name":
+        "release", "duration": "1 minutes 37 seconds"}, {"name": "call-upgrade-python-requirements-workflow
+        / upgrade_requirements", "duration": "1 minutes 7 seconds"}, {"name": "run_tests
+        / quality", "duration": "0 minutes 27 seconds"}, {"name": "run_tests / docs",
+        "duration": "0 minutes 23 seconds"}, {"name": "run_tests / django52", "duration":
+        "0 minutes 23 seconds"}, {"name": "run_tests / django42", "duration": "0 minutes
+        21 seconds"}, {"name": "run_tests / pii_check", "duration": "0 minutes 17
         seconds"}, {"name": "self_assign_by_comment / add_assignee", "duration": "0
         minutes 0 seconds"}, {"name": "add_remove_labels / remove_label", "duration":
         "0 minutes 0 seconds"}, {"name": "add_remove_labels / add_label", "duration":
         "0 minutes 0 seconds"}, {"name": "add_remove_labels / remove_label", "duration":
-        "0 minutes 0 seconds"}, {"name": "add_remove_labels / add_label", "duration":
-        "0 minutes 0 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels / add_label",
-        "duration": "0 minutes 0 seconds"}, {"name": "publish_to_pypi", "duration":
+        "0 minutes 0 seconds"}, {"name": "publish_to_pypi", "duration": "-1 minutes
+        59 seconds"}, {"name": "add_remove_labels / add_label", "duration": "-1 minutes
+        59 seconds"}, {"name": "add_remove_labels / remove_label", "duration": "-1
+        minutes 59 seconds"}, {"name": "add_remove_labels / add_label", "duration":
         "-1 minutes 59 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
-        "duration": "-1 minutes 50 seconds"}]}'
+        "duration": "-1 minutes 59 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "duration": "-1 minutes 51 seconds"}]}'
     code_of_conduct: Other
-    contributor_count_90d: 5
+    contributor_count_90d: 4
     created_at: 2022-06-11 18:50:06
     default_branch: main
     default_branch_ci_state: SUCCESS
     description: Kafka implementation for Open edX event bus
-    disk_usage_kb: 746
+    disk_usage_kb: 751
     first_timer_prs_90d: 0
     fork_count: 8
     good_first_issues_open: 0
@@ -106,12 +106,12 @@ github:
     issues_open: 10
     issues_opened_90d: 2
     issues_stale_open_180d: 8
-    last_push: 2026-12-01 02:22:09
+    last_push: 2026-12-08 02:16:38
     license: GNU AGPLv3
-    median_pr_time_to_merge_seconds: 192249
-    oldest_open_pr_days: 1314
-    pr_closure_ratio_90d: 0.9333
-    pr_opened_90d: 15
+    median_pr_time_to_merge_seconds: 115899
+    oldest_open_pr_days: 1320
+    pr_closure_ratio_90d: 0.9412
+    pr_opened_90d: 17
     prs_open: 4
     pulls_count: 4
     release_count_12mo: 1
