@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-14
+TIMESTAMP: 2026-12-15
 dependabot:
     exists: true
     has_ecosystem:
@@ -60,32 +60,27 @@ exists:
     transifex_config: false
 git:
     absence_factor_365d: 2
-    commits_365d: 8
-    lockfile_age_days: 8
+    commits_365d: 7
+    lockfile_age_days: 2
 github:
     allows_merge_commit: true
     allows_rebase_merge: false
     allows_squash_merge: false
-    branch_count: 11
-    build_details: '{"total_duration": "8281 minutes 11 seconds", "checks": [{"name":
-        "call-upgrade-python-requirements-workflow / upgrade_requirements", "duration":
-        "1 minutes 20 seconds"}, {"name": "release", "duration": "1 minutes 17 seconds"},
-        {"name": "update-uv-graph", "duration": "0 minutes 34 seconds"}, {"name":
-        "run_tests / quality", "duration": "0 minutes 22 seconds"}, {"name": "run_tests
-        / django52", "duration": "0 minutes 15 seconds"}, {"name": "run_tests / coverage",
-        "duration": "0 minutes 13 seconds"}, {"name": "run_tests / django42", "duration":
-        "0 minutes 13 seconds"}, {"name": "publish_to_pypi", "duration": "0 minutes
-        0 seconds"}, {"name": "self_assign_by_comment / add_assignee", "duration":
-        "0 minutes 0 seconds"}, {"name": "add_remove_labels / add_label", "duration":
-        "0 minutes 0 seconds"}, {"name": "add_remove_labels / remove_label", "duration":
-        "-1 minutes 53 seconds"}]}'
+    branch_count: 10
+    build_details: '{"total_duration": "1 minutes 51 seconds", "checks": [{"name":
+        "release", "duration": "1 minutes 23 seconds"}, {"name": "update-uv-graph",
+        "duration": "0 minutes 37 seconds"}, {"name": "run_tests / quality", "duration":
+        "0 minutes 25 seconds"}, {"name": "run_tests / django42", "duration": "0 minutes
+        11 seconds"}, {"name": "run_tests / coverage", "duration": "0 minutes 11 seconds"},
+        {"name": "run_tests / django52", "duration": "0 minutes 10 seconds"}, {"name":
+        "publish_to_pypi", "duration": "0 minutes 0 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 5
     created_at: 2020-01-27 18:10:28
     default_branch: master
     default_branch_ci_state: SUCCESS
     description: ''
-    disk_usage_kb: 1576
+    disk_usage_kb: 1577
     first_timer_prs_90d: 0
     fork_count: 28
     good_first_issues_open: 0
@@ -99,14 +94,14 @@ github:
     issues_open: 0
     issues_opened_90d: 0
     issues_stale_open_180d: 0
-    last_push: 2026-12-13 00:30:51
+    last_push: 2026-12-14 06:00:50
     license: GNU AGPLv3
-    median_pr_time_to_merge_seconds: 105520
-    oldest_open_pr_days: 93
-    pr_closure_ratio_90d: 0.9333
+    median_pr_time_to_merge_seconds: 105614
+    oldest_open_pr_days: 94
+    pr_closure_ratio_90d: 1.0
     pr_opened_90d: 15
-    prs_open: 2
-    pulls_count: 2
+    prs_open: 1
+    pulls_count: 1
     release_count_12mo: 5
 github_actions: true
 language_bytes:

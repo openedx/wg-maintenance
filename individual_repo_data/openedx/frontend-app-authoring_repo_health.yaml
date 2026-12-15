@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-14
+TIMESTAMP: 2026-12-15
 dependabot:
     exists: true
     has_ecosystem:
@@ -98,25 +98,25 @@ exists:
     transifex_config: false
 git:
     absence_factor_365d: 8
-    commits_365d: 249
-    lockfile_age_days: 0
+    commits_365d: 250
+    lockfile_age_days: 1
 github:
     allows_merge_commit: false
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 34
-    build_details: '{"total_duration": "2 minutes 32 seconds", "checks": [{"name":
-        "Dependabot", "duration": "1 minutes 8 seconds"}, {"name": "add_remove_labels
-        / add_label", "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels
-        / remove_label", "duration": "0 minutes 0 seconds"}, {"name": "self_assign_by_comment
-        / add_assignee", "duration": "-1 minutes 59 seconds"}]}'
+    build_details: '{"total_duration": "11 minutes 43 seconds", "checks": [{"name":
+        "tests", "duration": "11 minutes 29 seconds"}, {"name": "coverage", "duration":
+        "0 minutes 12 seconds"}, {"name": "version-check / version-check", "duration":
+        "0 minutes 10 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 29
     created_at: 2020-05-06 18:34:51
     default_branch: master
+    default_branch_ci_state: SUCCESS
     description: Front-end for the Open edX Studio experience, implemented in React
         and Paragon.
-    disk_usage_kb: 55297
+    disk_usage_kb: 55314
     first_timer_median_first_response_seconds: 60226
     first_timer_prs_90d: 8
     fork_count: 234
@@ -131,13 +131,13 @@ github:
     issue_closure_ratio_90d: 0.12
     issues_open: 274
     issues_opened_90d: 25
-    issues_stale_open_180d: 25
-    last_push: 2026-12-14 00:24:57
+    issues_stale_open_180d: 28
+    last_push: 2026-12-15 02:51:37
     license: GNU AGPLv3
     median_issue_first_response_seconds: 206034
     median_pr_response_seconds: 90849
-    median_pr_time_to_merge_seconds: 176094
-    oldest_open_pr_days: 960
+    median_pr_time_to_merge_seconds: 204934
+    oldest_open_pr_days: 961
     pr_closure_ratio_90d: 0.68
     pr_opened_90d: 100
     prs_open: 51
@@ -148,7 +148,7 @@ language_bytes:
     css: 0
     dockerfile: 0
     html: 388
-    javascript: 2312396
+    javascript: 2312857
     makefile: 1967
     python: 0
     shell: 0
@@ -186,6 +186,7 @@ readme:
         (Caused by NameResolutionError("HTTPSConnection(host=''cdn.example.com'',
         port=443): Failed to resolve ''cdn.example.com'' ([Errno -5] No address associated
         with hostname)"))'
+    - 'https://travis-ci.com/edx/frontend-app-course-authoring: 404'
     - 'https://openedx.slack.com/: 403'
     - 'https://openedx.slack.com/archives/C04BM6YC7A6: 403'
     - 'https://open-edx-backstage.herokuapp.com/catalog/default/component/frontend-app-course-authoring:
@@ -207,7 +208,6 @@ readme:
     - https://github.com/overhangio/tutor-mfe?tab=readme-ov-file
     - https://github.com/Automattic/node-canvas/issues/1733
     - https://api.travis-ci.com/edx/frontend-app-course-authoring.svg?branch=master
-    - https://travis-ci.com/edx/frontend-app-course-authoring
     - https://codecov.io/gh/edx/frontend-app-course-authoring/branch/master/graph/badge.svg
     - https://codecov.io/gh/edx/frontend-app-course-authoring
     - https://img.shields.io/npm/l/@edx/frontend-app-authoring.svg
