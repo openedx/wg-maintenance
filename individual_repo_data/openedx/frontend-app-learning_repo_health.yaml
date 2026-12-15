@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-14
+TIMESTAMP: 2026-12-15
 dependabot:
     exists: true
     has_ecosystem:
@@ -72,25 +72,31 @@ exists:
     transifex_config: false
 git:
     absence_factor_365d: 1
-    commits_365d: 109
-    lockfile_age_days: 0
+    commits_365d: 111
+    lockfile_age_days: 1
 github:
     allows_merge_commit: false
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 73
-    build_details: '{"total_duration": "0 minutes 0 seconds", "checks": [{"name":
-        "add_remove_labels / add_label", "duration": "0 minutes 0 seconds"}, {"name":
-        "add_remove_labels / remove_label", "duration": "-1 minutes 59 seconds"},
-        {"name": "self_assign_by_comment / add_assignee", "duration": "-1 minutes
-        59 seconds"}]}'
+    build_details: '{"total_duration": "2 minutes 57 seconds", "checks": [{"name":
+        "tests", "duration": "2 minutes 57 seconds"}, {"name": "Release", "duration":
+        "1 minutes 58 seconds"}, {"name": "version-check / version-check", "duration":
+        "0 minutes 6 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "duration": "0 minutes 0 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels / remove_label",
+        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
+        "duration": "-1 minutes 53 seconds"}, {"name": "add_remove_labels / add_label",
+        "duration": "-1 minutes 52 seconds"}, {"name": "add_remove_labels / remove_label",
+        "duration": "-1 minutes 51 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 12
     created_at: 2019-04-30 20:28:43
     default_branch: master
+    default_branch_ci_state: SUCCESS
     description: Front-end for the Open edX course experience, implemented using React
         and Paragon.
-    disk_usage_kb: 23682
+    disk_usage_kb: 23730
     first_timer_median_first_response_seconds: 1394467
     first_timer_prs_90d: 6
     fork_count: 342
@@ -106,23 +112,23 @@ github:
     issues_open: 73
     issues_opened_90d: 86
     issues_stale_open_180d: 0
-    last_push: 2026-12-14 00:44:44
+    last_push: 2026-12-14 19:32:38
     license: GNU AGPLv3
     median_issue_first_response_seconds: 3754812
     median_pr_response_seconds: 345028
-    median_pr_time_to_merge_seconds: 65209
-    oldest_open_pr_days: 1342
-    pr_closure_ratio_90d: 0.83
+    median_pr_time_to_merge_seconds: 66571
+    oldest_open_pr_days: 1343
+    pr_closure_ratio_90d: 0.84
     pr_opened_90d: 100
-    prs_open: 41
-    pulls_count: 41
-    release_count_12mo: 8
+    prs_open: 40
+    pulls_count: 40
+    release_count_12mo: 9
 github_actions: true
 language_bytes:
     css: 0
     dockerfile: 0
     html: 261
-    javascript: 1132318
+    javascript: 1142960
     makefile: 1786
     python: 0
     shell: 0
@@ -155,7 +161,7 @@ readme:
         port=443): Failed to resolve ''support.example.com'' ([Errno -5] No address
         associated with hostname)"))'
     - 'https://openedx.slack.com/: 403'
-    - 'https://openedx.slack.com/archives/C04BM6YC7A6: 403'
+    - 'https://openedx.slack.com/archives/C04BM6YC7A6: 429'
     getting-help: false
     good_links:
     - https://github.com/openedx/frontend-base

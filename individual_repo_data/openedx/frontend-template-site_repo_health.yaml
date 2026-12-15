@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-14
+TIMESTAMP: 2026-12-15
 dependabot:
     exists: false
     has_ecosystem:
@@ -71,26 +71,22 @@ exists:
     transifex_config: false
 git:
     absence_factor_365d: 1
-    commits_365d: 50
-    lockfile_age_days: 2
+    commits_365d: 51
+    lockfile_age_days: 0
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 2
-    build_details: '{"total_duration": "2575 minutes 14 seconds", "checks": [{"name":
-        "tests", "duration": "2 minutes 1 seconds"}, {"name": "update (release/verawood)",
-        "duration": "1 minutes 41 seconds"}, {"name": "update (main)", "duration":
-        "1 minutes 16 seconds"}, {"name": "update (main)", "duration": "1 minutes
-        6 seconds"}, {"name": "update (release/verawood)", "duration": "1 minutes
-        1 seconds"}]}'
+    build_details: '{"total_duration": "2 minutes 20 seconds", "checks": [{"name":
+        "tests", "duration": "2 minutes 20 seconds"}]}'
     code_of_conduct: Other
-    contributor_count_90d: 1
+    contributor_count_90d: 2
     created_at: 2025-06-27 13:43:21
     default_branch: main
     default_branch_ci_state: SUCCESS
     description: This repository is a template for Open edX frontend sites.
-    disk_usage_kb: 1229
+    disk_usage_kb: 1450
     first_timer_prs_90d: 0
     fork_count: 5
     good_first_issues_open: 0
@@ -101,17 +97,17 @@ github:
     is_fork: false
     is_locked: false
     is_private: false
-    issue_closure_ratio_90d: 1.0
-    issues_open: 0
-    issues_opened_90d: 3
+    issue_closure_ratio_90d: 0.75
+    issues_open: 1
+    issues_opened_90d: 4
     issues_stale_open_180d: 0
-    last_push: 2026-12-11 11:15:44
+    last_push: 2026-12-15 02:22:30
     license: GNU AGPLv3
     median_pr_response_seconds: 1329
-    median_pr_time_to_merge_seconds: 588596
-    oldest_open_pr_days: 9
-    pr_closure_ratio_90d: 0.875
-    pr_opened_90d: 8
+    median_pr_time_to_merge_seconds: 429566
+    oldest_open_pr_days: 10
+    pr_closure_ratio_90d: 0.9
+    pr_opened_90d: 10
     prs_open: 1
     pulls_count: 1
     release_count_12mo: 2

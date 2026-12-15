@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-14
+TIMESTAMP: 2026-12-15
 dependabot:
     exists: true
     has_ecosystem:
@@ -65,33 +65,33 @@ exists:
 git:
     absence_factor_365d: 4
     commits_365d: 117
-    lockfile_age_days: 30
+    lockfile_age_days: 31
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 346
-    build_details: '{"total_duration": "18 minutes 42 seconds", "checks": [{"name":
-        "run_ci / run_tests (3.12, django52)", "duration": "7 minutes 23 seconds"},
-        {"name": "Dependabot", "duration": "4 minutes 12 seconds"}, {"name": "run_ci
-        / run_tests (3.12, quality)", "duration": "3 minutes 11 seconds"}, {"name":
-        "check migrations (ubuntu-latest, 3.12)", "duration": "1 minutes 39 seconds"},
-        {"name": "run_ci / run_tests (3.12, docs)", "duration": "1 minutes 37 seconds"},
-        {"name": "release", "duration": "1 minutes 28 seconds"}, {"name": "Dependabot",
-        "duration": "0 minutes 54 seconds"}, {"name": "Dependabot", "duration": "0
-        minutes 49 seconds"}, {"name": "Dependabot", "duration": "0 minutes 45 seconds"},
-        {"name": "Dependabot", "duration": "0 minutes 40 seconds"}, {"name": "Dependabot",
-        "duration": "0 minutes 34 seconds"}, {"name": "run_ci / run_tests (3.12, pii_check)",
-        "duration": "0 minutes 29 seconds"}, {"name": "version-check / version-check",
+    branch_count: 345
+    build_details: '{"total_duration": "8 minutes 12 seconds", "checks": [{"name":
+        "run_ci / run_tests (3.12, django52)", "duration": "6 minutes 34 seconds"},
+        {"name": "run_ci / run_tests (3.12, quality)", "duration": "2 minutes 48 seconds"},
+        {"name": "check migrations (ubuntu-latest, 3.12)", "duration": "1 minutes
+        52 seconds"}, {"name": "release", "duration": "1 minutes 36 seconds"}, {"name":
+        "run_ci / run_tests (3.12, docs)", "duration": "1 minutes 15 seconds"}, {"name":
+        "Dependabot", "duration": "0 minutes 51 seconds"}, {"name": "Dependabot",
+        "duration": "0 minutes 51 seconds"}, {"name": "Dependabot", "duration": "0
+        minutes 49 seconds"}, {"name": "Dependabot", "duration": "0 minutes 49 seconds"},
+        {"name": "Dependabot", "duration": "0 minutes 45 seconds"}, {"name": "Dependabot",
+        "duration": "0 minutes 44 seconds"}, {"name": "run_ci / run_tests (3.12, pii_check)",
+        "duration": "0 minutes 22 seconds"}, {"name": "version-check / version-check",
         "duration": "0 minutes 5 seconds"}, {"name": "publish_to_pypi", "duration":
-        "0 minutes 0 seconds"}]}'
+        "-1 minutes 59 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 15
     created_at: 2016-10-12 13:48:42
     default_branch: master
     default_branch_ci_state: SUCCESS
     description: ''
-    disk_usage_kb: 16550
+    disk_usage_kb: 16551
     first_timer_median_first_response_seconds: 102138
     first_timer_prs_90d: 1
     fork_count: 75
@@ -107,15 +107,15 @@ github:
     issues_open: 10
     issues_opened_90d: 1
     issues_stale_open_180d: 9
-    last_push: 2026-12-13 09:24:48
+    last_push: 2026-12-14 14:28:42
     license: GNU AGPLv3
     median_pr_response_seconds: 115057
-    median_pr_time_to_merge_seconds: 421811
-    oldest_open_pr_days: 2419
-    pr_closure_ratio_90d: 0.7432
+    median_pr_time_to_merge_seconds: 413803
+    oldest_open_pr_days: 2420
+    pr_closure_ratio_90d: 0.7568
     pr_opened_90d: 74
-    prs_open: 79
-    pulls_count: 79
+    prs_open: 78
+    pulls_count: 78
     release_count_12mo: 76
 github_actions: true
 language_bytes:
