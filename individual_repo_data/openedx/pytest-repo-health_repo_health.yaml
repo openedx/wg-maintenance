@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-15
+TIMESTAMP: 2026-12-16
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,15 +61,17 @@ exists:
 git:
     absence_factor_365d: 1
     commits_365d: 10
-    lockfile_age_days: 8
+    lockfile_age_days: 9
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 13
-    build_details: '{"total_duration": "2 minutes 38 seconds", "checks": [{"name":
-        "release", "duration": "1 minutes 24 seconds"}, {"name": "tests (ubuntu-latest,
-        3.12, py)", "duration": "0 minutes 20 seconds"}, {"name": "tests (ubuntu-latest,
+    build_details: '{"total_duration": "6036 minutes 2 seconds", "checks": [{"name":
+        "release", "duration": "1 minutes 24 seconds"}, {"name": "call-upgrade-python-requirements-workflow
+        / upgrade_requirements", "duration": "1 minutes 10 seconds"}, {"name": "Dependabot",
+        "duration": "0 minutes 38 seconds"}, {"name": "tests (ubuntu-latest, 3.12,
+        py)", "duration": "0 minutes 20 seconds"}, {"name": "tests (ubuntu-latest,
         3.12, docs)", "duration": "0 minutes 20 seconds"}, {"name": "run_ci / tests
         (ubuntu-latest, 3.12, quality)", "duration": "0 minutes 18 seconds"}, {"name":
         "tests (ubuntu-latest, 3.12, build)", "duration": "0 minutes 17 seconds"},
@@ -77,8 +79,11 @@ github:
         17 seconds"}, {"name": "tests (ubuntu-latest, 3.12, quality)", "duration":
         "0 minutes 14 seconds"}, {"name": "run_ci / tests (ubuntu-latest, 3.12, py)",
         "duration": "0 minutes 14 seconds"}, {"name": "run_ci / tests (ubuntu-latest,
-        3.12, docs)", "duration": "0 minutes 13 seconds"}, {"name": "publish_to_pypi",
-        "duration": "-1 minutes 59 seconds"}]}'
+        3.12, docs)", "duration": "0 minutes 13 seconds"}, {"name": "self_assign_by_comment
+        / add_assignee", "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels
+        / add_label", "duration": "0 minutes 0 seconds"}, {"name": "publish_to_pypi",
+        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
+        "duration": "-1 minutes 54 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 4
     created_at: 2020-03-16 16:53:00
@@ -99,13 +104,13 @@ github:
     issues_open: 1
     issues_opened_90d: 0
     issues_stale_open_180d: 1
-    last_push: 2026-12-11 19:51:36
+    last_push: 2026-12-16 00:27:30
     license: GNU AGPLv3
     median_pr_response_seconds: 193630
     median_pr_time_to_merge_seconds: 272549
-    oldest_open_pr_days: 378
-    pr_closure_ratio_90d: 0.8235
-    pr_opened_90d: 17
+    oldest_open_pr_days: 379
+    pr_closure_ratio_90d: 0.8333
+    pr_opened_90d: 18
     prs_open: 4
     pulls_count: 4
     release_count_12mo: 3
@@ -147,10 +152,7 @@ readme:
         404'
     - 'https://github.com/openedx/pytest-repo-health/blob/master/.github/ISSUE_TEMPLATE.md:
         404'
-    - 'http://www.gnu.org/licenses/gpl-3.0.txt: HTTPConnectionPool(host=''www.gnu.org'',
-        port=80): Max retries exceeded with url: /licenses/gpl-3.0.txt (Caused by
-        NewConnectionError("HTTPConnection(host=''www.gnu.org'', port=80): Failed
-        to establish a new connection: [Errno 101] Network is unreachable"))'
+    - 'http://www.gnu.org/licenses/gpl-3.0.txt: 403'
     - 'https://pypi.org/project: 404'
     getting-help: true
     good_links:

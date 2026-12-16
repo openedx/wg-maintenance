@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-15
+TIMESTAMP: 2026-12-16
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,12 +61,12 @@ exists:
 git:
     absence_factor_365d: 4
     commits_365d: 87
-    lockfile_age_days: 0
+    lockfile_age_days: 1
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 16
+    branch_count: 17
     build_details: '{"total_duration": "985 minutes 59 seconds", "checks": [{"name":
         "Run JavaScript Tests (24)", "duration": "2 minutes 17 seconds"}, {"name":
         "release", "duration": "1 minutes 54 seconds"}, {"name": "Analyze (javascript-typescript)",
@@ -92,7 +92,7 @@ github:
     default_branch: main
     default_branch_ci_state: FAILURE
     description: 'Core Open edX XBlock types: Problem, Text, Video, etc.'
-    disk_usage_kb: 23733
+    disk_usage_kb: 23734
     first_timer_median_first_response_seconds: 202932
     first_timer_prs_90d: 10
     fork_count: 22
@@ -108,16 +108,16 @@ github:
     issues_open: 27
     issues_opened_90d: 22
     issues_stale_open_180d: 5
-    last_push: 2026-12-14 06:00:41
+    last_push: 2026-12-15 11:07:16
     license: GNU AGPLv3
-    median_issue_first_response_seconds: 249008
+    median_issue_first_response_seconds: 956006
     median_pr_response_seconds: 118281
     median_pr_time_to_merge_seconds: 40043
-    oldest_open_pr_days: 203
-    pr_closure_ratio_90d: 0.6491
-    pr_opened_90d: 57
-    prs_open: 25
-    pulls_count: 25
+    oldest_open_pr_days: 204
+    pr_closure_ratio_90d: 0.6271
+    pr_opened_90d: 59
+    prs_open: 27
+    pulls_count: 27
     release_count_12mo: 45
 github_actions: true
 language_bytes:
@@ -149,10 +149,7 @@ ownership:
 pinned_python_dependencies: 0
 readme:
     bad_links:
-    - 'https://www.gnu.org/software/gettext/manual/html_node/PO-Files.html: HTTPSConnectionPool(host=''www.gnu.org'',
-        port=443): Max retries exceeded with url: /software/gettext/manual/html_node/PO-Files.html
-        (Caused by NewConnectionError("HTTPSConnection(host=''www.gnu.org'', port=443):
-        Failed to establish a new connection: [Errno 101] Network is unreachable"))'
+    - 'https://www.gnu.org/software/gettext/manual/html_node/PO-Files.html: 403'
     getting-help: false
     good_links:
     - https://github.com/openedx/xblocks-extra

@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-15
+TIMESTAMP: 2026-12-16
 dependabot:
     exists: false
     has_ecosystem:
@@ -61,27 +61,28 @@ exists:
 git:
     absence_factor_365d: 2
     commits_365d: 16
-    lockfile_age_days: 53
+    lockfile_age_days: 54
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 10
-    build_details: '{"total_duration": "9271 minutes 55 seconds", "checks": [{"name":
+    build_details: '{"total_duration": "13045 minutes 38 seconds", "checks": [{"name":
         "Build and push grader base image (Python 3.14)", "duration": "0 minutes 46
         seconds"}, {"name": "Tests (ubuntu-latest, 3.12)", "duration": "0 minutes
         45 seconds"}, {"name": "Tests (ubuntu-latest, 3.13)", "duration": "0 minutes
         44 seconds"}, {"name": "Tests (ubuntu-latest, 3.14)", "duration": "0 minutes
         43 seconds"}, {"name": "Build and push grader base image (Python 3.13)", "duration":
         "0 minutes 33 seconds"}, {"name": "Build and push grader base image (Python
-        3.12)", "duration": "0 minutes 29 seconds"}]}'
+        3.12)", "duration": "0 minutes 29 seconds"}, {"name": "update-dependencies",
+        "duration": "0 minutes 10 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 3
     created_at: 2014-04-22 20:08:42
     default_branch: master
     default_branch_ci_state: SUCCESS
     description: ''
-    disk_usage_kb: 314
+    disk_usage_kb: 310
     first_timer_prs_90d: 0
     fork_count: 45
     good_first_issues_open: 0
@@ -95,10 +96,10 @@ github:
     issues_open: 5
     issues_opened_90d: 0
     issues_stale_open_180d: 5
-    last_push: 2026-12-11 20:49:51
+    last_push: 2026-12-15 15:20:02
     license: GNU AGPLv3
     median_pr_time_to_merge_seconds: 8715113
-    oldest_open_pr_days: 2146
+    oldest_open_pr_days: 2147
     pr_closure_ratio_90d: 0.5
     pr_opened_90d: 2
     prs_open: 6
