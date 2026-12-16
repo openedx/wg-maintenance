@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-15
+TIMESTAMP: 2026-12-16
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,7 +61,7 @@ exists:
 git:
     absence_factor_365d: 2
     commits_365d: 131
-    lockfile_age_days: 5
+    lockfile_age_days: 6
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
@@ -95,7 +95,7 @@ github:
     description: Specifications for the authorization model, policy data structures,
         and enforcement APIs that define how access control is evaluated and managed
         across the Open edX ecosystem.
-    disk_usage_kb: 2839
+    disk_usage_kb: 2620
     first_timer_median_first_response_seconds: 49513
     first_timer_prs_90d: 4
     fork_count: 12
@@ -107,20 +107,20 @@ github:
     is_fork: false
     is_locked: false
     is_private: false
-    issue_closure_ratio_90d: 0.61
-    issues_open: 86
+    issue_closure_ratio_90d: 0.62
+    issues_open: 85
     issues_opened_90d: 100
     issues_stale_open_180d: 0
-    last_push: 2026-12-14 00:08:59
+    last_push: 2026-12-15 17:34:16
     license: GNU AGPLv3
     median_issue_first_response_seconds: 1561106
-    median_pr_response_seconds: 187214
-    median_pr_time_to_merge_seconds: 496893
-    oldest_open_pr_days: 452
-    pr_closure_ratio_90d: 0.88
+    median_pr_response_seconds: 189763
+    median_pr_time_to_merge_seconds: 496546
+    oldest_open_pr_days: 453
+    pr_closure_ratio_90d: 0.87
     pr_opened_90d: 100
-    prs_open: 13
-    pulls_count: 13
+    prs_open: 14
+    pulls_count: 14
     release_count_12mo: 80
 github_actions: true
 language_bytes:

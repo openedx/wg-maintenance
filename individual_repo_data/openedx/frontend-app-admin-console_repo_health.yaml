@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-15
+TIMESTAMP: 2026-12-16
 dependabot:
     exists: true
     has_ecosystem:
@@ -67,30 +67,27 @@ exists:
     transifex_config: false
 git:
     absence_factor_365d: 2
-    commits_365d: 95
-    lockfile_age_days: 13
+    commits_365d: 98
+    lockfile_age_days: 14
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 19
-    build_details: '{"total_duration": "2 minutes 50 seconds", "checks": [{"name":
-        "test", "duration": "2 minutes 50 seconds"}, {"name": "Release", "duration":
-        "1 minutes 41 seconds"}, {"name": "version-check / version-check", "duration":
-        "0 minutes 6 seconds"}, {"name": "add_remove_labels / add_label", "duration":
-        "0 minutes 0 seconds"}, {"name": "add_remove_labels / remove_label", "duration":
-        "0 minutes 0 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "0 minutes 0 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
+    branch_count: 18
+    build_details: '{"total_duration": "435 minutes 37 seconds", "checks": [{"name":
+        "test", "duration": "2 minutes 58 seconds"}, {"name": "Release", "duration":
+        "1 minutes 18 seconds"}, {"name": "version-check / version-check", "duration":
+        "0 minutes 9 seconds"}, {"name": "self_assign_by_comment / add_assignee",
         "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
-        "duration": "-1 minutes 51 seconds"}]}'
+        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
+        "duration": "-1 minutes 52 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 10
     created_at: 2025-09-23 11:32:49
     default_branch: master
     default_branch_ci_state: SUCCESS
     description: Administrator console for the Open edX application
-    disk_usage_kb: 1625
+    disk_usage_kb: 1633
     first_timer_prs_90d: 0
     fork_count: 13
     good_first_issues_open: 0
@@ -101,20 +98,20 @@ github:
     is_fork: false
     is_locked: false
     is_private: false
-    issue_closure_ratio_90d: 0.4762
-    issues_open: 15
+    issue_closure_ratio_90d: 0.5238
+    issues_open: 14
     issues_opened_90d: 21
     issues_stale_open_180d: 3
-    last_push: 2026-12-14 17:57:47
+    last_push: 2026-12-16 03:57:47
     license: GNU AGPLv3
     median_issue_first_response_seconds: 729086
     median_pr_response_seconds: 166644
-    median_pr_time_to_merge_seconds: 405214
-    oldest_open_pr_days: 259
-    pr_closure_ratio_90d: 0.8
-    pr_opened_90d: 70
-    prs_open: 15
-    pulls_count: 15
+    median_pr_time_to_merge_seconds: 389508
+    oldest_open_pr_days: 260
+    pr_closure_ratio_90d: 0.8169
+    pr_opened_90d: 71
+    prs_open: 14
+    pulls_count: 14
     release_count_12mo: 33
 github_actions: true
 language_bytes:
