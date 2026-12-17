@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-16
+TIMESTAMP: 2026-12-17
 dependabot:
     exists: true
     has_ecosystem:
@@ -76,7 +76,7 @@ exists:
 git:
     absence_factor_365d: 2
     commits_365d: 45
-    lockfile_age_days: 53
+    lockfile_age_days: 54
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
@@ -116,16 +116,16 @@ github:
     is_private: false
     issue_closure_ratio_90d: 0.0
     issues_open: 70
-    issues_opened_90d: 6
+    issues_opened_90d: 5
     issues_stale_open_180d: 63
     last_push: 2026-12-15 21:22:56
     license: GNU AGPLv3
-    median_issue_first_response_seconds: 3217393
+    median_issue_first_response_seconds: 5320164
     median_pr_response_seconds: 872661
     median_pr_time_to_merge_seconds: 351337
-    oldest_open_pr_days: 1953
-    pr_closure_ratio_90d: 0.4808
-    pr_opened_90d: 52
+    oldest_open_pr_days: 1954
+    pr_closure_ratio_90d: 0.4706
+    pr_opened_90d: 51
     prs_open: 87
     pulls_count: 87
     release_count_12mo: 7
@@ -159,7 +159,6 @@ ownership:
 pinned_python_dependencies: 0
 readme:
     bad_links:
-    - 'https://open.edx.org/getting-help: 403'
     - 'https://coveralls.io/r/edx/edx-ora2?branch=master: 403'
     getting-help: true
     good_links:
@@ -167,6 +166,7 @@ readme:
     - https://docs.openedx.org/en/latest/educators/concepts/exercise_tools/about_OpenResponseAssessments.html
     - https://openedx.atlassian.net/wiki/spaces/EDUCATOR/pages/9765004/ORA+Developer+Guide
     - https://github.com/openedx/devstack
+    - https://open.edx.org/getting-help
     - https://github.com/openedx/edx-ora2/workflows/Python%20CI/badge.svg?branch=master
     - https://github.com/openedx/edx-ora2/actions?query=workflow%3A%22Python+CI%22
     - https://coveralls.io/repos/edx/edx-ora2/badge.png?branch=master

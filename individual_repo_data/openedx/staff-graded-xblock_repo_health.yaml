@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-16
+TIMESTAMP: 2026-12-17
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,7 +61,7 @@ exists:
 git:
     absence_factor_365d: 2
     commits_365d: 6
-    lockfile_age_days: 47
+    lockfile_age_days: 48
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
@@ -104,7 +104,7 @@ github:
     last_push: 2026-12-14 00:16:59
     license: GNU AGPLv3
     median_pr_time_to_merge_seconds: 41663
-    oldest_open_pr_days: 589
+    oldest_open_pr_days: 590
     pr_closure_ratio_90d: 0.675
     pr_opened_90d: 40
     prs_open: 25
@@ -141,7 +141,10 @@ pinned_python_dependencies: 0
 readme:
     bad_links:
     - 'https://django-statici18n.readthedocs.io/en/latest/: 404'
-    - 'https://www.gnu.org/software/gettext/manual/html_node/PO-Files.html: 403'
+    - 'https://www.gnu.org/software/gettext/manual/html_node/PO-Files.html: HTTPSConnectionPool(host=''www.gnu.org'',
+        port=443): Max retries exceeded with url: /software/gettext/manual/html_node/PO-Files.html
+        (Caused by NewConnectionError("HTTPSConnection(host=''www.gnu.org'', port=443):
+        Failed to establish a new connection: [Errno 101] Network is unreachable"))'
     getting-help: false
     good_links:
     - https://docs.openedx.org/projects/xblock/en/latest/xblock-tutorial/edx_platform/edx_lms.html

@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-16
+TIMESTAMP: 2026-12-17
 dependabot:
     exists: true
     has_ecosystem:
@@ -22,42 +22,41 @@ dependencies:
         list: ''
     pypi:
         count: 53
-        list: '["sphinx-book-theme==1.4.0", "imagesize==2.0.1", "sphinxext-rediraffe==0.3.0",
-            "myst-parser==5.2.0", "h11==0.16.0", "roman-numerals==4.1.0", "starlette==1.10.0",
-            "sphinxemoji==0.3.2", "sphinx-tags==0.4", "pydata-sphinx-theme==0.20.0",
-            "accessible-pygments==0.0.5", "babel==2.19.0", "websockets==17.4", "jinja2==3.1.6",
-            "certifi==2026.11.20", "sphinx-notfound-page==1.1.0", "anyio==4.16.0",
-            "sphinxcontrib-qthelp==2.0.0", "sphinxcontrib-images==1.0.1", "uvicorn==0.56.0",
-            "markdown-it-py==4.3.0", "idna==3.22", "requests==2.34.2", "mdurl==0.1.2",
-            "sphinx-design==0.8.0", "click==8.5.1", "sphinxcontrib-jsmath==2.0.0",
-            "packaging==26.4", "sphinxcontrib-devhelp==2.0.0", "alabaster==1.0.0",
-            "pygments==2.21.0", "snowballstemmer==3.2.1", "sphinxcontrib-htmlhelp==2.1.0",
-            "urllib3==2.8.0", "charset-normalizer==3.5.3", "pyyaml==6.0.4", "soupsieve==4.1.5",
-            "fspath==20230629", "markupsafe==3.0.4", "colorama==0.4.6", "beautifulsoup4==4.15.0",
-            "sphinx-autobuild==2025.8.25", "docutils==0.22.4", "sphinxcontrib-applehelp==2.0.0",
-            "sphinx-copybutton==0.5.2", "watchfiles==1.3.0", "sphinx==9.1.1", "sphinxcontrib-youtube==1.5.0",
-            "linuxdoc==20260504", "sphinxcontrib-serializinghtml==2.0.0", "six==1.17.0",
-            "typing-extensions==4.16.0", "mdit-py-plugins==0.7.0"]'
+        list: '["sphinx==9.1.1", "docutils==0.22.4", "idna==3.22", "typing-extensions==4.16.0",
+            "sphinxcontrib-serializinghtml==2.0.0", "accessible-pygments==0.0.5",
+            "sphinxcontrib-applehelp==2.0.0", "sphinx-autobuild==2025.8.25", "sphinxcontrib-htmlhelp==2.1.0",
+            "packaging==26.4", "charset-normalizer==3.5.3", "beautifulsoup4==4.15.0",
+            "sphinx-copybutton==0.5.2", "mdurl==0.1.2", "sphinxcontrib-images==1.0.1",
+            "pyyaml==6.0.4", "linuxdoc==20260504", "sphinx-design==0.8.0", "starlette==1.10.0",
+            "sphinxcontrib-qthelp==2.0.0", "pydata-sphinx-theme==0.20.0", "sphinx-tags==0.4",
+            "websockets==17.4", "sphinx-book-theme==1.4.0", "anyio==4.16.0", "h11==0.16.0",
+            "markdown-it-py==4.3.0", "certifi==2026.11.20", "markupsafe==3.0.4", "requests==2.34.2",
+            "colorama==0.4.6", "urllib3==2.8.0", "sphinxemoji==0.3.2", "sphinxcontrib-devhelp==2.0.0",
+            "sphinxcontrib-jsmath==2.0.0", "watchfiles==1.3.0", "sphinx-notfound-page==1.1.0",
+            "imagesize==2.0.1", "jinja2==3.1.6", "pygments==2.21.0", "babel==2.19.0",
+            "click==8.5.1", "myst-parser==5.2.0", "roman-numerals==4.1.0", "mdit-py-plugins==0.7.0",
+            "sphinxcontrib-youtube==1.5.0", "snowballstemmer==3.2.1", "alabaster==1.0.0",
+            "six==1.17.0", "sphinxext-rediraffe==0.3.0", "uvicorn==0.56.0", "soupsieve==4.1.5",
+            "fspath==20230629"]'
     pypi_all:
         count: 59
-        list: '["sphinx-book-theme==1.4.0", "imagesize==2.0.1", "sphinxext-rediraffe==0.3.0",
-            "myst-parser==5.2.0", "h11==0.16.0", "roman-numerals==4.1.0", "wheel==0.48.0",
-            "pip==26.3.1", "starlette==1.10.0", "sphinxemoji==0.3.2", "sphinx-tags==0.4",
-            "pydata-sphinx-theme==0.20.0", "accessible-pygments==0.0.5", "babel==2.19.0",
-            "websockets==17.4", "jinja2==3.1.6", "certifi==2026.11.20", "build==1.6.1",
-            "anyio==4.16.0", "sphinx-notfound-page==1.1.0", "sphinxcontrib-qthelp==2.0.0",
-            "sphinxcontrib-images==1.0.1", "uvicorn==0.56.0", "markdown-it-py==4.3.0",
-            "idna==3.22", "requests==2.34.2", "mdurl==0.1.2", "sphinx-design==0.8.0",
-            "click==8.5.1", "sphinxcontrib-jsmath==2.0.0", "packaging==26.4", "setuptools==84.2.1",
-            "sphinxcontrib-devhelp==2.0.0", "alabaster==1.0.0", "pygments==2.21.0",
-            "snowballstemmer==3.2.1", "sphinxcontrib-htmlhelp==2.1.0", "urllib3==2.8.0",
-            "charset-normalizer==3.5.3", "pyyaml==6.0.4", "soupsieve==4.1.5", "fspath==20230629",
-            "markupsafe==3.0.4", "pip-tools==7.7.0", "beautifulsoup4==4.15.0", "colorama==0.4.6",
-            "sphinx-autobuild==2025.8.25", "docutils==0.22.4", "sphinxcontrib-applehelp==2.0.0",
-            "sphinx-copybutton==0.5.2", "watchfiles==1.3.0", "pyproject-hooks==1.3.3",
-            "sphinx==9.1.1", "sphinxcontrib-youtube==1.5.0", "linuxdoc==20260504",
-            "sphinxcontrib-serializinghtml==2.0.0", "six==1.17.0", "typing-extensions==4.16.0",
-            "mdit-py-plugins==0.7.0"]'
+        list: '["sphinx==9.1.1", "docutils==0.22.4", "idna==3.22", "typing-extensions==4.16.0",
+            "setuptools==84.2.1", "sphinxcontrib-serializinghtml==2.0.0", "accessible-pygments==0.0.5",
+            "sphinxcontrib-applehelp==2.0.0", "sphinx-autobuild==2025.8.25", "sphinxcontrib-htmlhelp==2.1.0",
+            "pyproject-hooks==1.3.3", "packaging==26.4", "charset-normalizer==3.5.3",
+            "beautifulsoup4==4.15.0", "sphinx-copybutton==0.5.2", "mdurl==0.1.2",
+            "sphinxcontrib-images==1.0.1", "pyyaml==6.0.4", "linuxdoc==20260504",
+            "sphinx-design==0.8.0", "starlette==1.10.0", "sphinxcontrib-qthelp==2.0.0",
+            "pydata-sphinx-theme==0.20.0", "sphinx-tags==0.4", "websockets==17.4",
+            "sphinx-book-theme==1.4.0", "anyio==4.16.0", "pip-tools==7.7.0", "h11==0.16.0",
+            "markdown-it-py==4.3.0", "certifi==2026.11.20", "markupsafe==3.0.4", "requests==2.34.2",
+            "colorama==0.4.6", "urllib3==2.8.0", "sphinxemoji==0.3.2", "sphinxcontrib-devhelp==2.0.0",
+            "sphinxcontrib-jsmath==2.0.0", "watchfiles==1.3.0", "sphinx-notfound-page==1.1.0",
+            "imagesize==2.0.1", "jinja2==3.1.6", "pygments==2.21.0", "babel==2.19.0",
+            "click==8.5.1", "myst-parser==5.2.0", "wheel==0.48.0", "mdit-py-plugins==0.7.0",
+            "roman-numerals==4.1.0", "sphinxcontrib-youtube==1.5.0", "snowballstemmer==3.2.1",
+            "alabaster==1.0.0", "pip==26.3.1", "six==1.17.0", "sphinxext-rediraffe==0.3.0",
+            "build==1.6.1", "uvicorn==0.56.0", "soupsieve==4.1.5", "fspath==20230629"]'
 django_packages:
     django_42:
         count: 0
@@ -92,22 +91,27 @@ exists:
     transifex_config: false
 git:
     absence_factor_365d: 2
-    commits_365d: 167
-    lockfile_age_days: 1
+    commits_365d: 165
+    lockfile_age_days: 2
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 15
-    build_details: '{"total_duration": "2106 minutes 15 seconds", "checks": [{"name":
+    build_details: '{"total_duration": "3290 minutes 18 seconds", "checks": [{"name":
         "update-pip-graph", "duration": "0 minutes 41 seconds"}, {"name": "routeissue
         / add_label", "duration": "0 minutes 0 seconds"}, {"name": "routeissue / add_and_notify",
+        "duration": "0 minutes 0 seconds"}, {"name": "routeissue / add_and_notify",
+        "duration": "0 minutes 0 seconds"}, {"name": "routeissue / add_label", "duration":
+        "0 minutes 0 seconds"}, {"name": "self_assign_by_comment / add_assignee",
         "duration": "0 minutes 0 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
+        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
         "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
         "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
         "duration": "-1 minutes 52 seconds"}]}'
     code_of_conduct: Other
-    contributor_count_90d: 10
+    contributor_count_90d: 9
     created_at: 2022-03-14 18:35:37
     default_branch: main
     description: Open edX Official Documentation
@@ -131,12 +135,12 @@ github:
     license: Other
     median_issue_first_response_seconds: 105863
     median_pr_response_seconds: 394695
-    median_pr_time_to_merge_seconds: 182413
-    oldest_open_pr_days: 315
-    pr_closure_ratio_90d: 0.9143
-    pr_opened_90d: 35
-    prs_open: 4
-    pulls_count: 4
+    median_pr_time_to_merge_seconds: 157102
+    oldest_open_pr_days: 316
+    pr_closure_ratio_90d: 0.8889
+    pr_opened_90d: 36
+    prs_open: 5
+    pulls_count: 5
     release_count_12mo: 0
 github_actions: true
 language_bytes:

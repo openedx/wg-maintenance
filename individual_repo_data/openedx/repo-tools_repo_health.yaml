@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-16
+TIMESTAMP: 2026-12-17
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,14 +61,25 @@ exists:
 git:
     absence_factor_365d: 2
     commits_365d: 53
-    lockfile_age_days: 15
+    lockfile_age_days: 16
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 58
-    build_details: '{"total_duration": "0 minutes 26 seconds", "checks": [{"name":
-        "build (ubuntu-latest, 3.12)", "duration": "0 minutes 26 seconds"}]}'
+    build_details: '{"total_duration": "3693 minutes 5 seconds", "checks": [{"name":
+        "call-upgrade-python-requirements-workflow / upgrade_requirements", "duration":
+        "1 minutes 7 seconds"}, {"name": "build (ubuntu-latest, 3.12)", "duration":
+        "0 minutes 26 seconds"}, {"name": "add_remove_labels / remove_label", "duration":
+        "0 minutes 0 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
+        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
+        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
+        "duration": "-1 minutes 59 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "duration": "-1 minutes 59 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "duration": "-1 minutes 54 seconds"}, {"name": "add_remove_labels / add_label",
+        "duration": "-1 minutes 51 seconds"}, {"name": "add_remove_labels / remove_label",
+        "duration": "-1 minutes 50 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 8
     created_at: 2013-10-16 22:30:05
@@ -89,13 +100,13 @@ github:
     issues_open: 16
     issues_opened_90d: 0
     issues_stale_open_180d: 15
-    last_push: 2026-12-14 14:28:19
+    last_push: 2026-12-17 04:01:15
     license: Apache License 2.0
     median_pr_response_seconds: 65053
     median_pr_time_to_merge_seconds: 201076
-    oldest_open_pr_days: 1222
-    pr_closure_ratio_90d: 0.7692
-    pr_opened_90d: 39
+    oldest_open_pr_days: 1223
+    pr_closure_ratio_90d: 0.775
+    pr_opened_90d: 40
     prs_open: 25
     pulls_count: 25
     release_count_12mo: 9
