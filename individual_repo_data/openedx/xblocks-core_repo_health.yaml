@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-17
+TIMESTAMP: 2026-12-18
 dependabot:
     exists: true
     has_ecosystem:
@@ -60,40 +60,40 @@ exists:
     transifex_config: false
 git:
     absence_factor_365d: 4
-    commits_365d: 86
-    lockfile_age_days: 2
+    commits_365d: 87
+    lockfile_age_days: 3
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 17
-    build_details: '{"total_duration": "84 minutes 22 seconds", "checks": [{"name":
-        "Analyze (javascript-typescript)", "duration": "2 minutes 10 seconds"}, {"name":
-        "Run JavaScript Tests (24)", "duration": "2 minutes 10 seconds"}, {"name":
-        "release", "duration": "1 minutes 50 seconds"}, {"name": "Analyze (python)",
-        "duration": "1 minutes 3 seconds"}, {"name": "django42", "duration": "0 minutes
-        43 seconds"}, {"name": "run_tests / django42", "duration": "0 minutes 43 seconds"},
-        {"name": "Analyze (actions)", "duration": "0 minutes 42 seconds"}, {"name":
-        "django52", "duration": "0 minutes 39 seconds"}, {"name": "quality", "duration":
-        "0 minutes 39 seconds"}, {"name": "docs", "duration": "0 minutes 38 seconds"},
-        {"name": "run_tests / docs", "duration": "0 minutes 37 seconds"}, {"name":
-        "run_tests / quality", "duration": "0 minutes 34 seconds"}, {"name": "run_tests
-        / django52", "duration": "0 minutes 28 seconds"}, {"name": "publish_to_pypi",
-        "duration": "0 minutes 15 seconds"}, {"name": "add_remove_labels / remove_label",
-        "duration": "0 minutes 0 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "0 minutes 0 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
-        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
-        "duration": "-1 minutes 51 seconds"}, {"name": "add_remove_labels / add_label",
-        "duration": "-1 minutes 51 seconds"}]}'
+    branch_count: 18
+    build_details: '{"total_duration": "678 minutes 58 seconds", "checks": [{"name":
+        "Analyze (javascript-typescript)", "duration": "2 minutes 34 seconds"}, {"name":
+        "release", "duration": "1 minutes 48 seconds"}, {"name": "Run JavaScript Tests
+        (24)", "duration": "1 minutes 42 seconds"}, {"name": "Analyze (python)", "duration":
+        "1 minutes 4 seconds"}, {"name": "Analyze (actions)", "duration": "0 minutes
+        44 seconds"}, {"name": "docs", "duration": "0 minutes 42 seconds"}, {"name":
+        "quality", "duration": "0 minutes 41 seconds"}, {"name": "run_tests / docs",
+        "duration": "0 minutes 41 seconds"}, {"name": "django42", "duration": "0 minutes
+        40 seconds"}, {"name": "run_tests / quality", "duration": "0 minutes 40 seconds"},
+        {"name": "django52", "duration": "0 minutes 34 seconds"}, {"name": "run_tests
+        / django52", "duration": "0 minutes 34 seconds"}, {"name": "run_tests / django42",
+        "duration": "0 minutes 33 seconds"}, {"name": "publish_to_pypi", "duration":
+        "0 minutes 13 seconds"}, {"name": "add_remove_labels / remove_label", "duration":
+        "0 minutes 0 seconds"}, {"name": "add_remove_labels / add_label", "duration":
+        "0 minutes 0 seconds"}, {"name": "add_remove_labels / add_label", "duration":
+        "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label", "duration":
+        "-1 minutes 59 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "duration": "-1 minutes 54 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "duration": "-1 minutes 52 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 9
     created_at: 2024-06-26 15:14:53
     default_branch: main
-    default_branch_ci_state: SUCCESS
+    default_branch_ci_state: FAILURE
     description: 'Core Open edX XBlock types: Problem, Text, Video, etc.'
-    disk_usage_kb: 23739
-    first_timer_median_first_response_seconds: 202932
+    disk_usage_kb: 23128
+    first_timer_median_first_response_seconds: 291267
     first_timer_prs_90d: 9
     fork_count: 22
     good_first_issues_open: 0
@@ -104,18 +104,18 @@ github:
     is_fork: false
     is_locked: false
     is_private: false
-    issue_closure_ratio_90d: 0.3182
-    issues_open: 26
+    issue_closure_ratio_90d: 0.3636
+    issues_open: 25
     issues_opened_90d: 22
     issues_stale_open_180d: 5
-    last_push: 2026-12-16 09:42:01
+    last_push: 2026-12-17 10:11:25
     license: GNU AGPLv3
     median_issue_first_response_seconds: 956006
-    median_pr_response_seconds: 116439
-    median_pr_time_to_merge_seconds: 48505
-    oldest_open_pr_days: 205
-    pr_closure_ratio_90d: 0.6441
-    pr_opened_90d: 59
+    median_pr_response_seconds: 118281
+    median_pr_time_to_merge_seconds: 56968
+    oldest_open_pr_days: 206
+    pr_closure_ratio_90d: 0.65
+    pr_opened_90d: 60
     prs_open: 27
     pulls_count: 27
     release_count_12mo: 46
@@ -126,7 +126,7 @@ language_bytes:
     html: 1365896
     javascript: 1731342
     makefile: 2006
-    python: 1687131
+    python: 1690662
     shell: 0
 makefile:
     pip-installed: false
@@ -149,10 +149,7 @@ ownership:
 pinned_python_dependencies: 0
 readme:
     bad_links:
-    - 'https://www.gnu.org/software/gettext/manual/html_node/PO-Files.html: HTTPSConnectionPool(host=''www.gnu.org'',
-        port=443): Max retries exceeded with url: /software/gettext/manual/html_node/PO-Files.html
-        (Caused by NewConnectionError("HTTPSConnection(host=''www.gnu.org'', port=443):
-        Failed to establish a new connection: [Errno 101] Network is unreachable"))'
+    - 'https://www.gnu.org/software/gettext/manual/html_node/PO-Files.html: 403'
     getting-help: false
     good_links:
     - https://github.com/openedx/xblocks-extra
