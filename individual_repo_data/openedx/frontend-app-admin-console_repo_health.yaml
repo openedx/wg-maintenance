@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-17
+TIMESTAMP: 2026-12-18
 dependabot:
     exists: true
     has_ecosystem:
@@ -68,27 +68,28 @@ exists:
 git:
     absence_factor_365d: 2
     commits_365d: 98
-    lockfile_age_days: 15
+    lockfile_age_days: 16
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 18
-    build_details: '{"total_duration": "806 minutes 0 seconds", "checks": [{"name":
+    branch_count: 19
+    build_details: '{"total_duration": "2759 minutes 30 seconds", "checks": [{"name":
         "test", "duration": "2 minutes 58 seconds"}, {"name": "Release", "duration":
         "1 minutes 18 seconds"}, {"name": "Dependabot", "duration": "0 minutes 29
         seconds"}, {"name": "version-check / version-check", "duration": "0 minutes
         9 seconds"}, {"name": "self_assign_by_comment / add_assignee", "duration":
         "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label", "duration":
-        "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label", "duration":
-        "-1 minutes 52 seconds"}]}'
+        "-1 minutes 59 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
+        "duration": "-1 minutes 52 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 10
     created_at: 2025-09-23 11:32:49
     default_branch: master
     default_branch_ci_state: SUCCESS
     description: Administrator console for the Open edX application
-    disk_usage_kb: 1642
+    disk_usage_kb: 1787
     first_timer_prs_90d: 0
     fork_count: 13
     good_first_issues_open: 0
@@ -103,16 +104,16 @@ github:
     issues_open: 14
     issues_opened_90d: 21
     issues_stale_open_180d: 3
-    last_push: 2026-12-16 03:57:47
+    last_push: 2026-12-17 17:53:28
     license: GNU AGPLv3
     median_issue_first_response_seconds: 729086
     median_pr_response_seconds: 166644
     median_pr_time_to_merge_seconds: 389508
-    oldest_open_pr_days: 261
-    pr_closure_ratio_90d: 0.8169
-    pr_opened_90d: 71
-    prs_open: 14
-    pulls_count: 14
+    oldest_open_pr_days: 262
+    pr_closure_ratio_90d: 0.8056
+    pr_opened_90d: 72
+    prs_open: 15
+    pulls_count: 15
     release_count_12mo: 33
 github_actions: true
 language_bytes:

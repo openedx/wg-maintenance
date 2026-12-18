@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-17
+TIMESTAMP: 2026-12-18
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,21 +61,22 @@ exists:
 git:
     absence_factor_365d: 2
     commits_365d: 4
-    lockfile_age_days: 43
+    lockfile_age_days: 44
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 61
-    build_details: '{"total_duration": "843 minutes 12 seconds", "checks": [{"name":
+    build_details: '{"total_duration": "3687 minutes 52 seconds", "checks": [{"name":
         "release", "duration": "1 minutes 43 seconds"}, {"name": "call-upgrade-python-requirements-workflow
-        / upgrade_requirements", "duration": "1 minutes 4 seconds"}, {"name": "run_ci
-        / tests (ubuntu-latest, 3.12, quality)", "duration": "0 minutes 24 seconds"},
-        {"name": "run_ci / tests (ubuntu-latest, 3.12, django52)", "duration": "0
-        minutes 23 seconds"}, {"name": "run_ci / tests (ubuntu-latest, 3.12, django42)",
-        "duration": "0 minutes 19 seconds"}, {"name": "run_ci / tests (ubuntu-latest,
-        3.12, check_keywords)", "duration": "0 minutes 14 seconds"}, {"name": "publish_to_pypi",
-        "duration": "0 minutes 13 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        / upgrade_requirements", "duration": "1 minutes 4 seconds"}, {"name": "Dependabot",
+        "duration": "0 minutes 45 seconds"}, {"name": "run_ci / tests (ubuntu-latest,
+        3.12, quality)", "duration": "0 minutes 24 seconds"}, {"name": "run_ci / tests
+        (ubuntu-latest, 3.12, django52)", "duration": "0 minutes 23 seconds"}, {"name":
+        "run_ci / tests (ubuntu-latest, 3.12, django42)", "duration": "0 minutes 19
+        seconds"}, {"name": "run_ci / tests (ubuntu-latest, 3.12, check_keywords)",
+        "duration": "0 minutes 14 seconds"}, {"name": "publish_to_pypi", "duration":
+        "0 minutes 13 seconds"}, {"name": "self_assign_by_comment / add_assignee",
         "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels / add_label",
         "duration": "0 minutes 0 seconds"}, {"name": "self_assign_by_comment / add_assignee",
         "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
@@ -110,7 +111,7 @@ github:
     license: GNU AGPLv3
     median_pr_response_seconds: 267833
     median_pr_time_to_merge_seconds: 247322
-    oldest_open_pr_days: 1094
+    oldest_open_pr_days: 1095
     pr_closure_ratio_90d: 0.84
     pr_opened_90d: 25
     prs_open: 5

@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-17
+TIMESTAMP: 2026-12-18
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,13 +61,13 @@ exists:
 git:
     absence_factor_365d: 2
     commits_365d: 13
-    lockfile_age_days: 2
+    lockfile_age_days: 3
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 13
-    build_details: '{"total_duration": "3 minutes 24 seconds", "checks": [{"name":
+    build_details: '{"total_duration": "5156 minutes 41 seconds", "checks": [{"name":
         "run_ci / tests (3.12, 22.04, django52)", "duration": "2 minutes 3 seconds"},
         {"name": "tests (3.12, 22.04, django42)", "duration": "1 minutes 54 seconds"},
         {"name": "run_ci / tests (3.12, 22.04, django42)", "duration": "1 minutes
@@ -80,8 +80,9 @@ github:
         17 seconds"}, {"name": "tests (quality, 24.04, 3.12)", "duration": "1 minutes
         15 seconds"}, {"name": "run_ci / tests (quality, 24.04, 3.12)", "duration":
         "1 minutes 14 seconds"}, {"name": "Dependabot", "duration": "0 minutes 50
-        seconds"}, {"name": "update-uv-graph", "duration": "0 minutes 36 seconds"},
-        {"name": "publish_to_pypi", "duration": "-1 minutes 59 seconds"}]}'
+        seconds"}, {"name": "Dependabot", "duration": "0 minutes 44 seconds"}, {"name":
+        "update-uv-graph", "duration": "0 minutes 36 seconds"}, {"name": "publish_to_pypi",
+        "duration": "-1 minutes 59 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 4
     created_at: 2013-04-26 20:48:06
