@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-18
+TIMESTAMP: 2026-12-19
 dependabot:
     exists: true
     has_ecosystem:
@@ -22,57 +22,55 @@ dependencies:
         list: ''
     pypi:
         count: 38
-        list: '["stevedore==5.4.1", "platformdirs==4.3.7", "python-slugify==8.0.4",
-            "pygments==2.19.1", "pylint==3.3.6", "urllib3==2.2.3", "chardet==5.2.0",
-            "pbr==6.1.1", "code-annotations==2.2.0", "dill==0.3.9", "six==1.17.0",
-            "tomlkit==0.13.2", "setuptools==78.1.0", "click-log==0.4.0", "mdurl==0.1.2",
-            "binaryornot==0.4.4", "mccabe==0.7.0", "types-python-dateutil==2.9.0.20241206",
-            "markupsafe==3.0.2", "isort==6.0.1", "python-dateutil==2.9.0.post0", "astroid==3.3.9",
-            "cookiecutter==2.6.0", "charset-normalizer==3.4.1", "pylint-celery==0.3",
-            "pylint-django==2.6.1", "jinja2==3.1.6", "rich==14.0.0", "pylint-plugin-utils==0.8.2",
-            "text-unidecode==1.3", "arrow==1.3.0", "pyyaml==6.0.2", "click==8.1.8",
-            "certifi==2025.1.31", "edx-lint==5.6.0", "idna==3.10", "requests==2.32.3",
-            "markdown-it-py==3.0.0"]'
+        list: '["idna==3.10", "stevedore==5.4.1", "pylint-plugin-utils==0.8.2", "charset-normalizer==3.4.1",
+            "isort==6.0.1", "markupsafe==3.0.2", "pyyaml==6.0.2", "cookiecutter==2.6.0",
+            "pygments==2.19.1", "setuptools==78.1.0", "requests==2.32.3", "pylint-django==2.6.1",
+            "python-dateutil==2.9.0.post0", "platformdirs==4.3.7", "click-log==0.4.0",
+            "code-annotations==2.2.0", "python-slugify==8.0.4", "six==1.17.0", "pylint==3.3.6",
+            "chardet==5.2.0", "urllib3==2.2.3", "binaryornot==0.4.4", "pylint-celery==0.3",
+            "tomlkit==0.13.2", "astroid==3.3.9", "certifi==2025.1.31", "jinja2==3.1.6",
+            "pbr==6.1.1", "text-unidecode==1.3", "arrow==1.3.0", "markdown-it-py==3.0.0",
+            "click==8.1.8", "edx-lint==5.6.0", "mccabe==0.7.0", "rich==14.0.0", "types-python-dateutil==2.9.0.20241206",
+            "mdurl==0.1.2", "dill==0.3.9"]'
     pypi_all:
         count: 112
-        list: '["sh==2.2.2", "platformdirs==4.3.7", "docutils==0.21.2", "pycodestyle==2.13.0",
-            "soupsieve==2.6", "sphinxcontrib-devhelp==2.0.0", "pbr==6.1.1", "tomlkit==0.13.2",
-            "setuptools==78.1.0", "pytest-cookies==0.7.0", "sphinx-rtd-theme==3.0.2",
-            "pycparser==2.22", "pip==24.2", "markupsafe==3.0.2", "python-dateutil==2.9.0.post0",
-            "pluggy==1.5.0", "cryptography==44.0.2", "asgiref==3.8.1", "django==4.2.20",
-            "jinja2==3.1.6", "keyring==25.6.0", "sphinxcontrib-serializinghtml==2.0.0",
-            "jaraco-context==6.0.1", "pydata-sphinx-theme==0.15.4", "arrow==1.3.0",
-            "sphinx-book-theme==1.1.4", "iniconfig==2.1.0", "distlib==0.3.9", "sqlparse==0.5.3",
-            "click==8.4.1", "packaging==24.2", "sphinxcontrib-qthelp==2.0.0", "pyproject-hooks==1.3.3",
-            "sphinxcontrib-applehelp==2.0.0", "pip-tools==7.6.2", "sphinx==8.2.3",
-            "stevedore==5.4.1", "pip==26.2", "python-slugify==8.0.4", "pylint==3.3.6",
-            "twine==6.1.0", "nh3==0.2.21", "imagesize==1.4.1", "chardet==5.2.0", "code-annotations==2.2.0",
-            "six==1.17.0", "build==1.5.0", "mdurl==0.1.2", "mccabe==0.7.0", "pytest==8.3.5",
-            "requests-toolbelt==1.0.0", "jaraco-classes==3.4.0", "wheel==0.48.0",
-            "charset-normalizer==3.4.1", "pyproject-hooks==1.2.0", "pylint-celery==0.3",
-            "babel==2.17.0", "sphinxcontrib-htmlhelp==2.1.0", "click==8.5.0", "rich==14.0.0",
-            "text-unidecode==1.3", "restructuredtext-lint==1.4.0", "cffi==1.17.1",
-            "requests==2.32.3", "tox==4.25.0", "accessible-pygments==0.0.5", "readme-renderer==44.0",
-            "pip-tools==7.4.1", "pygments==2.19.1", "sphinxcontrib-jquery==4.1", "doc8==0.11.2",
-            "dill==0.3.9", "jaraco-functools==4.1.0", "typing-extensions==4.13.0",
-            "jeepney==0.9.0", "click-log==0.4.0", "types-python-dateutil==2.9.0.20241206",
-            "beautifulsoup4==4.13.3", "isort==6.0.1", "pydocstyle==6.3.0", "cookiecutter==2.6.0",
-            "django-model-utils==5.0.0", "pyproject-api==1.9.0", "colorama==0.4.6",
-            "packaging==26.3", "alabaster==1.0.0", "rfc3986==2.0.0", "pyyaml==6.0.2",
-            "certifi==2025.1.31", "idna==3.10", "snowballstemmer==2.2.0", "roman-numerals-py==3.1.0",
-            "build==1.6.1", "build==1.2.2.post1", "virtualenv==20.29.3", "urllib3==2.2.3",
-            "id==1.5.0", "setuptools==84.0.0", "binaryornot==0.4.4", "cachetools==5.5.2",
-            "astroid==3.3.9", "more-itertools==10.6.0", "pylint-django==2.6.1", "secretstorage==3.3.3",
-            "pylint-plugin-utils==0.8.2", "filelock==3.18.0", "wheel==0.45.1", "click==8.1.8",
-            "edx-lint==5.6.0", "markdown-it-py==3.0.0", "sphinxcontrib-jsmath==1.0.1",
-            "packaging==25.0"]'
+        list: '["cryptography==44.0.2", "pyproject-hooks==1.3.3", "sphinxcontrib-serializinghtml==2.0.0",
+            "cookiecutter==2.6.0", "python-dateutil==2.9.0.post0", "babel==2.17.0",
+            "urllib3==2.2.3", "docutils==0.21.2", "sphinxcontrib-htmlhelp==2.1.0",
+            "pylint-celery==0.3", "tomlkit==0.13.2", "wheel==0.45.1", "jinja2==3.1.6",
+            "text-unidecode==1.3", "jaraco-context==6.0.1", "restructuredtext-lint==1.4.0",
+            "snowballstemmer==2.2.0", "packaging==25.0", "tox==4.25.0", "edx-lint==5.6.0",
+            "click==8.4.1", "doc8==0.11.2", "rich==14.0.0", "types-python-dateutil==2.9.0.20241206",
+            "sphinx-rtd-theme==3.0.2", "build==1.6.1", "alabaster==1.0.0", "sphinxcontrib-jquery==4.1",
+            "stevedore==5.4.1", "isort==6.0.1", "cachetools==5.5.2", "imagesize==1.4.1",
+            "pip-tools==7.6.2", "pip==26.2", "code-annotations==2.2.0", "rfc3986==2.0.0",
+            "beautifulsoup4==4.13.3", "binaryornot==0.4.4", "jaraco-classes==3.4.0",
+            "jeepney==0.9.0", "sqlparse==0.5.3", "astroid==3.3.9", "nh3==0.2.21",
+            "pip-tools==7.4.1", "cffi==1.17.1", "click==8.5.0", "twine==6.1.0", "mdurl==0.1.2",
+            "pycodestyle==2.13.0", "packaging==24.2", "jaraco-functools==4.1.0", "sphinxcontrib-jsmath==1.0.1",
+            "pytest-cookies==0.7.0", "pip==24.2", "markupsafe==3.0.2", "pluggy==1.5.0",
+            "setuptools==78.1.0", "pylint-django==2.6.1", "build==1.2.2.post1", "platformdirs==4.3.7",
+            "click-log==0.4.0", "django-model-utils==5.0.0", "sphinx==8.2.3", "packaging==26.3",
+            "six==1.17.0", "django==4.2.20", "iniconfig==2.1.0", "pbr==6.1.1", "roman-numerals-py==3.1.0",
+            "pydata-sphinx-theme==0.15.4", "arrow==1.3.0", "markdown-it-py==3.0.0",
+            "colorama==0.4.6", "keyring==25.6.0", "filelock==3.18.0", "click==8.1.8",
+            "id==1.5.0", "secretstorage==3.3.3", "build==1.5.0", "pyproject-hooks==1.2.0",
+            "virtualenv==20.29.3", "readme-renderer==44.0", "soupsieve==2.6", "idna==3.10",
+            "sh==2.2.2", "pylint-plugin-utils==0.8.2", "charset-normalizer==3.4.1",
+            "pyproject-api==1.9.0", "pyyaml==6.0.2", "asgiref==3.8.1", "pygments==2.19.1",
+            "requests==2.32.3", "distlib==0.3.9", "sphinxcontrib-applehelp==2.0.0",
+            "more-itertools==10.6.0", "python-slugify==8.0.4", "pylint==3.3.6", "chardet==5.2.0",
+            "sphinx-book-theme==1.1.4", "sphinxcontrib-qthelp==2.0.0", "accessible-pygments==0.0.5",
+            "sphinxcontrib-devhelp==2.0.0", "typing-extensions==4.13.0", "certifi==2025.1.31",
+            "pytest==8.3.5", "requests-toolbelt==1.0.0", "wheel==0.48.0", "pycparser==2.22",
+            "mccabe==0.7.0", "pydocstyle==6.3.0", "setuptools==84.0.0", "dill==0.3.9"]'
 django_packages:
     django_42:
         count: 2
-        list: '["code-annotations", "pylint-django"]'
+        list: '["pylint-django", "code-annotations"]'
     total:
         count: 3
-        list: '["code-annotations", "pylint-django", "django-model-utils"]'
+        list: '["django-model-utils", "pylint-django", "code-annotations"]'
     upgraded:
         count: 1
         list: '["code-annotations"]'
@@ -101,7 +99,7 @@ exists:
 git:
     absence_factor_365d: 1
     commits_365d: 9
-    lockfile_age_days: 70
+    lockfile_age_days: 71
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
@@ -141,7 +139,7 @@ github:
     last_push: 2026-12-14 02:13:40
     license: Apache License 2.0
     median_pr_time_to_merge_seconds: 3548829
-    oldest_open_pr_days: 1585
+    oldest_open_pr_days: 1586
     pr_closure_ratio_90d: 0.7143
     pr_opened_90d: 7
     prs_open: 7

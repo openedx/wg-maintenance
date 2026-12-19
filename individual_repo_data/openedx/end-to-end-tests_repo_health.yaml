@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-18
+TIMESTAMP: 2026-12-19
 dependabot:
     exists: true
     has_ecosystem:
@@ -64,30 +64,41 @@ exists:
 git:
     absence_factor_365d: 1
     commits_365d: 472
-    lockfile_age_days: 6
+    lockfile_age_days: 7
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 15
-    build_details: '{"total_duration": "693 minutes 55 seconds", "checks": [{"name":
-        "Docker: last release (verawood) / default 3/4", "duration": "22 minutes 18
-        seconds"}, {"name": "main aspects images", "duration": "22 minutes 12 seconds"},
-        {"name": "Docker: last release (verawood) / default 1/4", "duration": "21
-        minutes 1 seconds"}, {"name": "main stock images", "duration": "20 minutes
-        5 seconds"}, {"name": "Docker: last release (verawood) / default 2/4", "duration":
-        "18 minutes 50 seconds"}, {"name": "Docker: last release (verawood) / aspects
+    branch_count: 16
+    build_details: '{"total_duration": "1062 minutes 28 seconds", "checks": [{"name":
+        "default 2/4", "duration": "28 minutes 24 seconds"}, {"name": "default 4/4",
+        "duration": "26 minutes 52 seconds"}, {"name": "Docker: last release (verawood)
+        / default 3/4", "duration": "22 minutes 18 seconds"}, {"name": "main aspects
+        images", "duration": "22 minutes 12 seconds"}, {"name": "default 3/4", "duration":
+        "22 minutes 7 seconds"}, {"name": "default 1/4", "duration": "21 minutes 35
+        seconds"}, {"name": "aspects 1/1", "duration": "21 minutes 23 seconds"}, {"name":
+        "Docker: last release (verawood) / default 1/4", "duration": "21 minutes 1
+        seconds"}, {"name": "main stock images", "duration": "20 minutes 5 seconds"},
+        {"name": "Docker: last release (verawood) / default 2/4", "duration": "18
+        minutes 50 seconds"}, {"name": "Docker: last release (verawood) / aspects
         1/1", "duration": "18 minutes 10 seconds"}, {"name": "Docker: main environment
         / aspects 1/1", "duration": "17 minutes 33 seconds"}, {"name": "main lti images",
         "duration": "15 minutes 7 seconds"}, {"name": "Docker: last release (verawood)
-        / default 4/4", "duration": "13 minutes 0 seconds"}, {"name": "Docker: last
-        release (verawood) / extended 1/1", "duration": "6 minutes 43 seconds"}, {"name":
-        "verawood aspects images", "duration": "5 minutes 53 seconds"}, {"name": "Dependabot",
-        "duration": "1 minutes 30 seconds"}, {"name": "Dependabot", "duration": "0
-        minutes 45 seconds"}, {"name": "Lint, types & unit tests", "duration": "0
-        minutes 42 seconds"}, {"name": "Docker: main environment / plan", "duration":
-        "0 minutes 10 seconds"}, {"name": "Docker: last release (verawood) / plan",
-        "duration": "0 minutes 8 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        / default 4/4", "duration": "13 minutes 0 seconds"}, {"name": "extended 1/1",
+        "duration": "7 minutes 9 seconds"}, {"name": "Docker: last release (verawood)
+        / extended 1/1", "duration": "6 minutes 43 seconds"}, {"name": "verawood aspects
+        images", "duration": "5 minutes 53 seconds"}, {"name": "Dependabot", "duration":
+        "1 minutes 30 seconds"}, {"name": "Dependabot", "duration": "0 minutes 45
+        seconds"}, {"name": "Lint, types & unit tests", "duration": "0 minutes 42
+        seconds"}, {"name": "Merge reports", "duration": "0 minutes 36 seconds"},
+        {"name": "Docker: main environment / plan", "duration": "0 minutes 10 seconds"},
+        {"name": "Docker: last release (verawood) / plan", "duration": "0 minutes
+        8 seconds"}, {"name": "check (willow)", "duration": "0 minutes 7 seconds"},
+        {"name": "issue (willow)", "duration": "0 minutes 6 seconds"}, {"name": "plan",
+        "duration": "0 minutes 6 seconds"}, {"name": "gather", "duration": "0 minutes
+        0 seconds"}, {"name": "self_assign_by_comment / add_assignee", "duration":
+        "-1 minutes 59 seconds"}, {"name": "triage", "duration": "-1 minutes 59 seconds"},
+        {"name": "file-issue", "duration": "-1 minutes 59 seconds"}, {"name": "rerun",
         "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
         "duration": "-1 minutes 52 seconds"}, {"name": "add_remove_labels / remove_label",
         "duration": "-1 minutes 51 seconds"}]}'
@@ -97,7 +108,7 @@ github:
     default_branch: main
     default_branch_ci_state: SUCCESS
     description: A repository of end-to-end Tests for the Open edX Platform
-    disk_usage_kb: 3755
+    disk_usage_kb: 3761
     first_timer_median_first_response_seconds: 119670
     first_timer_prs_90d: 10
     fork_count: 10
@@ -113,15 +124,15 @@ github:
     issues_open: 63
     issues_opened_90d: 44
     issues_stale_open_180d: 0
-    last_push: 2026-12-18 01:44:03
+    last_push: 2026-12-18 16:14:03
     license: Apache License 2.0
     median_pr_response_seconds: 119670
     median_pr_time_to_merge_seconds: 260074
-    oldest_open_pr_days: 62
-    pr_closure_ratio_90d: 0.92
+    oldest_open_pr_days: 63
+    pr_closure_ratio_90d: 0.91
     pr_opened_90d: 100
-    prs_open: 8
-    pulls_count: 8
+    prs_open: 9
+    pulls_count: 9
     release_count_12mo: 0
 github_actions: true
 language_bytes:
