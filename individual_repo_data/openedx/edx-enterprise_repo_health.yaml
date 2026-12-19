@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-18
+TIMESTAMP: 2026-12-19
 dependabot:
     exists: true
     has_ecosystem:
@@ -64,38 +64,33 @@ exists:
     transifex_config: true
 git:
     absence_factor_365d: 4
-    commits_365d: 118
-    lockfile_age_days: 34
+    commits_365d: 119
+    lockfile_age_days: 35
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 345
-    build_details: '{"total_duration": "888 minutes 28 seconds", "checks": [{"name":
-        "run_ci / run_tests (3.12, django52)", "duration": "7 minutes 34 seconds"},
-        {"name": "run_ci / run_tests (3.12, quality)", "duration": "3 minutes 0 seconds"},
-        {"name": "release", "duration": "2 minutes 0 seconds"}, {"name": "check migrations
-        (ubuntu-latest, 3.12)", "duration": "1 minutes 43 seconds"}, {"name": "run_ci
-        / run_tests (3.12, docs)", "duration": "1 minutes 12 seconds"}, {"name": "call-upgrade-python-requirements-workflow
-        / upgrade_requirements", "duration": "1 minutes 2 seconds"}, {"name": "run_ci
-        / run_tests (3.12, pii_check)", "duration": "0 minutes 25 seconds"}, {"name":
-        "publish_to_pypi", "duration": "0 minutes 24 seconds"}, {"name": "version-check
-        / version-check", "duration": "0 minutes 5 seconds"}, {"name": "add_remove_labels
-        / remove_label", "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels
-        / remove_label", "duration": "0 minutes 0 seconds"}, {"name": "self_assign_by_comment
-        / add_assignee", "duration": "0 minutes 0 seconds"}, {"name": "self_assign_by_comment
-        / add_assignee", "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels
-        / add_label", "duration": "-1 minutes 53 seconds"}, {"name": "self_assign_by_comment
-        / add_assignee", "duration": "-1 minutes 52 seconds"}, {"name": "add_remove_labels
-        / add_label", "duration": "-1 minutes 51 seconds"}]}'
+    build_details: '{"total_duration": "11 minutes 22 seconds", "checks": [{"name":
+        "run_ci / run_tests (3.12, django52)", "duration": "7 minutes 22 seconds"},
+        {"name": "run_ci / run_tests (3.12, quality)", "duration": "2 minutes 36 seconds"},
+        {"name": "check migrations (ubuntu-latest, 3.12)", "duration": "1 minutes
+        42 seconds"}, {"name": "release", "duration": "1 minutes 35 seconds"}, {"name":
+        "run_ci / run_tests (3.12, docs)", "duration": "1 minutes 17 seconds"}, {"name":
+        "run_ci / run_tests (3.12, pii_check)", "duration": "0 minutes 21 seconds"},
+        {"name": "publish_to_pypi", "duration": "0 minutes 19 seconds"}, {"name":
+        "version-check / version-check", "duration": "0 minutes 5 seconds"}, {"name":
+        "add_remove_labels / remove_label", "duration": "0 minutes 0 seconds"}, {"name":
+        "add_remove_labels / add_label", "duration": "0 minutes 0 seconds"}, {"name":
+        "self_assign_by_comment / add_assignee", "duration": "0 minutes 0 seconds"}]}'
     code_of_conduct: Other
-    contributor_count_90d: 14
+    contributor_count_90d: 15
     created_at: 2016-10-12 13:48:42
     default_branch: master
     default_branch_ci_state: SUCCESS
     description: ''
-    disk_usage_kb: 16765
-    first_timer_median_first_response_seconds: 102138
+    disk_usage_kb: 16772
+    first_timer_median_first_response_seconds: 144927
     first_timer_prs_90d: 3
     fork_count: 77
     good_first_issues_open: 0
@@ -110,16 +105,16 @@ github:
     issues_open: 10
     issues_opened_90d: 1
     issues_stale_open_180d: 9
-    last_push: 2026-12-16 05:07:26
+    last_push: 2026-12-18 14:40:18
     license: GNU AGPLv3
-    median_pr_response_seconds: 115057
-    median_pr_time_to_merge_seconds: 421811
-    oldest_open_pr_days: 2423
-    pr_closure_ratio_90d: 0.7763
+    median_pr_response_seconds: 123096
+    median_pr_time_to_merge_seconds: 460958
+    oldest_open_pr_days: 2424
+    pr_closure_ratio_90d: 0.7895
     pr_opened_90d: 76
-    prs_open: 77
-    pulls_count: 77
-    release_count_12mo: 77
+    prs_open: 75
+    pulls_count: 75
+    release_count_12mo: 78
 github_actions: true
 language_bytes:
     css: 0
@@ -127,7 +122,7 @@ language_bytes:
     html: 97247
     javascript: 36451
     makefile: 8445
-    python: 6326154
+    python: 6331245
     shell: 25362
 makefile:
     pip-installed: false
