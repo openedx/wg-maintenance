@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-19
+TIMESTAMP: 2026-12-20
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,21 +61,22 @@ exists:
 git:
     absence_factor_365d: 2
     commits_365d: 53
-    lockfile_age_days: 18
+    lockfile_age_days: 19
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 58
-    build_details: '{"total_duration": "3693 minutes 5 seconds", "checks": [{"name":
+    build_details: '{"total_duration": "6693 minutes 20 seconds", "checks": [{"name":
         "call-upgrade-python-requirements-workflow / upgrade_requirements", "duration":
         "1 minutes 7 seconds"}, {"name": "build (ubuntu-latest, 3.12)", "duration":
-        "0 minutes 26 seconds"}, {"name": "add_remove_labels / remove_label", "duration":
-        "0 minutes 0 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
-        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
-        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
-        "duration": "-1 minutes 59 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "0 minutes 26 seconds"}, {"name": "Dependabot", "duration": "0 minutes 23
+        seconds"}, {"name": "add_remove_labels / remove_label", "duration": "0 minutes
+        0 seconds"}, {"name": "self_assign_by_comment / add_assignee", "duration":
+        "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label", "duration":
+        "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label", "duration":
+        "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label", "duration":
+        "-1 minutes 59 seconds"}, {"name": "self_assign_by_comment / add_assignee",
         "duration": "-1 minutes 59 seconds"}, {"name": "self_assign_by_comment / add_assignee",
         "duration": "-1 minutes 54 seconds"}, {"name": "add_remove_labels / add_label",
         "duration": "-1 minutes 51 seconds"}, {"name": "add_remove_labels / remove_label",
@@ -104,7 +105,7 @@ github:
     license: Apache License 2.0
     median_pr_response_seconds: 65053
     median_pr_time_to_merge_seconds: 201076
-    oldest_open_pr_days: 1225
+    oldest_open_pr_days: 1226
     pr_closure_ratio_90d: 0.7692
     pr_opened_90d: 39
     prs_open: 25

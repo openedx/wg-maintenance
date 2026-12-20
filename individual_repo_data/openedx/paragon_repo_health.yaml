@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-19
+TIMESTAMP: 2026-12-20
 dependabot:
     exists: true
     has_ecosystem:
@@ -96,7 +96,7 @@ exists:
 git:
     absence_factor_365d: 2
     commits_365d: 38
-    lockfile_age_days: 5
+    lockfile_age_days: 6
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
@@ -123,7 +123,7 @@ github:
     default_branch_ci_state: SUCCESS
     description: "\U0001F48E An accessible, theme-ready design system built for learning\
         \ applications and Open edX."
-    disk_usage_kb: 356005
+    disk_usage_kb: 356157
     first_timer_median_first_response_seconds: 400388
     first_timer_prs_90d: 7
     fork_count: 103
@@ -139,12 +139,12 @@ github:
     issues_open: 201
     issues_opened_90d: 29
     issues_stale_open_180d: 49
-    last_push: 2026-12-19 01:38:03
+    last_push: 2026-12-19 14:25:15
     license: Apache License 2.0
     median_issue_first_response_seconds: 13500
     median_pr_response_seconds: 84760
     median_pr_time_to_merge_seconds: 978
-    oldest_open_pr_days: 1607
+    oldest_open_pr_days: 1608
     pr_closure_ratio_90d: 0.89
     pr_opened_90d: 100
     prs_open: 58
@@ -183,10 +183,7 @@ readme:
     - 'https://www.npmjs.com/package/@openedx/paragon: 403'
     - 'https://openedx.slack.com/archives/C02NR285KV4: 403'
     - 'https://cdn.jsdelivr.net/npm/@my-brand/core.min.css: 404'
-    - 'https://cdn.jsdelivr.net/npm/@my-brand/light.min.css: HTTPSConnectionPool(host=''cdn.jsdelivr.net'',
-        port=443): Max retries exceeded with url: /npm/@my-brand/light.min.css (Caused
-        by SSLError(SSLEOFError(8, ''[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred
-        in violation of protocol (_ssl.c:1011)'')))'
+    - 'https://cdn.jsdelivr.net/npm/@my-brand/light.min.css: 404'
     - 'https://github.com/openedx/eslint-config-edx/tree/master/packages/eslint-config-edx:
         404'
     - 'https://www.npmjs.com/package/eslint-config-airbnb: 403'
