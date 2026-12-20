@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-19
+TIMESTAMP: 2026-12-20
 dependabot:
     exists: true
     has_ecosystem:
@@ -60,29 +60,30 @@ exists:
     transifex_config: false
 git:
     absence_factor_365d: 4
-    commits_365d: 22
-    lockfile_age_days: 4
+    commits_365d: 20
+    lockfile_age_days: 5
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 17
-    build_details: '{"total_duration": "1309 minutes 48 seconds", "checks": [{"name":
-        "release", "duration": "1 minutes 42 seconds"}, {"name": "Dependabot", "duration":
-        "0 minutes 52 seconds"}, {"name": "Dependabot", "duration": "0 minutes 40
-        seconds"}, {"name": "run_tests / tests (3.12, django42)", "duration": "0 minutes
-        35 seconds"}, {"name": "Dependabot", "duration": "0 minutes 34 seconds"},
-        {"name": "run_tests / tests (3.12, django52)", "duration": "0 minutes 31 seconds"},
-        {"name": "run_tests / tests (3.12, quality)", "duration": "0 minutes 29 seconds"},
-        {"name": "publish_to_pypi", "duration": "0 minutes 20 seconds"}, {"name":
-        "run_tests / tests (3.12, docs)", "duration": "0 minutes 19 seconds"}, {"name":
-        "add_remove_labels / remove_label", "duration": "0 minutes 0 seconds"}, {"name":
-        "add_remove_labels / add_label", "duration": "-1 minutes 59 seconds"}, {"name":
-        "self_assign_by_comment / add_assignee", "duration": "-1 minutes 59 seconds"},
-        {"name": "self_assign_by_comment / add_assignee", "duration": "-1 minutes
-        55 seconds"}, {"name": "add_remove_labels / add_label", "duration": "-1 minutes
-        51 seconds"}, {"name": "add_remove_labels / remove_label", "duration": "-1
-        minutes 50 seconds"}]}'
+    branch_count: 18
+    build_details: '{"total_duration": "3152 minutes 48 seconds", "checks": [{"name":
+        "release", "duration": "1 minutes 42 seconds"}, {"name": "call-upgrade-python-requirements-workflow
+        / upgrade_requirements", "duration": "1 minutes 1 seconds"}, {"name": "Dependabot",
+        "duration": "0 minutes 52 seconds"}, {"name": "Dependabot", "duration": "0
+        minutes 40 seconds"}, {"name": "run_tests / tests (3.12, django42)", "duration":
+        "0 minutes 35 seconds"}, {"name": "Dependabot", "duration": "0 minutes 34
+        seconds"}, {"name": "run_tests / tests (3.12, django52)", "duration": "0 minutes
+        31 seconds"}, {"name": "run_tests / tests (3.12, quality)", "duration": "0
+        minutes 29 seconds"}, {"name": "publish_to_pypi", "duration": "0 minutes 20
+        seconds"}, {"name": "run_tests / tests (3.12, docs)", "duration": "0 minutes
+        19 seconds"}, {"name": "add_remove_labels / remove_label", "duration": "0
+        minutes 0 seconds"}, {"name": "add_remove_labels / add_label", "duration":
+        "-1 minutes 59 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "duration": "-1 minutes 59 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "duration": "-1 minutes 55 seconds"}, {"name": "add_remove_labels / add_label",
+        "duration": "-1 minutes 51 seconds"}, {"name": "add_remove_labels / remove_label",
+        "duration": "-1 minutes 50 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 12
     created_at: 2013-03-11 18:35:36
@@ -90,7 +91,7 @@ github:
     default_branch_ci_state: SUCCESS
     description: Framework for building custom learning components that run in the
         Open edX LMS!
-    disk_usage_kb: 5413
+    disk_usage_kb: 4927
     first_timer_prs_90d: 1
     fork_count: 228
     good_first_issues_open: 0
@@ -105,15 +106,15 @@ github:
     issues_open: 32
     issues_opened_90d: 1
     issues_stale_open_180d: 32
-    last_push: 2026-12-17 19:43:16
+    last_push: 2026-12-20 00:10:27
     license: Apache License 2.0
     median_pr_response_seconds: 214043
     median_pr_time_to_merge_seconds: 107670
-    oldest_open_pr_days: 921
-    pr_closure_ratio_90d: 0.8846
-    pr_opened_90d: 26
-    prs_open: 5
-    pulls_count: 5
+    oldest_open_pr_days: 922
+    pr_closure_ratio_90d: 0.8519
+    pr_opened_90d: 27
+    prs_open: 6
+    pulls_count: 6
     release_count_12mo: 13
 github_actions: true
 language_bytes:
@@ -146,12 +147,8 @@ pinned_python_dependencies: 0
 readme:
     bad_links:
     - 'http://scorm.com/scorm-explained/: 403'
-    - 'https://openedx.org/slack: 403'
     - 'https://openedx.slack.com/: 403'
-    - 'https://openedx.org/getting-help: 403'
     - 'https://github.com/openedx/XBlock/blob/master/LICENSE.txt: 404'
-    - 'https://openedx.org/r/how-to-contribute: 403'
-    - 'https://openedx.org/code-of-conduct/: 403'
     getting-help: true
     good_links:
     - http://www.lon-capa.org/
@@ -162,6 +159,10 @@ readme:
     - https://docs.openedx.org/projects/xblock/en/latest/xblock-tutorial/index.html
     - https://discuss.openedx.org
     - https://github.com/openedx/XBlock/issues
+    - https://openedx.org/slack
+    - https://openedx.org/getting-help
+    - https://openedx.org/r/how-to-contribute
+    - https://openedx.org/code-of-conduct/
     - https://backstage.openedx.org/catalog/default/component/xblock
     - https://img.shields.io/pypi/v/XBlock.svg
     - https://pypi.python.org/pypi/XBlock/
