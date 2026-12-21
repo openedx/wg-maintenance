@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-20
+TIMESTAMP: 2026-12-21
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,18 +61,19 @@ exists:
 git:
     absence_factor_365d: 1
     commits_365d: 13
-    lockfile_age_days: 58
+    lockfile_age_days: 59
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 4
-    build_details: '{"total_duration": "9312 minutes 12 seconds", "checks": [{"name":
+    build_details: '{"total_duration": "19392 minutes 18 seconds", "checks": [{"name":
         "release", "duration": "1 minutes 23 seconds"}, {"name": "Dependabot", "duration":
-        "0 minutes 33 seconds"}, {"name": "tests (ubuntu-latest, 3.12, py)", "duration":
-        "0 minutes 19 seconds"}, {"name": "run_ci / tests (ubuntu-latest, 3.12, py)",
-        "duration": "0 minutes 14 seconds"}, {"name": "tests (ubuntu-latest, 3.12,
-        quality)", "duration": "0 minutes 12 seconds"}, {"name": "run_ci / tests (ubuntu-latest,
+        "0 minutes 39 seconds"}, {"name": "Dependabot", "duration": "0 minutes 33
+        seconds"}, {"name": "tests (ubuntu-latest, 3.12, py)", "duration": "0 minutes
+        19 seconds"}, {"name": "run_ci / tests (ubuntu-latest, 3.12, py)", "duration":
+        "0 minutes 14 seconds"}, {"name": "tests (ubuntu-latest, 3.12, quality)",
+        "duration": "0 minutes 12 seconds"}, {"name": "run_ci / tests (ubuntu-latest,
         3.12, quality)", "duration": "0 minutes 12 seconds"}, {"name": "publish_to_pypi",
         "duration": "-1 minutes 59 seconds"}]}'
     code_of_conduct: Other
@@ -98,8 +99,8 @@ github:
     last_push: 2026-12-07 14:52:25
     license: GNU AGPLv3
     median_pr_response_seconds: 8720
-    median_pr_time_to_merge_seconds: 127464
-    oldest_open_pr_days: 1145
+    median_pr_time_to_merge_seconds: 208897
+    oldest_open_pr_days: 1146
     pr_closure_ratio_90d: 1.0
     pr_opened_90d: 10
     prs_open: 2
