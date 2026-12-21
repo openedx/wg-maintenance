@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-20
+TIMESTAMP: 2026-12-21
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,20 +61,24 @@ exists:
 git:
     absence_factor_365d: 1
     commits_365d: 6
-    lockfile_age_days: 5
+    lockfile_age_days: 6
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 12
-    build_details: '{"total_duration": "112 minutes 19 seconds", "checks": [{"name":
-        "release", "duration": "1 minutes 29 seconds"}, {"name": "update-uv-graph",
+    branch_count: 13
+    build_details: '{"total_duration": "9854 minutes 52 seconds", "checks": [{"name":
+        "release", "duration": "1 minutes 29 seconds"}, {"name": "call-upgrade-python-requirements-workflow
+        / upgrade_requirements", "duration": "1 minutes 3 seconds"}, {"name": "update-uv-graph",
         "duration": "0 minutes 38 seconds"}, {"name": "Dependabot", "duration": "0
         minutes 35 seconds"}, {"name": "run_tests / django42", "duration": "0 minutes
         23 seconds"}, {"name": "run_tests / docs", "duration": "0 minutes 22 seconds"},
         {"name": "run_tests / django52", "duration": "0 minutes 19 seconds"}, {"name":
         "run_tests / quality", "duration": "0 minutes 19 seconds"}, {"name": "run_tests
         / pii_check", "duration": "0 minutes 17 seconds"}, {"name": "publish_to_pypi",
+        "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels / add_label",
+        "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels / remove_label",
+        "duration": "0 minutes 0 seconds"}, {"name": "self_assign_by_comment / add_assignee",
         "duration": "0 minutes 0 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 4
@@ -82,7 +86,7 @@ github:
     default_branch: main
     default_branch_ci_state: SUCCESS
     description: Redis Streams implementation for the Open edX event bus.
-    disk_usage_kb: 1801
+    disk_usage_kb: 1935
     first_timer_median_first_response_seconds: 9368
     first_timer_prs_90d: 1
     fork_count: 11
@@ -97,15 +101,15 @@ github:
     issues_open: 2
     issues_opened_90d: 0
     issues_stale_open_180d: 2
-    last_push: 2026-12-14 06:00:15
+    last_push: 2026-12-21 02:14:47
     license: GNU AGPLv3
     median_pr_response_seconds: 9368
     median_pr_time_to_merge_seconds: 15929
-    oldest_open_pr_days: 242
-    pr_closure_ratio_90d: 0.9667
+    oldest_open_pr_days: 243
+    pr_closure_ratio_90d: 0.9333
     pr_opened_90d: 30
-    prs_open: 2
-    pulls_count: 2
+    prs_open: 3
+    pulls_count: 3
     release_count_12mo: 7
 github_actions: true
 language_bytes:

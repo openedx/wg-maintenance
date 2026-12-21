@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-20
+TIMESTAMP: 2026-12-21
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,22 +61,27 @@ exists:
 git:
     absence_factor_365d: 2
     commits_365d: 40
-    lockfile_age_days: 5
+    lockfile_age_days: 6
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 19
-    build_details: '{"total_duration": "4 minutes 23 seconds", "checks": [{"name":
+    branch_count: 20
+    build_details: '{"total_duration": "8990 minutes 2 seconds", "checks": [{"name":
         "Deploy dbt docs to github pages", "duration": "4 minutes 23 seconds"}, {"name":
-        "Check coverage & run tests", "duration": "3 minutes 15 seconds"}]}'
+        "Check coverage & run tests", "duration": "3 minutes 15 seconds"}, {"name":
+        "call-upgrade-python-requirements-workflow / upgrade_requirements", "duration":
+        "0 minutes 47 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
+        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
+        "duration": "-1 minutes 59 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 6
     created_at: 2023-05-24 17:11:54
     default_branch: main
     default_branch_ci_state: SUCCESS
     description: The dbt project for Open edX Aspects!
-    disk_usage_kb: 11797
+    disk_usage_kb: 11937
     first_timer_prs_90d: 1
     fork_count: 11
     good_first_issues_open: 0
@@ -91,15 +96,15 @@ github:
     issues_open: 3
     issues_opened_90d: 1
     issues_stale_open_180d: 2
-    last_push: 2026-12-14 18:25:18
+    last_push: 2026-12-21 00:10:25
     license: Apache License 2.0
     median_pr_response_seconds: 101137
     median_pr_time_to_merge_seconds: 243286
-    oldest_open_pr_days: 53
-    pr_closure_ratio_90d: 0.8667
-    pr_opened_90d: 15
-    prs_open: 2
-    pulls_count: 2
+    oldest_open_pr_days: 54
+    pr_closure_ratio_90d: 0.8125
+    pr_opened_90d: 16
+    prs_open: 3
+    pulls_count: 3
     release_count_12mo: 9
 github_actions: true
 language_bytes:

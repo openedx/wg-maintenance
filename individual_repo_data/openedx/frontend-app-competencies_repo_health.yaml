@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-20
+TIMESTAMP: 2026-12-21
 dependabot:
     exists: true
     has_ecosystem:
@@ -66,15 +66,16 @@ exists:
 git:
     absence_factor_365d: 1
     commits_365d: 4
-    lockfile_age_days: 17
+    lockfile_age_days: 18
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 1
-    build_details: '{"total_duration": "319 minutes 0 seconds", "checks": [{"name":
+    build_details: '{"total_duration": "7565 minutes 6 seconds", "checks": [{"name":
         "test", "duration": "0 minutes 52 seconds"}, {"name": "Release", "duration":
-        "0 minutes 46 seconds"}, {"name": "Dependabot", "duration": "0 minutes 27
+        "0 minutes 46 seconds"}, {"name": "update-browserslist / update-dep", "duration":
+        "0 minutes 32 seconds"}, {"name": "Dependabot", "duration": "0 minutes 27
         seconds"}, {"name": "version-check / version-check", "duration": "0 minutes
         10 seconds"}]}'
     code_of_conduct: Other
@@ -102,7 +103,7 @@ github:
     license: GNU AGPLv3
     median_pr_response_seconds: 67210
     median_pr_time_to_merge_seconds: 42806
-    oldest_open_pr_days: 17
+    oldest_open_pr_days: 18
     pr_closure_ratio_90d: 0.75
     pr_opened_90d: 4
     prs_open: 1
@@ -139,7 +140,7 @@ pinned_python_dependencies: 0
 readme:
     bad_links:
     - 'https://openedx.slack.com/: 403'
-    - 'https://openedx.slack.com/archives/C09A1BN1CSE: 429'
+    - 'https://openedx.slack.com/archives/C09A1BN1CSE: 403'
     - 'https://openedx.slack.com/archives/C04BM6YC7A6: 403'
     - 'https://open-edx-backstage.herokuapp.com/catalog/default/component/frontend-app-competencies:
         404'
