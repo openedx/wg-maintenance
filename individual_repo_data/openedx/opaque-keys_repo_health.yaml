@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-21
+TIMESTAMP: 2026-12-22
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,37 +61,34 @@ exists:
 git:
     absence_factor_365d: 2
     commits_365d: 15
-    lockfile_age_days: 7
+    lockfile_age_days: 1
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 14
-    build_details: '{"total_duration": "9724 minutes 44 seconds", "checks": [{"name":
-        "release", "duration": "1 minutes 28 seconds"}, {"name": "Tests (ubuntu-latest,
-        3.12, without-django)", "duration": "1 minutes 23 seconds"}, {"name": "run_tests
-        / Tests (ubuntu-latest, 3.12, without-django)", "duration": "1 minutes 23
-        seconds"}, {"name": "call-upgrade-python-requirements-workflow / upgrade_requirements",
-        "duration": "1 minutes 21 seconds"}, {"name": "run_tests / Tests (ubuntu-latest,
-        3.12, django42)", "duration": "1 minutes 2 seconds"}, {"name": "Dependabot",
-        "duration": "0 minutes 52 seconds"}, {"name": "Dependabot", "duration": "0
-        minutes 52 seconds"}, {"name": "Dependabot", "duration": "0 minutes 48 seconds"},
-        {"name": "Tests (ubuntu-latest, 3.12, django42)", "duration": "0 minutes 47
-        seconds"}, {"name": "Dependabot", "duration": "0 minutes 46 seconds"}, {"name":
-        "Dependabot", "duration": "0 minutes 36 seconds"}, {"name": "update-uv-graph",
-        "duration": "0 minutes 35 seconds"}, {"name": "run_tests / Tests (ubuntu-latest,
-        3.12, quality)", "duration": "0 minutes 26 seconds"}, {"name": "Tests (ubuntu-latest,
-        3.12, quality)", "duration": "0 minutes 22 seconds"}, {"name": "Tests (ubuntu-latest,
-        3.12, docs)", "duration": "0 minutes 17 seconds"}, {"name": "run_tests / Tests
-        (ubuntu-latest, 3.12, docs)", "duration": "0 minutes 17 seconds"}, {"name":
-        "publish_to_pypi", "duration": "0 minutes 0 seconds"}]}'
+    branch_count: 13
+    build_details: '{"total_duration": "753 minutes 11 seconds", "checks": [{"name":
+        "Tests (ubuntu-latest, 3.12, django42)", "duration": "1 minutes 27 seconds"},
+        {"name": "release", "duration": "1 minutes 26 seconds"}, {"name": "run_tests
+        / Tests (ubuntu-latest, 3.12, without-django)", "duration": "1 minutes 24
+        seconds"}, {"name": "run_tests / Tests (ubuntu-latest, 3.12, django42)", "duration":
+        "1 minutes 8 seconds"}, {"name": "Tests (ubuntu-latest, 3.12, without-django)",
+        "duration": "1 minutes 5 seconds"}, {"name": "Dependabot", "duration": "0
+        minutes 47 seconds"}, {"name": "update-uv-graph", "duration": "0 minutes 44
+        seconds"}, {"name": "Dependabot", "duration": "0 minutes 37 seconds"}, {"name":
+        "Tests (ubuntu-latest, 3.12, quality)", "duration": "0 minutes 26 seconds"},
+        {"name": "run_tests / Tests (ubuntu-latest, 3.12, quality)", "duration": "0
+        minutes 24 seconds"}, {"name": "run_tests / Tests (ubuntu-latest, 3.12, docs)",
+        "duration": "0 minutes 17 seconds"}, {"name": "Tests (ubuntu-latest, 3.12,
+        docs)", "duration": "0 minutes 15 seconds"}, {"name": "publish_to_pypi", "duration":
+        "0 minutes 0 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 8
     created_at: 2014-05-23 17:24:54
     default_branch: master
     default_branch_ci_state: SUCCESS
     description: ''
-    disk_usage_kb: 2355
+    disk_usage_kb: 2356
     first_timer_prs_90d: 0
     fork_count: 22
     good_first_issues_open: 0
@@ -106,15 +103,15 @@ github:
     issues_open: 3
     issues_opened_90d: 1
     issues_stale_open_180d: 2
-    last_push: 2026-12-21 00:05:12
+    last_push: 2026-12-21 05:19:13
     license: GNU AGPLv3
     median_pr_response_seconds: 116953
-    median_pr_time_to_merge_seconds: 62909
-    oldest_open_pr_days: 285
-    pr_closure_ratio_90d: 0.9032
+    median_pr_time_to_merge_seconds: 61008
+    oldest_open_pr_days: 286
+    pr_closure_ratio_90d: 0.9355
     pr_opened_90d: 31
-    prs_open: 4
-    pulls_count: 4
+    prs_open: 3
+    pulls_count: 3
     release_count_12mo: 6
 github_actions: true
 language_bytes:

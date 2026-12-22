@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-21
+TIMESTAMP: 2026-12-22
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,29 +61,28 @@ exists:
 git:
     absence_factor_365d: 4
     commits_365d: 20
-    lockfile_age_days: 6
+    lockfile_age_days: 0
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 18
-    build_details: '{"total_duration": "3152 minutes 48 seconds", "checks": [{"name":
-        "release", "duration": "1 minutes 42 seconds"}, {"name": "call-upgrade-python-requirements-workflow
-        / upgrade_requirements", "duration": "1 minutes 1 seconds"}, {"name": "Dependabot",
-        "duration": "0 minutes 52 seconds"}, {"name": "Dependabot", "duration": "0
-        minutes 40 seconds"}, {"name": "run_tests / tests (3.12, django42)", "duration":
-        "0 minutes 35 seconds"}, {"name": "Dependabot", "duration": "0 minutes 34
-        seconds"}, {"name": "run_tests / tests (3.12, django52)", "duration": "0 minutes
-        31 seconds"}, {"name": "run_tests / tests (3.12, quality)", "duration": "0
-        minutes 29 seconds"}, {"name": "publish_to_pypi", "duration": "0 minutes 20
-        seconds"}, {"name": "run_tests / tests (3.12, docs)", "duration": "0 minutes
-        19 seconds"}, {"name": "add_remove_labels / remove_label", "duration": "0
-        minutes 0 seconds"}, {"name": "add_remove_labels / add_label", "duration":
-        "-1 minutes 59 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "-1 minutes 59 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "-1 minutes 55 seconds"}, {"name": "add_remove_labels / add_label",
-        "duration": "-1 minutes 51 seconds"}, {"name": "add_remove_labels / remove_label",
-        "duration": "-1 minutes 50 seconds"}]}'
+    build_details: '{"total_duration": "596 minutes 56 seconds", "checks": [{"name":
+        "release", "duration": "1 minutes 24 seconds"}, {"name": "Dependabot", "duration":
+        "0 minutes 47 seconds"}, {"name": "update-uv-graph", "duration": "0 minutes
+        36 seconds"}, {"name": "Dependabot", "duration": "0 minutes 36 seconds"},
+        {"name": "run_tests / tests (3.12, django42)", "duration": "0 minutes 33 seconds"},
+        {"name": "run_tests / tests (3.12, django52)", "duration": "0 minutes 33 seconds"},
+        {"name": "run_tests / tests (3.12, quality)", "duration": "0 minutes 32 seconds"},
+        {"name": "run_tests / tests (3.12, docs)", "duration": "0 minutes 23 seconds"},
+        {"name": "publish_to_pypi", "duration": "0 minutes 0 seconds"}, {"name": "self_assign_by_comment
+        / add_assignee", "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels
+        / remove_label", "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels
+        / add_label", "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels
+        / add_label", "duration": "0 minutes 0 seconds"}, {"name": "self_assign_by_comment
+        / add_assignee", "duration": "0 minutes 0 seconds"}, {"name": "self_assign_by_comment
+        / add_assignee", "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels
+        / remove_label", "duration": "-1 minutes 50 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 12
     created_at: 2013-03-11 18:35:36
@@ -91,7 +90,7 @@ github:
     default_branch_ci_state: SUCCESS
     description: Framework for building custom learning components that run in the
         Open edX LMS!
-    disk_usage_kb: 4927
+    disk_usage_kb: 4936
     first_timer_prs_90d: 1
     fork_count: 228
     good_first_issues_open: 0
@@ -106,13 +105,13 @@ github:
     issues_open: 32
     issues_opened_90d: 1
     issues_stale_open_180d: 32
-    last_push: 2026-12-20 00:10:27
+    last_push: 2026-12-21 15:02:26
     license: Apache License 2.0
     median_pr_response_seconds: 214043
-    median_pr_time_to_merge_seconds: 108278
-    oldest_open_pr_days: 923
-    pr_closure_ratio_90d: 0.8462
-    pr_opened_90d: 26
+    median_pr_time_to_merge_seconds: 108153
+    oldest_open_pr_days: 924
+    pr_closure_ratio_90d: 0.8519
+    pr_opened_90d: 27
     prs_open: 6
     pulls_count: 6
     release_count_12mo: 13
