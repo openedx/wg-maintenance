@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-21
+TIMESTAMP: 2026-12-22
 dependabot:
     exists: true
     has_ecosystem:
@@ -88,23 +88,28 @@ exists:
 git:
     absence_factor_365d: 2
     commits_365d: 9
-    lockfile_age_days: 0
+    lockfile_age_days: 1
 github:
     allows_merge_commit: false
     allows_rebase_merge: false
     allows_squash_merge: true
-    branch_count: 167
-    build_details: '{"total_duration": "243 minutes 5 seconds", "checks": [{"name":
-        "generate", "duration": "1 minutes 36 seconds"}, {"name": "add_remove_labels
-        / remove_label", "duration": "0 minutes 0 seconds"}, {"name": "self_assign_by_comment
-        / add_assignee", "duration": "-1 minutes 54 seconds"}, {"name": "add_remove_labels
-        / add_label", "duration": "-1 minutes 51 seconds"}]}'
+    branch_count: 168
+    build_details: '{"total_duration": "1681 minutes 3 seconds", "checks": [{"name":
+        "generate", "duration": "1 minutes 36 seconds"}, {"name": "generate", "duration":
+        "0 minutes 58 seconds"}, {"name": "Dependabot", "duration": "0 minutes 38
+        seconds"}, {"name": "add_remove_labels / remove_label", "duration": "0 minutes
+        0 seconds"}, {"name": "add_remove_labels / remove_label", "duration": "0 minutes
+        0 seconds"}, {"name": "add_remove_labels / add_label", "duration": "0 minutes
+        0 seconds"}, {"name": "self_assign_by_comment / add_assignee", "duration":
+        "-1 minutes 54 seconds"}, {"name": "add_remove_labels / add_label", "duration":
+        "-1 minutes 51 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "duration": "-1 minutes 51 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 3
     created_at: 2019-09-23 14:57:34
     default_branch: master
     description: Enterprise Learner Portal
-    disk_usage_kb: 23273
+    disk_usage_kb: 23251
     first_timer_prs_90d: 0
     fork_count: 33
     good_first_issues_open: 0
@@ -118,14 +123,14 @@ github:
     issues_open: 1
     issues_opened_90d: 0
     issues_stale_open_180d: 0
-    last_push: 2026-12-21 04:14:49
+    last_push: 2026-12-21 08:19:58
     license: GNU AGPLv3
     median_pr_time_to_merge_seconds: 353
-    oldest_open_pr_days: 1791
-    pr_closure_ratio_90d: 0.4872
-    pr_opened_90d: 39
-    prs_open: 65
-    pulls_count: 65
+    oldest_open_pr_days: 1792
+    pr_closure_ratio_90d: 0.475
+    pr_opened_90d: 40
+    prs_open: 66
+    pulls_count: 66
     release_count_12mo: 0
 github_actions: true
 language_bytes:
