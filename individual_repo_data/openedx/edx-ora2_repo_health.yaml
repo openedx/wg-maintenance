@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-22
+TIMESTAMP: 2026-12-23
 dependabot:
     exists: true
     has_ecosystem:
@@ -76,12 +76,12 @@ exists:
 git:
     absence_factor_365d: 2
     commits_365d: 45
-    lockfile_age_days: 59
+    lockfile_age_days: 60
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 181
+    branch_count: 182
     build_details: '{"total_duration": "6 minutes 16 seconds", "checks": [{"name":
         "run_ci / js", "duration": "4 minutes 49 seconds"}, {"name": "js", "duration":
         "4 minutes 44 seconds"}, {"name": "django52", "duration": "2 minutes 23 seconds"},
@@ -102,7 +102,7 @@ github:
     default_branch: master
     default_branch_ci_state: SUCCESS
     description: Open Response Assessment Suite
-    disk_usage_kb: 164749
+    disk_usage_kb: 165515
     first_timer_median_first_response_seconds: 263796
     first_timer_prs_90d: 5
     fork_count: 223
@@ -118,16 +118,16 @@ github:
     issues_open: 70
     issues_opened_90d: 5
     issues_stale_open_180d: 63
-    last_push: 2026-12-22 03:57:21
+    last_push: 2026-12-23 03:32:44
     license: GNU AGPLv3
     median_issue_first_response_seconds: 5320164
     median_pr_response_seconds: 532786
     median_pr_time_to_merge_seconds: 350577
-    oldest_open_pr_days: 1959
-    pr_closure_ratio_90d: 0.4314
-    pr_opened_90d: 51
-    prs_open: 89
-    pulls_count: 89
+    oldest_open_pr_days: 1960
+    pr_closure_ratio_90d: 0.4259
+    pr_opened_90d: 54
+    prs_open: 90
+    pulls_count: 90
     release_count_12mo: 7
 github_actions: true
 language_bytes:

@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-22
+TIMESTAMP: 2026-12-23
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,14 +61,15 @@ exists:
 git:
     absence_factor_365d: 2
     commits_365d: 21
-    lockfile_age_days: 7
+    lockfile_age_days: 8
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 15
-    build_details: '{"total_duration": "9477 minutes 33 seconds", "checks": [{"name":
-        "release", "duration": "1 minutes 18 seconds"}, {"name": "call-upgrade-python-requirements-workflow
+    branch_count: 16
+    build_details: '{"total_duration": "9564 minutes 8 seconds", "checks": [{"name":
+        "release", "duration": "1 minutes 18 seconds"}, {"name": "Dependabot", "duration":
+        "0 minutes 57 seconds"}, {"name": "call-upgrade-python-requirements-workflow
         / upgrade_requirements", "duration": "0 minutes 50 seconds"}, {"name": "run_tests
         / django52", "duration": "0 minutes 41 seconds"}, {"name": "Dependabot", "duration":
         "0 minutes 40 seconds"}, {"name": "update-uv-graph", "duration": "0 minutes
@@ -83,7 +84,7 @@ github:
     default_branch: master
     default_branch_ci_state: SUCCESS
     description: a system for tracking events
-    disk_usage_kb: 2575
+    disk_usage_kb: 2770
     first_timer_prs_90d: 0
     fork_count: 39
     good_first_issues_open: 0
@@ -97,15 +98,15 @@ github:
     issues_open: 1
     issues_opened_90d: 0
     issues_stale_open_180d: 1
-    last_push: 2026-12-22 03:20:10
+    last_push: 2026-12-22 04:46:56
     license: GNU AGPLv3
     median_pr_response_seconds: 7027
     median_pr_time_to_merge_seconds: 37633
-    oldest_open_pr_days: 0
-    pr_closure_ratio_90d: 0.963
-    pr_opened_90d: 27
-    prs_open: 1
-    pulls_count: 1
+    oldest_open_pr_days: 1
+    pr_closure_ratio_90d: 0.9286
+    pr_opened_90d: 28
+    prs_open: 2
+    pulls_count: 2
     release_count_12mo: 9
 github_actions: true
 language_bytes:
