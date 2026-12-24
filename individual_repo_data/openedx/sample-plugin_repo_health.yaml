@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-23
+TIMESTAMP: 2026-12-24
 dependabot:
     exists: true
     has_ecosystem:
@@ -60,36 +60,37 @@ exists:
     transifex_config: false
 git:
     absence_factor_365d: 1
-    commits_365d: 110
+    commits_365d: 108
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 2
-    build_details: '{"total_duration": "19776 minutes 57 seconds", "checks": [{"name":
-        "release", "duration": "2 minutes 7 seconds"}, {"name": "run_ci / frontend
-        / build", "duration": "1 minutes 1 seconds"}, {"name": "Dependabot", "duration":
-        "0 minutes 40 seconds"}, {"name": "Dependabot", "duration": "0 minutes 37
-        seconds"}, {"name": "run_ci / backend / tests (ubuntu-latest, 3.12, django60)",
-        "duration": "0 minutes 34 seconds"}, {"name": "run_ci / backend / tests (ubuntu-latest,
-        3.12, quality)", "duration": "0 minutes 26 seconds"}, {"name": "run_ci / backend
-        / tests (ubuntu-latest, 3.12, django52)", "duration": "0 minutes 25 seconds"},
+    branch_count: 4
+    build_details: '{"total_duration": "7 minutes 20 seconds", "checks": [{"name":
+        "release", "duration": "1 minutes 14 seconds"}, {"name": "run_ci / frontend
+        / build", "duration": "0 minutes 36 seconds"}, {"name": "run_ci / backend
+        / tests (ubuntu-latest, 3.12, django52)", "duration": "0 minutes 27 seconds"},
         {"name": "run_ci / backend / tests (ubuntu-latest, 3.12, docs)", "duration":
-        "0 minutes 24 seconds"}, {"name": "call-upgrade-python-requirements-workflow
-        / upgrade_requirements", "duration": "0 minutes 23 seconds"}, {"name": "run_ci
-        / backend / tests (ubuntu-latest, 3.12, pii_check)", "duration": "0 minutes
-        21 seconds"}, {"name": "run_ci / brand / build", "duration": "0 minutes 19
-        seconds"}, {"name": "run_ci / tutor / build", "duration": "0 minutes 19 seconds"},
-        {"name": "call-upgrade-python-requirements-workflow / upgrade_requirements",
-        "duration": "0 minutes 16 seconds"}, {"name": "run_ci / all required checks
-        passed", "duration": "0 minutes 2 seconds"}]}'
+        "0 minutes 26 seconds"}, {"name": "run_ci / brand / build", "duration": "0
+        minutes 25 seconds"}, {"name": "run_ci / backend / tests (ubuntu-latest, 3.12,
+        django60)", "duration": "0 minutes 25 seconds"}, {"name": "run_ci / backend
+        / tests (ubuntu-latest, 3.12, quality)", "duration": "0 minutes 25 seconds"},
+        {"name": "run_ci / backend / tests (ubuntu-latest, 3.12, pii_check)", "duration":
+        "0 minutes 17 seconds"}, {"name": "run_ci / tutor / build", "duration": "0
+        minutes 17 seconds"}, {"name": "run_ci / all required checks passed", "duration":
+        "0 minutes 2 seconds"}, {"name": "add_remove_labels / remove_label", "duration":
+        "0 minutes 0 seconds"}, {"name": "add_remove_labels / add_label", "duration":
+        "0 minutes 0 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "duration": "0 minutes 0 seconds"}, {"name": "routeissue / add_and_notify",
+        "duration": "-1 minutes 59 seconds"}, {"name": "routeissue / add_label", "duration":
+        "-1 minutes 52 seconds"}]}'
     code_of_conduct: Other
-    contributor_count_90d: 3
+    contributor_count_90d: 4
     created_at: 2025-03-21 17:45:40
     default_branch: main
     default_branch_ci_state: SUCCESS
     description: ''
-    disk_usage_kb: 1046
+    disk_usage_kb: 1056
     first_timer_prs_90d: 0
     fork_count: 6
     good_first_issues_open: 0
@@ -100,19 +101,19 @@ github:
     is_fork: false
     is_locked: false
     is_private: false
-    issues_open: 9
+    issues_open: 10
     issues_opened_90d: 0
     issues_stale_open_180d: 8
-    last_push: 2026-12-07 14:53:01
+    last_push: 2026-12-23 19:39:32
     license: null
     median_pr_response_seconds: 107814
-    median_pr_time_to_merge_seconds: 22931
-    oldest_open_pr_days: 222
-    pr_closure_ratio_90d: 1.0
-    pr_opened_90d: 14
-    prs_open: 2
-    pulls_count: 2
-    release_count_12mo: 42
+    median_pr_time_to_merge_seconds: 22128
+    oldest_open_pr_days: 223
+    pr_closure_ratio_90d: 0.8947
+    pr_opened_90d: 19
+    prs_open: 4
+    pulls_count: 4
+    release_count_12mo: 43
 github_actions: true
 language_bytes:
     css: 0
@@ -167,10 +168,10 @@ readthedocs_config:
     file_name: ''
     version: ''
 renovate:
-    configured: false
-    last_pr: null
-    oldest_open_pr_date: null
-    total_open_prs: null
+    configured: true
+    last_pr: '2026-12-23'
+    oldest_open_pr_date: '2026-12-23'
+    total_open_prs: 2
 requires:
     django: false
     pytest: false

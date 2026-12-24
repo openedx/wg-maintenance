@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-23
+TIMESTAMP: 2026-12-24
 dependabot:
     exists: false
     has_ecosystem:
@@ -59,36 +59,41 @@ exists:
     tox.ini: true
     transifex_config: true
 git:
-    absence_factor_365d: 1
-    commits_365d: 10
-    lockfile_age_days: 49
+    absence_factor_365d: 2
+    commits_365d: 11
+    lockfile_age_days: 35
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 29
-    build_details: '{"total_duration": "2491 minutes 39 seconds", "checks": [{"name":
-        "release", "duration": "1 minutes 28 seconds"}, {"name": "Dependabot", "duration":
-        "1 minutes 15 seconds"}, {"name": "Dependabot", "duration": "1 minutes 8 seconds"},
-        {"name": "Dependabot", "duration": "1 minutes 1 seconds"}, {"name": "Dependabot",
-        "duration": "0 minutes 56 seconds"}, {"name": "Dependabot", "duration": "0
-        minutes 53 seconds"}, {"name": "Dependabot", "duration": "0 minutes 52 seconds"},
-        {"name": "Dependabot", "duration": "0 minutes 50 seconds"}, {"name": "Dependabot",
+    branch_count: 30
+    build_details: '{"total_duration": "18 minutes 8 seconds", "checks": [{"name":
+        "release", "duration": "1 minutes 29 seconds"}, {"name": "call-upgrade-python-requirements-workflow
+        / upgrade_requirements", "duration": "0 minutes 54 seconds"}, {"name": "call-upgrade-python-requirements-workflow
+        / upgrade_requirements", "duration": "0 minutes 52 seconds"}, {"name": "update-uv-graph",
         "duration": "0 minutes 38 seconds"}, {"name": "run_ci / Tests (ubuntu-latest,
-        3.12, django52-celery55)", "duration": "0 minutes 26 seconds"}, {"name": "run_ci
-        / Tests (ubuntu-latest, 3.12, docs)", "duration": "0 minutes 22 seconds"},
-        {"name": "run_ci / Tests (ubuntu-latest, 3.12, quality)", "duration": "0 minutes
-        17 seconds"}, {"name": "publish_to_pypi", "duration": "0 minutes 17 seconds"},
-        {"name": "run_ci / Tests (ubuntu-latest, 3.12, django42-celery55)", "duration":
-        "0 minutes 16 seconds"}, {"name": "run_ci / Tests (ubuntu-latest, 3.12, pii_check)",
-        "duration": "0 minutes 14 seconds"}]}'
+        3.12, django52-celery55)", "duration": "0 minutes 27 seconds"}, {"name": "run_ci
+        / Tests (ubuntu-latest, 3.12, django42-celery55)", "duration": "0 minutes
+        24 seconds"}, {"name": "run_ci / Tests (ubuntu-latest, 3.12, docs)", "duration":
+        "0 minutes 20 seconds"}, {"name": "run_ci / Tests (ubuntu-latest, 3.12, quality)",
+        "duration": "0 minutes 19 seconds"}, {"name": "run_ci / Tests (ubuntu-latest,
+        3.12, pii_check)", "duration": "0 minutes 14 seconds"}, {"name": "self_assign_by_comment
+        / add_assignee", "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels
+        / add_label", "duration": "0 minutes 0 seconds"}, {"name": "publish_to_pypi",
+        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
+        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
+        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
+        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
+        "duration": "-1 minutes 53 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "duration": "-1 minutes 50 seconds"}, {"name": "add_remove_labels / add_label",
+        "duration": "-1 minutes 50 seconds"}]}'
     code_of_conduct: Other
-    contributor_count_90d: 6
+    contributor_count_90d: 7
     created_at: 2019-05-28 13:29:49
     default_branch: master
-    default_branch_ci_state: FAILURE
+    default_branch_ci_state: SUCCESS
     description: ''
-    disk_usage_kb: 2141
+    disk_usage_kb: 2287
     first_timer_prs_90d: 0
     fork_count: 12
     good_first_issues_open: 0
@@ -102,13 +107,13 @@ github:
     issues_open: 0
     issues_opened_90d: 0
     issues_stale_open_180d: 0
-    last_push: 2026-12-23 02:15:49
+    last_push: 2026-12-23 16:19:13
     license: GNU AGPLv3
     median_pr_response_seconds: 89249
-    median_pr_time_to_merge_seconds: 226959
-    oldest_open_pr_days: 1869
-    pr_closure_ratio_90d: 0.28
-    pr_opened_90d: 25
+    median_pr_time_to_merge_seconds: 938652
+    oldest_open_pr_days: 1870
+    pr_closure_ratio_90d: 0.3333
+    pr_opened_90d: 27
     prs_open: 21
     pulls_count: 21
     release_count_12mo: 5
@@ -118,7 +123,7 @@ language_bytes:
     dockerfile: 0
     html: 662
     javascript: 0
-    makefile: 3435
+    makefile: 3442
     python: 135774
     shell: 0
 makefile:
