@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-23
+TIMESTAMP: 2026-12-24
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,7 +61,7 @@ exists:
 git:
     absence_factor_365d: 2
     commits_365d: 130
-    lockfile_age_days: 9
+    lockfile_age_days: 10
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
@@ -96,7 +96,7 @@ github:
     default_branch_ci_state: SUCCESS
     description: The Open Analytics Reference System - Tutor plugin
     disk_usage_kb: 4382
-    first_timer_prs_90d: 0
+    first_timer_prs_90d: 2
     fork_count: 33
     good_first_issues_open: 1
     has_issues: true
@@ -106,20 +106,20 @@ github:
     is_fork: false
     is_locked: false
     is_private: false
-    issue_closure_ratio_90d: 0.0667
+    issue_closure_ratio_90d: 0.0714
     issues_open: 32
-    issues_opened_90d: 15
+    issues_opened_90d: 14
     issues_stale_open_180d: 14
     last_push: 2026-12-21 00:28:26
     license: Apache License 2.0
-    median_issue_first_response_seconds: 4521
-    median_pr_response_seconds: 13747
+    median_issue_first_response_seconds: 15818
+    median_pr_response_seconds: 40607
     median_pr_time_to_merge_seconds: 48894
-    oldest_open_pr_days: 56
-    pr_closure_ratio_90d: 0.8906
-    pr_opened_90d: 64
-    prs_open: 7
-    pulls_count: 7
+    oldest_open_pr_days: 57
+    pr_closure_ratio_90d: 0.8615
+    pr_opened_90d: 65
+    prs_open: 9
+    pulls_count: 9
     release_count_12mo: 21
 github_actions: true
 language_bytes:

@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-23
+TIMESTAMP: 2026-12-24
 dependabot:
     exists: true
     has_ecosystem:
@@ -59,34 +59,24 @@ exists:
     tox.ini: false
     transifex_config: false
 git:
-    absence_factor_365d: 1
-    commits_365d: 2
+    absence_factor_365d: 2
+    commits_365d: 3
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 6
-    build_details: '{"total_duration": "904 minutes 11 seconds", "checks": [{"name":
-        "Create quarterly task to update Slack redirect", "duration": "0 minutes 7
-        seconds"}, {"name": "add_remove_labels / add_label", "duration": "0 minutes
-        0 seconds"}, {"name": "add_remove_labels / add_label", "duration": "0 minutes
-        0 seconds"}, {"name": "self_assign_by_comment / add_assignee", "duration":
-        "0 minutes 0 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
-        "duration": "-1 minutes 59 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
-        "duration": "-1 minutes 54 seconds"}, {"name": "add_remove_labels / remove_label",
-        "duration": "-1 minutes 53 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "-1 minutes 53 seconds"}, {"name": "add_remove_labels / remove_label",
-        "duration": "-1 minutes 53 seconds"}, {"name": "add_remove_labels / remove_label",
-        "duration": "-1 minutes 53 seconds"}, {"name": "add_remove_labels / remove_label",
-        "duration": "-1 minutes 49 seconds"}]}'
+    branch_count: 4
+    build_details: '{"total_duration": "0 minutes 26 seconds", "checks": [{"name":
+        "tag_and_notify", "duration": "0 minutes 9 seconds"}, {"name": "add_label",
+        "duration": "0 minutes 0 seconds"}, {"name": "routeissue / add_and_notify",
+        "duration": "-1 minutes 54 seconds"}, {"name": "routeissue / add_label", "duration":
+        "-1 minutes 52 seconds"}]}'
     code_of_conduct: Other
-    contributor_count_90d: 2
+    contributor_count_90d: 3
     created_at: 2021-11-22 21:14:16
     default_branch: main
     description: GitHub Issue repository for the Axim engineering team
-    disk_usage_kb: 4885
+    disk_usage_kb: 4888
     first_timer_prs_90d: 0
     fork_count: 3
     good_first_issues_open: 0
@@ -97,18 +87,19 @@ github:
     is_fork: false
     is_locked: false
     is_private: false
-    issue_closure_ratio_90d: 0.9
-    issues_open: 15
+    issue_closure_ratio_90d: 0.8667
+    issues_open: 14
     issues_opened_90d: 30
     issues_stale_open_180d: 1
-    last_push: 2026-11-30 14:44:26
+    last_push: 2026-12-23 16:30:16
     license: null
-    median_issue_first_response_seconds: 335896
-    median_pr_time_to_merge_seconds: 7262
-    pr_closure_ratio_90d: 1.0
-    pr_opened_90d: 1
-    prs_open: 0
-    pulls_count: 0
+    median_issue_first_response_seconds: 336015
+    median_pr_time_to_merge_seconds: 3655
+    oldest_open_pr_days: 0
+    pr_closure_ratio_90d: 0.6667
+    pr_opened_90d: 3
+    prs_open: 1
+    pulls_count: 1
     release_count_12mo: 0
 github_actions: true
 language_bytes:
