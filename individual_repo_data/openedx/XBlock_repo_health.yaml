@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-24
+TIMESTAMP: 2026-12-25
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,7 +61,7 @@ exists:
 git:
     absence_factor_365d: 4
     commits_365d: 19
-    lockfile_age_days: 2
+    lockfile_age_days: 3
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
@@ -83,7 +83,7 @@ github:
         Open edX LMS!
     disk_usage_kb: 4938
     first_timer_prs_90d: 1
-    fork_count: 228
+    fork_count: 227
     good_first_issues_open: 0
     has_issues: true
     has_wiki: false
@@ -100,7 +100,7 @@ github:
     license: Apache License 2.0
     median_pr_response_seconds: 214043
     median_pr_time_to_merge_seconds: 107670
-    oldest_open_pr_days: 926
+    oldest_open_pr_days: 927
     pr_closure_ratio_90d: 0.8889
     pr_opened_90d: 27
     prs_open: 5
@@ -137,8 +137,12 @@ pinned_python_dependencies: 0
 readme:
     bad_links:
     - 'http://scorm.com/scorm-explained/: 403'
+    - 'https://openedx.org/slack: 403'
     - 'https://openedx.slack.com/: 403'
+    - 'https://openedx.org/getting-help: 403'
     - 'https://github.com/openedx/XBlock/blob/master/LICENSE.txt: 404'
+    - 'https://openedx.org/r/how-to-contribute: 403'
+    - 'https://openedx.org/code-of-conduct/: 403'
     getting-help: true
     good_links:
     - http://www.lon-capa.org/
@@ -150,10 +154,6 @@ readme:
     - https://docs.openedx.org/projects/xblock/en/latest/xblock-tutorial/index.html
     - https://discuss.openedx.org
     - https://github.com/openedx/XBlock/issues
-    - https://openedx.org/slack
-    - https://openedx.org/getting-help
-    - https://openedx.org/r/how-to-contribute
-    - https://openedx.org/code-of-conduct/
     - https://backstage.openedx.org/catalog/default/component/xblock
     - https://img.shields.io/pypi/v/XBlock.svg
     - https://pypi.python.org/pypi/XBlock/

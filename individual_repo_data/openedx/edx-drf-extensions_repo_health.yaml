@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-24
+TIMESTAMP: 2026-12-25
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,7 +61,7 @@ exists:
 git:
     absence_factor_365d: 2
     commits_365d: 15
-    lockfile_age_days: 40
+    lockfile_age_days: 41
 github:
     allows_merge_commit: false
     allows_rebase_merge: true
@@ -107,11 +107,11 @@ github:
     issues_open: 16
     issues_opened_90d: 4
     issues_stale_open_180d: 11
-    last_push: 2026-12-18 04:13:27
+    last_push: 2026-12-25 04:13:35
     license: Apache License 2.0
     median_pr_response_seconds: 284184
     median_pr_time_to_merge_seconds: 37187
-    oldest_open_pr_days: 527
+    oldest_open_pr_days: 528
     pr_closure_ratio_90d: 0.8966
     pr_opened_90d: 29
     prs_open: 10
@@ -146,11 +146,12 @@ ownership:
     release: ''
 pinned_python_dependencies: 0
 readme:
-    bad_links: []
+    bad_links:
+    - 'https://github.com/openedx/edx-drf-extensions/actions?query=workflow%3A%22Python+CI%22:
+        429'
     getting-help: false
     good_links:
     - https://github.com/openedx/edx-drf-extensions/workflows/Python%20CI/badge.svg?branch=master
-    - https://github.com/openedx/edx-drf-extensions/actions?query=workflow%3A%22Python+CI%22
     - https://codecov.io/github/edx/edx-drf-extensions/coverage.svg?branch=master
     - https://codecov.io/github/edx/edx-drf-extensions?branch=master
     - https://readthedocs.org/projects/edx-drf-extensions/badge/?version=latest

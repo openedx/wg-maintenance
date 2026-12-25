@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-24
+TIMESTAMP: 2026-12-25
 dependabot:
     exists: true
     has_ecosystem:
@@ -73,12 +73,12 @@ exists:
 git:
     absence_factor_365d: 1
     commits_365d: 114
-    lockfile_age_days: 3
+    lockfile_age_days: 4
 github:
     allows_merge_commit: false
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 75
+    branch_count: 76
     build_details: '{"total_duration": "3248 minutes 35 seconds", "checks": [{"name":
         "Dependabot", "duration": "0 minutes 47 seconds"}, {"name": "Dependabot",
         "duration": "0 minutes 44 seconds"}, {"name": "Dependabot", "duration": "0
@@ -93,10 +93,10 @@ github:
     default_branch: master
     description: Front-end for the Open edX course experience, implemented using React
         and Paragon.
-    disk_usage_kb: 23664
+    disk_usage_kb: 23882
     first_timer_median_first_response_seconds: 703552
     first_timer_prs_90d: 5
-    fork_count: 345
+    fork_count: 346
     good_first_issues_open: 0
     has_issues: true
     has_wiki: false
@@ -105,20 +105,20 @@ github:
     is_fork: false
     is_locked: false
     is_private: false
-    issue_closure_ratio_90d: 0.6393
+    issue_closure_ratio_90d: 0.6379
     issues_open: 73
-    issues_opened_90d: 61
+    issues_opened_90d: 58
     issues_stale_open_180d: 0
-    last_push: 2026-12-23 14:09:24
+    last_push: 2026-12-24 08:29:07
     license: GNU AGPLv3
     median_issue_first_response_seconds: 3754812
-    median_pr_response_seconds: 355263
-    median_pr_time_to_merge_seconds: 48249
-    oldest_open_pr_days: 1352
-    pr_closure_ratio_90d: 0.8
+    median_pr_response_seconds: 356822
+    median_pr_time_to_merge_seconds: 24684
+    oldest_open_pr_days: 1353
+    pr_closure_ratio_90d: 0.77
     pr_opened_90d: 100
-    prs_open: 43
-    pulls_count: 43
+    prs_open: 46
+    pulls_count: 46
     release_count_12mo: 11
 github_actions: true
 language_bytes:
