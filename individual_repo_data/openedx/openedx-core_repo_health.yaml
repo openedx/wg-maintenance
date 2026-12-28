@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-27
+TIMESTAMP: 2026-12-28
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,12 +61,12 @@ exists:
 git:
     absence_factor_365d: 4
     commits_365d: 176
-    lockfile_age_days: 5
+    lockfile_age_days: 6
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 28
+    branch_count: 29
     build_details: '{"total_duration": "2843 minutes 58 seconds", "checks": [{"name":
         "tests (ubuntu-latest, 3.12, django52, 8)", "duration": "8 minutes 26 seconds"},
         {"name": "run_tests / tests (ubuntu-latest, 3.12, django52, 8)", "duration":
@@ -95,10 +95,10 @@ github:
     default_branch: main
     default_branch_ci_state: SUCCESS
     description: Foundational Django models and APIs for a teaching and learning platform.
-    disk_usage_kb: 5465
+    disk_usage_kb: 5640
     first_timer_median_first_response_seconds: 2423845
-    first_timer_prs_90d: 3
-    fork_count: 41
+    first_timer_prs_90d: 5
+    fork_count: 42
     good_first_issues_open: 0
     has_issues: true
     has_wiki: false
@@ -107,20 +107,20 @@ github:
     is_fork: false
     is_locked: false
     is_private: false
-    issue_closure_ratio_90d: 0.3443
+    issue_closure_ratio_90d: 0.3276
     issues_open: 187
-    issues_opened_90d: 61
+    issues_opened_90d: 58
     issues_stale_open_180d: 0
-    last_push: 2026-12-24 21:48:11
+    last_push: 2026-12-28 00:26:10
     license: GNU AGPLv3
-    median_issue_first_response_seconds: 1276557
+    median_issue_first_response_seconds: 703919
     median_pr_response_seconds: 336558
-    median_pr_time_to_merge_seconds: 350533
-    oldest_open_pr_days: 325
-    pr_closure_ratio_90d: 0.79
+    median_pr_time_to_merge_seconds: 500271
+    oldest_open_pr_days: 326
+    pr_closure_ratio_90d: 0.76
     pr_opened_90d: 100
-    prs_open: 26
-    pulls_count: 26
+    prs_open: 29
+    pulls_count: 29
     release_count_12mo: 88
 github_actions: true
 language_bytes:

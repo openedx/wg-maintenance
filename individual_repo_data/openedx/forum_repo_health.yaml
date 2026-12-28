@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-27
+TIMESTAMP: 2026-12-28
 dependabot:
     exists: false
     has_ecosystem:
@@ -61,16 +61,17 @@ exists:
 git:
     absence_factor_365d: 3
     commits_365d: 35
-    lockfile_age_days: 138
+    lockfile_age_days: 139
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 19
-    build_details: '{"total_duration": "8 minutes 39 seconds", "checks": [{"name":
+    build_details: '{"total_duration": "6235 minutes 5 seconds", "checks": [{"name":
         "run_ci / e2e", "duration": "2 minutes 0 seconds"}, {"name": "release", "duration":
         "1 minutes 38 seconds"}, {"name": "call-upgrade-python-requirements-workflow
-        / upgrade_requirements", "duration": "0 minutes 51 seconds"}, {"name": "run_ci
+        / upgrade_requirements", "duration": "0 minutes 51 seconds"}, {"name": "call-upgrade-python-requirements-workflow
+        / upgrade_requirements", "duration": "0 minutes 49 seconds"}, {"name": "run_ci
         / quality", "duration": "0 minutes 41 seconds"}, {"name": "run_ci / docs",
         "duration": "0 minutes 34 seconds"}, {"name": "run_ci / django52", "duration":
         "0 minutes 33 seconds"}, {"name": "run_ci / py", "duration": "0 minutes 33
@@ -79,10 +80,13 @@ github:
         "run_ci / pii_check", "duration": "0 minutes 15 seconds"}, {"name": "add_remove_labels
         / remove_label", "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels
         / add_label", "duration": "0 minutes 0 seconds"}, {"name": "self_assign_by_comment
-        / add_assignee", "duration": "0 minutes 0 seconds"}, {"name": "publish_to_pypi",
+        / add_assignee", "duration": "0 minutes 0 seconds"}, {"name": "self_assign_by_comment
+        / add_assignee", "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels
+        / remove_label", "duration": "0 minutes 0 seconds"}, {"name": "publish_to_pypi",
         "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
         "duration": "-1 minutes 59 seconds"}, {"name": "self_assign_by_comment / add_assignee",
         "duration": "-1 minutes 54 seconds"}, {"name": "add_remove_labels / remove_label",
+        "duration": "-1 minutes 54 seconds"}, {"name": "add_remove_labels / add_label",
         "duration": "-1 minutes 54 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 7
@@ -90,7 +94,7 @@ github:
     default_branch: master
     default_branch_ci_state: SUCCESS
     description: Python rewrite of the legacy Open edX Ruby forum
-    disk_usage_kb: 1279
+    disk_usage_kb: 1280
     first_timer_median_first_response_seconds: 19422
     first_timer_prs_90d: 1
     fork_count: 27
@@ -106,13 +110,13 @@ github:
     issues_open: 11
     issues_opened_90d: 2
     issues_stale_open_180d: 9
-    last_push: 2026-12-23 16:35:53
+    last_push: 2026-12-28 00:22:23
     license: GNU AGPLv3
     median_pr_response_seconds: 123433
     median_pr_time_to_merge_seconds: 47781
-    oldest_open_pr_days: 202
-    pr_closure_ratio_90d: 0.6667
-    pr_opened_90d: 15
+    oldest_open_pr_days: 203
+    pr_closure_ratio_90d: 0.6875
+    pr_opened_90d: 16
     prs_open: 7
     pulls_count: 7
     release_count_12mo: 18

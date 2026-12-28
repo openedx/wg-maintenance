@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-27
+TIMESTAMP: 2026-12-28
 dependabot:
     exists: false
     has_ecosystem:
@@ -70,14 +70,15 @@ exists:
 git:
     absence_factor_365d: 1
     commits_365d: 16
-    lockfile_age_days: 25
+    lockfile_age_days: 26
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 23
-    build_details: '{"total_duration": "7563 minutes 36 seconds", "checks": [{"name":
+    build_details: '{"total_duration": "17644 minutes 10 seconds", "checks": [{"name":
         "tests", "duration": "2 minutes 11 seconds"}, {"name": "update-browserslist
+        / update-dep", "duration": "1 minutes 37 seconds"}, {"name": "update-browserslist
         / update-dep", "duration": "1 minutes 14 seconds"}, {"name": "Release", "duration":
         "1 minutes 6 seconds"}, {"name": "version-check / version-check", "duration":
         "0 minutes 6 seconds"}]}'
@@ -106,7 +107,7 @@ github:
     license: GNU AGPLv3
     median_pr_response_seconds: 42666
     median_pr_time_to_merge_seconds: 605826
-    oldest_open_pr_days: 842
+    oldest_open_pr_days: 843
     pr_closure_ratio_90d: 1.0
     pr_opened_90d: 4
     prs_open: 2
