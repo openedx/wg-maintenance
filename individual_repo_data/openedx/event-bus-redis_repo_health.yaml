@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-27
+TIMESTAMP: 2026-12-28
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,14 +61,15 @@ exists:
 git:
     absence_factor_365d: 1
     commits_365d: 6
-    lockfile_age_days: 5
+    lockfile_age_days: 6
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 12
-    build_details: '{"total_duration": "3396 minutes 50 seconds", "checks": [{"name":
-        "release", "duration": "1 minutes 17 seconds"}, {"name": "update-uv-graph",
+    branch_count: 13
+    build_details: '{"total_duration": "9896 minutes 17 seconds", "checks": [{"name":
+        "release", "duration": "1 minutes 17 seconds"}, {"name": "call-upgrade-python-requirements-workflow
+        / upgrade_requirements", "duration": "1 minutes 0 seconds"}, {"name": "update-uv-graph",
         "duration": "0 minutes 35 seconds"}, {"name": "Dependabot", "duration": "0
         minutes 32 seconds"}, {"name": "run_tests / docs", "duration": "0 minutes
         22 seconds"}, {"name": "run_tests / quality", "duration": "0 minutes 21 seconds"},
@@ -78,14 +79,18 @@ github:
         / add_label", "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels
         / remove_label", "duration": "0 minutes 0 seconds"}, {"name": "self_assign_by_comment
         / add_assignee", "duration": "0 minutes 0 seconds"}, {"name": "publish_to_pypi",
-        "duration": "-1 minutes 59 seconds"}]}'
+        "duration": "-1 minutes 59 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
+        "duration": "-1 minutes 59 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
+        "duration": "-1 minutes 53 seconds"}]}'
     code_of_conduct: Other
-    contributor_count_90d: 4
+    contributor_count_90d: 3
     created_at: 2023-02-22 16:22:16
     default_branch: main
     default_branch_ci_state: SUCCESS
     description: Redis Streams implementation for the Open edX event bus.
-    disk_usage_kb: 1936
+    disk_usage_kb: 2071
     first_timer_median_first_response_seconds: 9368
     first_timer_prs_90d: 1
     fork_count: 11
@@ -100,15 +105,15 @@ github:
     issues_open: 2
     issues_opened_90d: 0
     issues_stale_open_180d: 2
-    last_push: 2026-12-21 05:19:13
+    last_push: 2026-12-28 02:15:11
     license: GNU AGPLv3
-    median_pr_response_seconds: 10137
+    median_pr_response_seconds: 10906
     median_pr_time_to_merge_seconds: 15554
-    oldest_open_pr_days: 249
-    pr_closure_ratio_90d: 1.0
-    pr_opened_90d: 28
-    prs_open: 1
-    pulls_count: 1
+    oldest_open_pr_days: 250
+    pr_closure_ratio_90d: 0.9615
+    pr_opened_90d: 26
+    prs_open: 2
+    pulls_count: 2
     release_count_12mo: 7
 github_actions: true
 language_bytes:
