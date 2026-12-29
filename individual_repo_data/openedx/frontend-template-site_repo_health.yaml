@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-28
+TIMESTAMP: 2026-12-29
 dependabot:
     exists: false
     has_ecosystem:
@@ -73,18 +73,20 @@ exists:
 git:
     absence_factor_365d: 1
     commits_365d: 53
-    lockfile_age_days: 4
+    lockfile_age_days: 5
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 2
-    build_details: '{"total_duration": "5759 minutes 20 seconds", "checks": [{"name":
-        "update (main)", "duration": "1 minutes 44 seconds"}, {"name": "update (release/verawood)",
+    build_details: '{"total_duration": "7205 minutes 55 seconds", "checks": [{"name":
+        "update (main)", "duration": "1 minutes 50 seconds"}, {"name": "update (main)",
+        "duration": "1 minutes 44 seconds"}, {"name": "update (release/verawood)",
         "duration": "1 minutes 44 seconds"}, {"name": "update (main)", "duration":
         "1 minutes 44 seconds"}, {"name": "tests", "duration": "1 minutes 43 seconds"},
         {"name": "update (release/verawood)", "duration": "1 minutes 36 seconds"},
         {"name": "update (main)", "duration": "1 minutes 34 seconds"}, {"name": "update
+        (release/verawood)", "duration": "1 minutes 21 seconds"}, {"name": "update
         (release/verawood)", "duration": "1 minutes 19 seconds"}, {"name": "update
         (main)", "duration": "1 minutes 17 seconds"}, {"name": "update (release/verawood)",
         "duration": "1 minutes 16 seconds"}]}'
@@ -112,8 +114,8 @@ github:
     last_push: 2026-12-24 02:17:40
     license: GNU AGPLv3
     median_pr_response_seconds: 1329
-    median_pr_time_to_merge_seconds: 1622
-    oldest_open_pr_days: 11
+    median_pr_time_to_merge_seconds: 891
+    oldest_open_pr_days: 12
     pr_closure_ratio_90d: 0.9231
     pr_opened_90d: 13
     prs_open: 1

@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-28
+TIMESTAMP: 2026-12-29
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,7 +61,7 @@ exists:
 git:
     absence_factor_365d: 1
     commits_365d: 23
-    lockfile_age_days: 20
+    lockfile_age_days: 21
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
@@ -88,7 +88,7 @@ github:
     default_branch_ci_state: SUCCESS
     description: A Django-based microservice for handling Enterprise catalogs, associating
         enterprise customers with curated courses from the full course catalog.
-    disk_usage_kb: 48830
+    disk_usage_kb: 48833
     first_timer_prs_90d: 0
     fork_count: 28
     good_first_issues_open: 0
@@ -106,7 +106,7 @@ github:
     license: GNU AGPLv3
     median_pr_response_seconds: 72193
     median_pr_time_to_merge_seconds: 37308
-    oldest_open_pr_days: 2134
+    oldest_open_pr_days: 2135
     pr_closure_ratio_90d: 0.92
     pr_opened_90d: 25
     prs_open: 14
