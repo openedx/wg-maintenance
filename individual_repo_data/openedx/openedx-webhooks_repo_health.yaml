@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-28
+TIMESTAMP: 2026-12-29
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,12 +61,12 @@ exists:
 git:
     absence_factor_365d: 1
     commits_365d: 15
-    lockfile_age_days: 7
+    lockfile_age_days: 8
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 3
+    branch_count: 4
     build_details: '{"total_duration": "7559 minutes 17 seconds", "checks": [{"name":
         "call-upgrade-python-requirements-workflow / upgrade_requirements", "duration":
         "1 minutes 0 seconds"}, {"name": "Dependabot", "duration": "0 minutes 54 seconds"},
@@ -88,7 +88,7 @@ github:
     default_branch: master
     default_branch_ci_state: SUCCESS
     description: Webhooks for the Open edX GitHub and JIRA
-    disk_usage_kb: 2630
+    disk_usage_kb: 2633
     first_timer_prs_90d: 0
     fork_count: 22
     good_first_issues_open: 0
@@ -103,15 +103,15 @@ github:
     issues_open: 14
     issues_opened_90d: 1
     issues_stale_open_180d: 13
-    last_push: 2026-12-28 00:11:21
+    last_push: 2026-12-28 12:20:23
     license: Apache License 2.0
     median_pr_response_seconds: 5375
-    median_pr_time_to_merge_seconds: 143396
-    oldest_open_pr_days: 5
-    pr_closure_ratio_90d: 0.9167
+    median_pr_time_to_merge_seconds: 142366
+    oldest_open_pr_days: 6
+    pr_closure_ratio_90d: 0.875
     pr_opened_90d: 24
-    prs_open: 2
-    pulls_count: 2
+    prs_open: 3
+    pulls_count: 3
     release_count_12mo: 0
 github_actions: true
 language_bytes:

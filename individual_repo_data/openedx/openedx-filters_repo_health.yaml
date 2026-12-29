@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-28
+TIMESTAMP: 2026-12-29
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,12 +61,12 @@ exists:
 git:
     absence_factor_365d: 4
     commits_365d: 28
-    lockfile_age_days: 7
+    lockfile_age_days: 8
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 10
+    branch_count: 11
     build_details: '{"total_duration": "9274 minutes 27 seconds", "checks": [{"name":
         "release", "duration": "1 minutes 44 seconds"}, {"name": "call-upgrade-python-requirements-workflow
         / upgrade_requirements", "duration": "0 minutes 54 seconds"}, {"name": "update-uv-graph",
@@ -95,9 +95,8 @@ github:
     default_branch: main
     default_branch_ci_state: SUCCESS
     description: 'Open edX filters from the Hooks Extensions Framework '
-    disk_usage_kb: 1050
-    first_timer_median_first_response_seconds: 694826
-    first_timer_prs_90d: 3
+    disk_usage_kb: 1053
+    first_timer_prs_90d: 2
     fork_count: 31
     good_first_issues_open: 0
     has_issues: true
@@ -111,16 +110,15 @@ github:
     issues_open: 23
     issues_opened_90d: 1
     issues_stale_open_180d: 22
-    last_push: 2026-12-28 00:25:18
+    last_push: 2026-12-28 07:54:00
     license: GNU AGPLv3
     median_issue_first_response_seconds: 133991
-    median_pr_response_seconds: 694826
     median_pr_time_to_merge_seconds: 45580
-    oldest_open_pr_days: 298
-    pr_closure_ratio_90d: 0.8966
+    oldest_open_pr_days: 299
+    pr_closure_ratio_90d: 0.8621
     pr_opened_90d: 29
-    prs_open: 4
-    pulls_count: 4
+    prs_open: 5
+    pulls_count: 5
     release_count_12mo: 17
 github_actions: true
 language_bytes:

@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-28
+TIMESTAMP: 2026-12-29
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,26 +61,26 @@ exists:
 git:
     absence_factor_365d: 1
     commits_365d: 6
-    lockfile_age_days: 6
+    lockfile_age_days: 0
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 36
-    build_details: '{"total_duration": "8330 minutes 26 seconds", "checks": [{"name":
-        "release", "duration": "1 minutes 42 seconds"}, {"name": "call-upgrade-python-requirements-workflow
-        / upgrade_requirements", "duration": "1 minutes 17 seconds"}, {"name": "Dependabot",
-        "duration": "0 minutes 54 seconds"}, {"name": "Dependabot", "duration": "0
-        minutes 38 seconds"}, {"name": "update-uv-graph", "duration": "0 minutes 36
-        seconds"}, {"name": "run_tests / quality", "duration": "0 minutes 23 seconds"},
-        {"name": "run_tests / django52", "duration": "0 minutes 20 seconds"}, {"name":
-        "quality", "duration": "0 minutes 19 seconds"}, {"name": "django42", "duration":
-        "0 minutes 19 seconds"}, {"name": "run_tests / django42", "duration": "0 minutes
-        19 seconds"}, {"name": "django52", "duration": "0 minutes 18 seconds"}, {"name":
-        "publish_to_pypi", "duration": "0 minutes 0 seconds"}, {"name": "self_assign_by_comment
-        / add_assignee", "duration": "0 minutes 0 seconds"}, {"name": "self_assign_by_comment
+    build_details: '{"total_duration": "330 minutes 35 seconds", "checks": [{"name":
+        "release", "duration": "1 minutes 49 seconds"}, {"name": "Dependabot", "duration":
+        "0 minutes 45 seconds"}, {"name": "update-uv-graph", "duration": "0 minutes
+        36 seconds"}, {"name": "quality", "duration": "0 minutes 22 seconds"}, {"name":
+        "django42", "duration": "0 minutes 20 seconds"}, {"name": "run_tests / quality",
+        "duration": "0 minutes 20 seconds"}, {"name": "django52", "duration": "0 minutes
+        19 seconds"}, {"name": "run_tests / django42", "duration": "0 minutes 18 seconds"},
+        {"name": "run_tests / django52", "duration": "0 minutes 18 seconds"}, {"name":
+        "add_remove_labels / remove_label", "duration": "0 minutes 0 seconds"}, {"name":
+        "publish_to_pypi", "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels
+        / add_label", "duration": "-1 minutes 59 seconds"}, {"name": "self_assign_by_comment
+        / add_assignee", "duration": "-1 minutes 59 seconds"}, {"name": "self_assign_by_comment
         / add_assignee", "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels
-        / add_label", "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels
+        / add_label", "duration": "-1 minutes 53 seconds"}, {"name": "add_remove_labels
         / remove_label", "duration": "-1 minutes 50 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 4
@@ -88,7 +88,7 @@ github:
     default_branch: master
     default_branch_ci_state: SUCCESS
     description: Workbench and example xblocks
-    disk_usage_kb: 3387
+    disk_usage_kb: 3391
     first_timer_prs_90d: 0
     fork_count: 103
     good_first_issues_open: 0
@@ -102,13 +102,13 @@ github:
     issues_open: 12
     issues_opened_90d: 0
     issues_stale_open_180d: 12
-    last_push: 2026-12-27 00:09:25
+    last_push: 2026-12-28 11:23:14
     license: Apache License 2.0
     median_pr_response_seconds: 230742
-    median_pr_time_to_merge_seconds: 107835
-    oldest_open_pr_days: 122
-    pr_closure_ratio_90d: 0.8214
-    pr_opened_90d: 28
+    median_pr_time_to_merge_seconds: 107370
+    oldest_open_pr_days: 123
+    pr_closure_ratio_90d: 0.8276
+    pr_opened_90d: 29
     prs_open: 6
     pulls_count: 6
     release_count_12mo: 4

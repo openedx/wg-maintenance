@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-28
+TIMESTAMP: 2026-12-29
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,41 +61,33 @@ exists:
 git:
     absence_factor_365d: 4
     commits_365d: 176
-    lockfile_age_days: 6
+    lockfile_age_days: 0
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 29
-    build_details: '{"total_duration": "2843 minutes 58 seconds", "checks": [{"name":
-        "tests (ubuntu-latest, 3.12, django52, 8)", "duration": "8 minutes 26 seconds"},
-        {"name": "run_tests / tests (ubuntu-latest, 3.12, django52, 8)", "duration":
-        "7 minutes 13 seconds"}, {"name": "run_tests / tests (ubuntu-latest, 3.12,
+    branch_count: 28
+    build_details: '{"total_duration": "430 minutes 55 seconds", "checks": [{"name":
+        "run_tests / tests (ubuntu-latest, 3.12, django52, 8)", "duration": "7 minutes
+        20 seconds"}, {"name": "tests (ubuntu-latest, 3.12, django52, 8)", "duration":
+        "7 minutes 11 seconds"}, {"name": "run_tests / tests (ubuntu-latest, 3.12,
         quality, 8)", "duration": "2 minutes 28 seconds"}, {"name": "tests (ubuntu-latest,
-        3.12, quality, 8)", "duration": "2 minutes 23 seconds"}, {"name": "release",
-        "duration": "1 minutes 27 seconds"}, {"name": "tests (ubuntu-latest, 3.12,
-        package, 8)", "duration": "0 minutes 51 seconds"}, {"name": "run_tests / tests
-        (ubuntu-latest, 3.12, docs, 8)", "duration": "0 minutes 49 seconds"}, {"name":
-        "tests (ubuntu-latest, 3.12, docs, 8)", "duration": "0 minutes 49 seconds"},
-        {"name": "run_tests / tests (ubuntu-latest, 3.12, package, 8)", "duration":
-        "0 minutes 47 seconds"}, {"name": "publish_to_pypi", "duration": "0 minutes
-        0 seconds"}, {"name": "add_remove_labels / remove_label", "duration": "0 minutes
-        0 seconds"}, {"name": "self_assign_by_comment / add_assignee", "duration":
-        "0 minutes 0 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
-        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
-        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
-        "duration": "-1 minutes 59 seconds"}, {"name": "self_assign_by_comment / add_assignee",
-        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
-        "duration": "-1 minutes 52 seconds"}, {"name": "add_remove_labels / add_label",
-        "duration": "-1 minutes 52 seconds"}]}'
+        3.12, quality, 8)", "duration": "1 minutes 54 seconds"}, {"name": "release",
+        "duration": "1 minutes 25 seconds"}, {"name": "run_tests / tests (ubuntu-latest,
+        3.12, docs, 8)", "duration": "0 minutes 57 seconds"}, {"name": "tests (ubuntu-latest,
+        3.12, package, 8)", "duration": "0 minutes 54 seconds"}, {"name": "tests (ubuntu-latest,
+        3.12, docs, 8)", "duration": "0 minutes 54 seconds"}, {"name": "run_tests
+        / tests (ubuntu-latest, 3.12, package, 8)", "duration": "0 minutes 52 seconds"},
+        {"name": "update-uv-graph", "duration": "0 minutes 40 seconds"}, {"name":
+        "Dependabot", "duration": "0 minutes 37 seconds"}, {"name": "publish_to_pypi",
+        "duration": "0 minutes 26 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 20
     created_at: 2021-12-12 17:41:35
     default_branch: main
     default_branch_ci_state: SUCCESS
     description: Foundational Django models and APIs for a teaching and learning platform.
-    disk_usage_kb: 5640
+    disk_usage_kb: 5642
     first_timer_median_first_response_seconds: 2423845
     first_timer_prs_90d: 5
     fork_count: 42
@@ -107,21 +99,21 @@ github:
     is_fork: false
     is_locked: false
     is_private: false
-    issue_closure_ratio_90d: 0.3276
+    issue_closure_ratio_90d: 0.3214
     issues_open: 187
-    issues_opened_90d: 58
+    issues_opened_90d: 56
     issues_stale_open_180d: 0
-    last_push: 2026-12-28 00:26:10
+    last_push: 2026-12-28 06:01:58
     license: GNU AGPLv3
     median_issue_first_response_seconds: 703919
     median_pr_response_seconds: 336558
-    median_pr_time_to_merge_seconds: 500271
-    oldest_open_pr_days: 326
-    pr_closure_ratio_90d: 0.76
+    median_pr_time_to_merge_seconds: 427950
+    oldest_open_pr_days: 327
+    pr_closure_ratio_90d: 0.77
     pr_opened_90d: 100
-    prs_open: 29
-    pulls_count: 29
-    release_count_12mo: 88
+    prs_open: 28
+    pulls_count: 28
+    release_count_12mo: 89
 github_actions: true
 language_bytes:
     css: 0
@@ -129,7 +121,7 @@ language_bytes:
     html: 0
     javascript: 0
     makefile: 3037
-    python: 3368044
+    python: 3368299
     shell: 0
 makefile:
     pip-installed: false

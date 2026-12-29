@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-28
+TIMESTAMP: 2026-12-29
 dependabot:
     exists: true
     has_ecosystem:
@@ -96,12 +96,12 @@ exists:
 git:
     absence_factor_365d: 2
     commits_365d: 38
-    lockfile_age_days: 7
+    lockfile_age_days: 8
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 175
+    branch_count: 176
     build_details: '{"total_duration": "614 minutes 29 seconds", "checks": [{"name":
         "Dependabot", "duration": "0 minutes 45 seconds"}, {"name": "add_remove_labels
         / remove_label", "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels
@@ -119,10 +119,10 @@ github:
     default_branch: release-23.x
     description: "\U0001F48E An accessible, theme-ready design system built for learning\
         \ applications and Open edX."
-    disk_usage_kb: 355070
+    disk_usage_kb: 355229
     first_timer_median_first_response_seconds: 331657
-    first_timer_prs_90d: 10
-    fork_count: 104
+    first_timer_prs_90d: 13
+    fork_count: 105
     good_first_issues_open: 6
     has_issues: true
     has_wiki: false
@@ -131,20 +131,20 @@ github:
     is_fork: false
     is_locked: false
     is_private: false
-    issue_closure_ratio_90d: 0.1034
+    issue_closure_ratio_90d: 0.1154
     issues_open: 201
-    issues_opened_90d: 29
+    issues_opened_90d: 26
     issues_stale_open_180d: 50
-    last_push: 2026-12-27 14:21:53
+    last_push: 2026-12-28 14:34:22
     license: Apache License 2.0
     median_issue_first_response_seconds: 13500
     median_pr_response_seconds: 126406
     median_pr_time_to_merge_seconds: 977
-    oldest_open_pr_days: 1616
-    pr_closure_ratio_90d: 0.86
+    oldest_open_pr_days: 1617
+    pr_closure_ratio_90d: 0.83
     pr_opened_90d: 100
-    prs_open: 62
-    pulls_count: 62
+    prs_open: 66
+    pulls_count: 66
     release_count_12mo: 23
 github_actions: true
 language_bytes:
@@ -177,9 +177,12 @@ pinned_python_dependencies: 0
 readme:
     bad_links:
     - 'https://www.npmjs.com/package/@openedx/paragon: 403'
+    - 'https://openedx.org/slack: 403'
     - 'https://openedx.slack.com/archives/C02NR285KV4: 403'
     - 'https://cdn.jsdelivr.net/npm/@my-brand/core.min.css: 404'
     - 'https://cdn.jsdelivr.net/npm/@my-brand/light.min.css: 404'
+    - 'https://openedx.org/r/how-to-contribute: 403'
+    - 'https://openedx.org/code-of-conduct/: 403'
     - 'https://github.com/openedx/eslint-config-edx/tree/master/packages/eslint-config-edx:
         404'
     - 'https://www.npmjs.com/package/eslint-config-airbnb: 403'
@@ -200,7 +203,6 @@ readme:
     - https://www.w3.org/WAI/standards-guidelines/aria/
     - https://openedx.org/
     - https://paragon-openedx.netlify.app/
-    - https://openedx.org/slack
     - https://github.com/openedx/paragon/issues/new?template=blank-issue.md
     - https://calendar.google.com/calendar/embed?src=c_v86shrnegshsqgp4fj2k94u7bc%40group.calendar.google.com&ctz=America%2FNew_York
     - https://github.com/openedx/brand-openedx
@@ -210,8 +212,6 @@ readme:
     - https://github.com/openedx/paragon/tree/release-23.x
     - https://paragon-openedx-v23.netlify.app/
     - https://github.com/openedx/paragon/tree/next
-    - https://openedx.org/r/how-to-contribute
-    - https://openedx.org/code-of-conduct/
     - https://github.com/openedx/paragon/issues
     - https://github.com/orgs/openedx/projects/43/views/15
     - https://github.com/openedx/frontend-build

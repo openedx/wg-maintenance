@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-28
+TIMESTAMP: 2026-12-29
 dependabot:
     exists: true
     has_ecosystem:
@@ -65,7 +65,7 @@ exists:
 git:
     absence_factor_365d: 4
     commits_365d: 118
-    lockfile_age_days: 44
+    lockfile_age_days: 45
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
@@ -99,7 +99,7 @@ github:
     disk_usage_kb: 16829
     first_timer_median_first_response_seconds: 144927
     first_timer_prs_90d: 3
-    fork_count: 77
+    fork_count: 76
     good_first_issues_open: 0
     has_issues: true
     has_wiki: false
@@ -116,9 +116,9 @@ github:
     license: GNU AGPLv3
     median_pr_response_seconds: 112617
     median_pr_time_to_merge_seconds: 500106
-    oldest_open_pr_days: 2433
-    pr_closure_ratio_90d: 0.7867
-    pr_opened_90d: 75
+    oldest_open_pr_days: 2434
+    pr_closure_ratio_90d: 0.7838
+    pr_opened_90d: 74
     prs_open: 75
     pulls_count: 75
     release_count_12mo: 78
@@ -155,6 +155,7 @@ readme:
     - 'https://github.com/openedx/edx-enterprise/blob/master/LICENSE.txt: 404'
     - 'https://github.com/openedx/edx-enterprise/blob/master/.github/PULL_REQUEST_TEMPLATE_TEMPLATE.md:
         404'
+    - 'https://openedx.org/getting-help: 403'
     getting-help: true
     good_links:
     - https://img.shields.io/pypi/v/edx-enterprise.svg
@@ -166,7 +167,6 @@ readme:
     - https://img.shields.io/pypi/pyversions/edx-enterprise.svg
     - https://img.shields.io/github/license/edx/edx-enterprise.svg
     - https://github.com/openedx/.github/blob/master/CONTRIBUTING.md
-    - https://openedx.org/getting-help
     irc-missing: true
     mailing-list-missing: true
     security: true
