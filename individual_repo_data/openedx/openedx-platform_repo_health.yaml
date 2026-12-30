@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-29
+TIMESTAMP: 2026-12-30
 dependabot:
     exists: true
     has_ecosystem:
@@ -7,7 +7,7 @@ dependabot:
         pip: false
 dependabot_alerts: {}
 dependencies:
-    count: 497
+    count: 498
     github:
         count: 0
         list: '[]'
@@ -50,289 +50,293 @@ dependencies:
             "^19", "squirejs": "^0.1", "string-replace-loader": "^3", "stylelint-formatter-pretty":
             "^4", "webpack-cli": "^5"}'
     pypi:
-        count: 308
-        list: '["zipp==4.1.2", "jsondiff==2.2.1", "codejail-includes==3.0.1", "google-resumable-media==2.11.1",
-            "bcrypt==5.1.0", "openedx-django-require==3.1.0", "xblocks-core==4.0.11",
-            "code-annotations==3.1.0", "django-method-override==1.0.4", "edx-opaque-keys==5.0.1",
-            "hyperframe==6.2.1", "lxml-html-clean==0.4.8", "django-cors-headers==4.9.0",
+        count: 309
+        list: '["drf-spectacular==0.30.0", "fastavro==1.14.0", "edx-api-doc-tools==3.1.0",
+            "django-webpack-loader==3.2.4", "attrs==26.1.0", "botocore==1.45.6", "edx-codejail==4.1.2",
+            "help-tokens==4.1.1", "python-swiftclient==4.11.0", "pydantic==2.14.4",
+            "pynacl==1.6.2", "code-annotations==3.1.0", "pyuca==1.2", "django-filter==26.2",
+            "xblock-drag-and-drop-v2==5.1.2", "super-csv==5.1.0", "google-cloud-core==2.9.2",
+            "django-countries==9.1.0", "pyasn1-modules==0.4.2", "rules==3.5", "idna==3.22",
+            "celery==5.7.0 ; (python_full_version >= ''3.13'' and python_full_version
+            < ''3.15'') or (python_full_version >= ''3.15'' and platform_python_implementation
+            == ''PyPy'')", "glob2==0.7", "staff-graded-xblock==4.1.0", "django-fernet-fields-v2==0.9",
+            "django-statici18n==2.8.0", "edxval==5.1.0", "isodate==0.7.2", "jsonschema-specifications==2025.9.1",
+            "edx-completion==5.1.0", "zipp==4.1.2", "ipaddress==1.0.23", "cachetools==8.0.5",
+            "aniso8601==10.0.1", "wcwidth==0.9.6", "django-storages==1.14.6", "monotonic==1.6",
+            "appdirs==1.4.4", "bracex==3.4", "charset-normalizer==3.5.3", "slumber==0.7.1",
+            "edx-django-utils==8.2.1", "django-sekizai==4.1.0", "stevedore==5.10.0",
+            "django-push-notifications==3.3.0", "google-crc32c==1.9.1", "pynliner==0.8.0",
+            "random2==1.0.2", "s3transfer==0.19.5", "packaging==26.4", "django-object-actions==5.1.2",
+            "cachecontrol==0.15.0", "drf-jwt==1.19.2", "multidict==7.3.0", "edx-celeryutils==2.1.0",
+            "edx-bulk-grades==2.1.1", "path-py==12.5.0", "lxml-html-clean==0.4.8",
+            "hpack==4.2.0", "django-js-asset==5.0.0", "mako==1.4.3", "jsonschema==4.26.0",
+            "edx-ccx-keys==3.0.0", "more-itertools==11.2.1", "referencing==0.37.0",
+            "event-tracking==4.1.5", "djangorestframework==3.17.2", "sailthru-client==2.2.3",
+            "text-unidecode==1.3", "django-oauth-toolkit==1.7.1", "django-mptt==0.25.0",
+            "bcrypt==5.1.0", "protobuf==7.37.1", "httpcore==1.0.9", "aiosignal==1.4.0",
+            "gunicorn==27.0.1", "enmerkar-underscore==2.4.2", "psutil==7.2.2", "edx-opaque-keys==5.0.1",
+            "anyio==4.16.0", "django==5.2.20", "django-simple-history==3.13.0", "edx-tincan-py35==2.0.0",
+            "openedx-atlas==1.0.0", "pyjwt==2.15.1", "edx-organizations==9.1.0", "ora2==7.1.4",
+            "polib==1.2.0", "aiohappyeyeballs==2.7.1", "invoke==3.0.3", "pyparsing==3.3.4",
+            "django-model-utils==5.0.0", "openedx-filters==3.16.0", "billiard==4.3.2",
+            "jwcrypto==1.6.4", "simpleeval==1.0.8", "httpx==0.28.1", "zstandard==0.26.0",
+            "annotated-types==0.8.0", "edx-enterprise==9.2.2", "edx-ace==1.16.1",
+            "meilisearch==0.43.2", "hyperframe==6.2.1", "fs==2.4.16", "edx-submissions==4.1.2",
+            "requests==2.34.2", "chem==2.0.2", "edx-rbac==3.1.0", "nodeenv==1.12.0",
+            "webencodings==0.6.1", "tomlkit==0.15.3", "djangorestframework-xml==2.0.0",
+            "bridgekeeper==0.9", "drf-yasg==1.21.18", "regex==2026.12.19", "drf-spectacular-sidecar==2026.10.1",
+            "edx-when==4.2.0", "webob==1.8.11", "pgpy==0.6.0", "pycryptodomex==3.24.2",
+            "firebase-admin==7.8.0", "olxcleaner==0.4.0", "openedx-calc==5.1.1", "crowdsourcehinter-xblock==1.0.2",
+            "pymemcache==4.0.0", "social-auth-core==4.9.1", "simplejson==4.3.0", "tsp-client==1.3.0",
+            "jsonfield==3.2.0", "backoff==1.10.0", "openedx-django-pyfs==4.1.0", "platformdirs==4.16.0",
+            "edx-proctoring==6.4.0", "django-pipeline==4.2.0", "snowflake-connector-python==4.8.1",
+            "walrus==0.9.8", "path==16.11.0", "pyrsistent==0.20.0", "grpcio==1.86.1
+            ; platform_python_implementation != ''PyPy''", "yarl==1.25.1", "google-api-core==2.46.2",
+            "pylti1p3==2.0.0", "django-cache-memoize==0.2.1", "edx-i18n-tools==2.1.0",
+            "optimizely-sdk==5.8.0", "django-method-override==1.0.4", "django-mysql==4.19.0",
+            "enterprise-integrated-channels==0.4.0", "camel-converter==6.0.2", "opentelemetry-api==1.46.2",
+            "django-waffle==6.0.0", "propcache==0.5.4", "click-didyoumean==0.3.1",
+            "filelock==4.7.0", "kombu==5.7.0", "pycountry==26.2.16", "python3-saml==1.16.0",
+            "xmlsec==1.3.18", "h11==0.16.0", "django-crum==0.7.9", "edx-auth-backends==5.1.1",
+            "chardet==7.7.0", "redis==8.2.1", "lazy==2.0", "python-ipware==5.0.1",
+            "jinja2==3.1.6", "sortedcontainers==2.4.0", "nh3==0.3.8", "wcmatch==13.0.2",
+            "oauthlib==4.0.1", "tzdata==2026.6", "django-autocomplete-light==5.0.0",
+            "mpmath==1.3.0", "pyasn1==0.6.5", "openedx-core==1.44.1", "icalendar==7.3.3",
+            "django-ipware==9.0.1", "python-dateutil==4.0.0 ; python_full_version
+            < ''3.13'' or (python_full_version >= ''3.15'' and platform_python_implementation
+            != ''PyPy'')", "cryptography==51.0.1", "celery==5.6.3 ; python_full_version
+            < ''3.13'' or (python_full_version >= ''3.15'' and platform_python_implementation
+            != ''PyPy'')", "xss-utils==1.1.0", "django-classy-tags==4.1.0", "edx-milestones==2.1.0",
+            "xblock==6.4.1", "jsondiff==2.2.1", "typing-extensions==4.16.0", "signxml==5.6.1",
+            "prompt-toolkit==3.0.53", "django-cors-headers==4.9.0", "pyopenssl==26.5.1",
+            "testfixtures==12.5.0", "wheel==0.48.0", "asn1crypto==1.5.1", "xblock-google-drive==0.8.2",
+            "lti-consumer-xblock==11.5.1", "edx-sga==0.31.0", "edx-django-release-util==1.5.0",
+            "legacy-cgi==2.6.4 ; python_full_version >= ''3.13''", "pytz==2026.6",
+            "unicodeit==0.7.5", "paramiko==5.1.0", "pylatexenc==2.11", "django-config-models==3.1.0",
+            "pysrt==1.1.2", "google-auth==2.63.7", "xblocks-core==4.0.12", "wrapt==2.5.2",
+            "pycparser==3.12 ; implementation_name != ''PyPy'' and platform_python_implementation
+            != ''PyPy''", "urllib3==2.8.1", "proto-plus==1.29.0", "unicodecsv==0.14.1",
+            "jmespath==1.1.0", "dnspython==2.9.2", "casbin-django-orm-adapter==1.7.0",
+            "edx-event-bus-kafka==6.2.0", "beautifulsoup4==4.15.0", "django-ratelimit==4.1.0",
+            "psycopg2-binary==2.9.13", "analytics-python==1.4.post1", "pillow==13.0.0",
+            "markdown==3.11.4", "markupsafe==3.0.4", "elasticsearch==7.9.1", "piexif==1.1.3",
+            "openedx-django-require==3.1.0", "defusedxml==0.7.1", "codejail-includes==3.0.1",
+            "edx-django-sites-extensions==6.1.0", "sqlparse==0.6.1", "aiohttp==3.14.5",
             "python-dateutil==2.9.0.post0 ; (python_full_version >= ''3.13'' and python_full_version
             < ''3.15'') or (python_full_version >= ''3.15'' and platform_python_implementation
-            == ''PyPy'')", "psutil==7.2.2", "fastavro==1.14.0", "httpx==0.28.1", "django-pipeline==4.2.0",
-            "edx-toggles==6.1.2", "google-auth==2.63.7", "drf-yasg==1.21.18", "edx-milestones==2.1.0",
-            "google-api-core==2.46.2", "mysqlclient==2.3.2", "olxcleaner==0.4.0",
-            "aiohappyeyeballs==2.7.1", "openedx-core==1.44.1", "click-repl==0.4.1",
-            "django-filter==26.2", "markupsafe==3.0.4", "pymemcache==4.0.0", "edx-tincan-py35==2.0.0",
-            "prompt-toolkit==3.0.53", "defusedxml==0.7.1", "edx-ccx-keys==3.0.0",
-            "tinycss2==1.5.1", "bleach==6.4.0", "web-fragments==4.0.0", "edx-event-bus-redis==1.1.2",
-            "djangorestframework-xml==2.0.0", "maxminddb==3.3.0", "pyasn1-modules==0.4.2",
-            "openedx-django-wiki==3.1.3", "unicodeit==0.7.5", "pycasbin==2.8.0", "openedx-django-pyfs==4.1.0",
-            "babel==2.19.0", "tomlkit==0.15.3", "enmerkar-underscore==2.4.2", "edx-enterprise==9.2.2",
-            "html5lib==1.1", "isodate==0.7.2", "edx-celeryutils==2.1.0", "django-classy-tags==4.1.0",
-            "cssutils==2.15.0", "legacy-cgi==2.6.4 ; python_full_version >= ''3.13''",
-            "pycountry==26.2.16", "django-model-utils==5.0.0", "pyyaml==6.0.5", "numpy==1.26.4",
-            "typing-inspection==0.4.5", "social-auth-app-django==5.4.1", "nodeenv==1.12.0",
-            "edx-api-doc-tools==3.1.0", "django-push-notifications==3.3.0", "mongoengine==0.29.3",
-            "rpds-py==2026.9.1", "fs-s3fs==1.1.1", "sqlparse==0.6.1", "encutils==1.0.0",
-            "jmespath==1.1.0", "polib==1.2.0", "enterprise-integrated-channels==0.4.0",
-            "yarl==1.25.1", "google-cloud-firestore==2.34.3 ; platform_python_implementation
-            != ''PyPy''", "urllib3==2.8.1", "amqp==5.4.2", "django-simple-history==3.13.0",
-            "xmlsec==1.3.18", "sailthru-client==2.2.3", "wcmatch==13.0.2", "ipaddress==1.0.23",
-            "django-autocomplete-light==5.0.0", "pysrt==1.1.2", "django-cache-memoize==0.2.1",
-            "pillow==13.0.0", "mpmath==1.3.0", "grpcio-status==1.86.1 ; platform_python_implementation
-            != ''PyPy''", "bracex==3.4", "backoff==1.10.0", "djangorestframework==3.17.2",
-            "pylatexenc==2.11", "appdirs==1.4.4", "laboratory==1.0.2", "edx-django-utils==8.2.1",
-            "paramiko==5.1.0", "django==5.2.20", "pyuca==1.2", "soupsieve==4.1.6",
-            "requests-oauthlib==2.0.0", "edx-drf-extensions==10.11.1", "analytics-python==1.4.post1",
-            "setuptools==81.0.0", "chem==2.0.2", "edxval==5.1.0", "chardet==7.7.0",
-            "path-py==12.5.0", "edx-event-bus-kafka==6.2.0", "boto3==1.45.6", "sortedcontainers==2.4.0",
-            "signxml==5.6.1", "pgpy==0.6.0", "tsp-client==1.3.0", "python-dateutil==4.0.0
-            ; python_full_version < ''3.13'' or (python_full_version >= ''3.15'' and
-            platform_python_implementation != ''PyPy'')", "sympy==1.14.0", "h2==4.4.1",
-            "django-celery-results==2.6.0", "more-itertools==11.2.1", "opentelemetry-api==1.46.2",
-            "shapely==2.2.0", "frozenlist==1.8.0", "wcwidth==0.9.6", "packaging==26.4",
-            "edx-codejail==4.1.2", "django-appconf==1.2.0", "pynacl==1.6.2", "google-crc32c==1.9.1",
-            "voluptuous==0.16.0", "simpleeval==1.0.8", "pytz==2026.6", "certifi==2026.11.20",
-            "python-ipware==5.0.1", "attrs==26.1.0", "annotated-types==0.8.0", "h11==0.16.0",
-            "tzdata==2026.6", "platformdirs==4.16.0", "django-sekizai==4.1.0", "camel-converter==6.0.2",
-            "googleapis-common-protos==1.76.0", "grpcio==1.86.1 ; platform_python_implementation
-            != ''PyPy''", "inflection==0.6.1", "edx-bulk-grades==2.1.1", "mako==1.4.3",
-            "nh3==0.3.8", "random2==1.0.2", "semantic-version==2.10.0", "django-config-models==3.1.0",
-            "xblock-google-drive==0.8.2", "pynliner==0.8.0", "cachecontrol==0.15.0",
-            "aiosignal==1.4.0", "lxml==6.2.1", "edx-sga==0.31.0", "walrus==0.9.8",
-            "python-swiftclient==4.11.0", "botocore==1.45.6", "google-cloud-storage==3.18.2",
-            "edx-search==5.1.0", "propcache==0.5.4", "pymongo==4.20.3", "filelock==4.7.0",
-            "msgpack==1.2.4", "webencodings==0.6.1", "openedx-authz==6.0.0", "django-ipware==9.0.1",
-            "edx-rest-api-client==7.1.2", "jwcrypto==1.6.4", "uritemplate==4.2.0",
-            "firebase-admin==7.8.0", "edx-auth-backends==5.1.1", "bridgekeeper==0.9",
-            "httpcore==1.0.9", "django-statici18n==2.8.0", "jinja2==3.1.6", "python3-saml==1.16.0",
-            "aniso8601==10.0.1", "cryptography==51.0.1", "ora2==7.1.4", "pyrsistent==0.20.0",
-            "celery==5.6.3 ; python_full_version < ''3.13'' or (python_full_version
-            >= ''3.15'' and platform_python_implementation != ''PyPy'')", "simplejson==4.3.0",
-            "edx-ace==1.16.1", "xblock==6.4.1", "hpack==4.2.0", "vine==5.1.0", "swagger-spec-validator==3.0.4",
-            "crowdsourcehinter-xblock==1.0.2", "xblock-poll==1.16.1", "pyopenssl==26.5.1",
-            "edx-django-sites-extensions==6.1.0", "protobuf==7.37.1", "django-ses==4.11.1",
-            "click==8.5.1", "django-user-tasks==4.1.0", "openedx-atlas==1.0.0", "asn1crypto==1.5.1",
-            "webob==1.8.11", "edx-i18n-tools==2.1.0", "stevedore==5.10.0", "tincan==1.0.0",
-            "unicodecsv==0.14.1", "markdown==3.11.4", "openedx-forum==0.5.0", "celery==5.7.0
-            ; (python_full_version >= ''3.13'' and python_full_version < ''3.15'')
-            or (python_full_version >= ''3.15'' and platform_python_implementation
-            == ''PyPy'')", "kombu==5.7.0", "edx-when==4.2.0", "pyjwt==2.15.1", "django-webpack-loader==3.2.4",
-            "jsonschema==4.26.0", "asgiref==3.14.0", "xss-utils==1.1.0", "staff-graded-xblock==4.1.0",
-            "jsonschema-specifications==2025.9.1", "cffi==2.1.1 ; platform_python_implementation
-            != ''PyPy''", "openedx-events==11.4.0", "pylti1p3==2.0.0", "geoip2==5.4.0",
-            "django-mysql==4.19.0", "wrapt==2.5.2", "python-slugify==9.2.1", "psycopg2-binary==2.9.13",
-            "anyio==4.16.0", "slumber==0.7.1", "social-auth-core==4.9.1", "sorl-thumbnail==13.5.0",
-            "oauthlib==4.0.1", "proto-plus==1.29.0", "importlib-metadata==10.2.0",
-            "importlib-resources==7.1.0", "pydantic==2.14.4", "drf-jwt==1.19.2", "aiohttp==3.14.5",
-            "super-csv==5.1.0", "django-waffle==6.0.0", "piexif==1.1.3", "google-cloud-core==2.9.2",
-            "edx-organizations==9.1.0", "monotonic==1.6", "fs==2.4.16", "pycryptodomex==3.24.2",
-            "icalendar==7.3.3", "redis==8.2.1", "django-oauth-toolkit==1.7.1", "django-countries==9.1.0",
-            "django-ratelimit==4.1.0", "mailsnake==1.6.4", "testfixtures==12.5.0",
-            "referencing==0.37.0", "six==1.17.0", "drf-spectacular==0.30.0", "optimizely-sdk==5.8.0",
-            "django-object-actions==5.1.2", "typesense==2.2.0", "typing-extensions==4.16.0",
-            "xblock-drag-and-drop-v2==5.1.2", "idna==3.22", "python3-openid==3.2.0",
-            "gunicorn==27.0.1", "click-didyoumean==0.3.1", "django-crum==0.7.9", "snowflake-connector-python==4.8.1",
-            "rules==3.5", "jsonfield==3.2.0", "edx-proctoring==6.4.0", "cachetools==8.0.5",
-            "path==16.11.0", "pyasn1==0.6.5", "s3transfer==0.19.5", "django-multi-email-field==0.8.0",
-            "lazy-importer==0.1.0 ; python_full_version < ''3.15''", "casbin-django-orm-adapter==1.7.0",
-            "charset-normalizer==3.5.3", "edx-submissions==4.1.2", "invoke==3.0.3",
-            "click-plugins==1.1.1.2", "openedx-calc==5.1.1", "pydantic-core==2.50.5",
-            "pycparser==3.12 ; implementation_name != ''PyPy'' and platform_python_implementation
-            != ''PyPy''", "recommender-xblock==5.1.0", "event-tracking==4.1.5", "openedx-filters==3.16.0",
-            "edx-completion==5.1.0", "elasticsearch==7.9.1", "pyparsing==3.3.4", "regex==2026.12.19",
-            "django-mptt==0.25.0", "acid-xblock==0.5.0", "dnspython==2.9.2", "drf-spectacular-sidecar==2026.10.1",
-            "billiard==4.3.2", "edx-django-release-util==1.5.0", "meilisearch==0.43.2",
-            "text-unidecode==1.3", "django-storages==1.14.6", "edx-rbac==3.1.0", "lazy==2.0",
-            "done-xblock==3.0.1", "beautifulsoup4==4.15.0", "django-js-asset==5.0.0",
-            "wheel==0.48.0", "multidict==7.3.0", "django-fernet-fields-v2==0.9", "glob2==0.7",
-            "requests==2.34.2", "tzlocal==5.4.5", "lti-consumer-xblock==11.5.1", "help-tokens==4.1.1"]'
-    pypi_all:
-        count: 409
-        list: '["zipp==4.1.2", "jsondiff==2.2.1", "smmap==5.0.3", "codejail-includes==3.0.1",
-            "google-resumable-media==2.11.1", "bcrypt==5.1.0", "openedx-django-require==3.1.0",
-            "xblocks-core==4.0.11", "code-annotations==3.1.0", "django-method-override==1.0.4",
-            "edx-opaque-keys==5.0.1", "hyperframe==6.2.1", "lxml-html-clean==0.4.8",
-            "django-cors-headers==4.9.0", "python-dateutil==2.9.0.post0 ; (python_full_version
-            >= ''3.13'' and python_full_version < ''3.15'') or (python_full_version
-            >= ''3.15'' and platform_python_implementation == ''PyPy'')", "psutil==7.2.2",
-            "fastavro==1.14.0", "httpx==0.28.1", "django-pipeline==4.2.0", "edx-toggles==6.1.2",
-            "google-auth==2.63.7", "drf-yasg==1.21.18", "edx-milestones==2.1.0", "google-api-core==2.46.2",
-            "mysqlclient==2.3.2", "olxcleaner==0.4.0", "aiohappyeyeballs==2.7.1",
-            "openedx-core==1.44.1", "pathspec==1.1.1", "click-repl==0.4.1", "imagesize==2.0.1",
-            "django-filter==26.2", "markupsafe==3.0.4", "pymemcache==4.0.0", "pylint-plugin-utils==0.9.0",
-            "edx-tincan-py35==2.0.0", "mypy==1.19.1", "pylint-pytest==1.1.9.post1",
-            "prompt-toolkit==3.0.53", "defusedxml==0.7.1", "edx-ccx-keys==3.0.0",
-            "tinycss2==1.5.1", "bleach==6.4.0", "web-fragments==4.0.0", "pygments==2.21.0",
-            "edx-event-bus-redis==1.1.2", "djangorestframework-xml==2.0.0", "maxminddb==3.3.0",
-            "pyasn1-modules==0.4.2", "openedx-django-wiki==3.1.3", "mdurl==0.1.2",
-            "unicodeit==0.7.5", "pycasbin==2.8.0", "openedx-django-pyfs==4.1.0", "babel==2.19.0",
-            "tomlkit==0.15.3", "enmerkar-underscore==2.4.2", "djangorestframework-stubs==3.16.9",
-            "edx-enterprise==9.2.2", "tox==4.71.1", "html5lib==1.1", "isodate==0.7.2",
-            "edx-celeryutils==2.1.0", "django-classy-tags==4.1.0", "cssutils==2.15.0",
-            "pytest-xdist==3.9.0", "pydata-sphinx-theme==0.20.0", "legacy-cgi==2.6.4
-            ; python_full_version >= ''3.13''", "pycountry==26.2.16", "django-model-utils==5.0.0",
-            "pyyaml==6.0.5", "numpy==1.26.4", "typing-inspection==0.4.5", "social-auth-app-django==5.4.1",
-            "uv==0.14.0", "sphinxcontrib-qthelp==2.0.0", "nodeenv==1.12.0", "pytest-metadata==3.1.1",
-            "edx-api-doc-tools==3.1.0", "mypy-extensions==1.2.0", "py==1.11.0", "django-push-notifications==3.3.0",
-            "mongoengine==0.29.3", "watchdog==7.1.1", "rpds-py==2026.9.1", "fs-s3fs==1.1.1",
-            "sqlparse==0.6.1", "encutils==1.0.0", "tox-uv==1.40.1", "jmespath==1.1.0",
-            "snowballstemmer==3.2.1", "polib==1.2.0", "enterprise-integrated-channels==0.4.0",
-            "yarl==1.25.1", "pact-python==4.3.0", "google-cloud-firestore==2.34.3
-            ; platform_python_implementation != ''PyPy''", "sphinxcontrib-applehelp==2.0.0",
-            "docutils==0.23.2 ; python_full_version >= ''3.13''", "urllib3==2.8.1",
-            "amqp==5.4.2", "django-simple-history==3.13.0", "xmlsec==1.3.18", "sailthru-client==2.2.3",
-            "wcmatch==13.0.2", "ipaddress==1.0.23", "django-autocomplete-light==5.0.0",
-            "pysrt==1.1.2", "django-cache-memoize==0.2.1", "pillow==13.0.0", "mpmath==1.3.0",
+            == ''PyPy'')", "inflection==0.6.1", "geoip2==5.4.0", "edx-drf-extensions==10.11.1",
             "grpcio-status==1.86.1 ; platform_python_implementation != ''PyPy''",
-            "bracex==3.4", "deepmerge==4.0.1", "markdown-it-py==4.4.0", "backoff==1.10.0",
-            "djangorestframework==3.17.2", "pylatexenc==2.11", "tomli-w==1.2.0", "sphinx-autoapi==3.6.0",
-            "appdirs==1.4.4", "laboratory==1.0.2", "edx-django-utils==8.2.1", "sphinx==9.1.1
-            ; python_full_version < ''3.13''", "paramiko==5.1.0", "django==5.2.20",
-            "pyuca==1.2", "distlib==0.4.5", "roman-numerals==4.1.0", "soupsieve==4.1.6",
-            "astroid==4.0.4", "requests-oauthlib==2.0.0", "edx-drf-extensions==10.11.1",
-            "analytics-python==1.4.post1", "setuptools==81.0.0", "chem==2.0.2", "edxval==5.1.0",
-            "chardet==7.7.0", "sphinxcontrib-httpdomain==2.2.1", "path-py==12.5.0",
-            "diff-cover==12.0.0", "types-pyyaml==6.0.12.20261220", "edx-event-bus-kafka==6.2.0",
-            "boto3==1.45.6", "sortedcontainers==2.4.0", "signxml==5.6.1", "colorama==0.4.6",
-            "cffi==2.1.1", "pgpy==0.6.0", "tsp-client==1.3.0", "python-dateutil==4.0.0
-            ; python_full_version < ''3.13'' or (python_full_version >= ''3.15'' and
-            platform_python_implementation != ''PyPy'')", "sympy==1.14.0", "h2==4.4.1",
-            "pyquery==2.1.0", "coverage==7.18.0", "django-celery-results==2.6.0",
-            "more-itertools==11.2.1", "opentelemetry-api==1.46.2", "shapely==2.2.0",
-            "frozenlist==1.8.0", "wcwidth==0.9.6", "packaging==26.4", "edx-codejail==4.1.2",
-            "isort==9.0.2", "django-appconf==1.2.0", "pynacl==1.6.2", "google-crc32c==1.9.1",
-            "django-stubs==5.2.9", "voluptuous==0.16.0", "simpleeval==1.0.8", "sphinx-mdinclude==0.6.2",
-            "pytz==2026.6", "certifi==2026.11.20", "python-ipware==5.0.1", "attrs==26.1.0",
-            "annotated-types==0.8.0", "h11==0.16.0", "tzdata==2026.6", "platformdirs==4.16.0",
-            "django-sekizai==4.1.0", "python-discovery==1.9.15", "camel-converter==6.0.2",
-            "googleapis-common-protos==1.76.0", "picobox==4.0.0", "grpcio==1.86.1
-            ; platform_python_implementation != ''PyPy''", "inflection==0.6.1", "edx-bulk-grades==2.1.1",
-            "mako==1.4.3", "nh3==0.3.8", "random2==1.0.2", "click-log==0.4.0", "semantic-version==2.10.0",
-            "django-config-models==3.1.0", "vulture==2.16", "sphinxcontrib-htmlhelp==2.1.0",
-            "xblock-google-drive==0.8.2", "pynliner==0.8.0", "cachecontrol==0.15.0",
-            "sphinx-reredirects==1.1.0", "aiosignal==1.4.0", "lxml==6.2.1", "pytest-cov==7.1.0",
-            "edx-sga==0.31.0", "walrus==0.9.8", "pytest==9.1.1", "python-swiftclient==4.11.0",
-            "botocore==1.45.6", "edx-lint==6.3.1", "google-cloud-storage==3.18.2",
-            "edx-search==5.1.0", "propcache==0.5.4", "pymongo==4.20.3", "filelock==4.7.0",
-            "msgpack==1.2.4", "ruff==0.17.8", "webencodings==0.6.1", "openedx-authz==6.0.0",
-            "django-ipware==9.0.1", "iniconfig==2.3.1", "edx-rest-api-client==7.1.2",
-            "jwcrypto==1.6.4", "uritemplate==4.2.0", "firebase-admin==7.8.0", "edx-auth-backends==5.1.1",
-            "bridgekeeper==0.9", "pluggy==1.7.0", "accessible-pygments==0.0.5", "mccabe==0.7.0",
-            "httpcore==1.0.9", "django-statici18n==2.8.0", "jinja2==3.1.6", "pyproject-api==1.14.2",
-            "python3-saml==1.16.0", "aniso8601==10.0.1", "cryptography==51.0.1", "ora2==7.1.4",
-            "pyrsistent==0.20.0", "celery==5.6.3 ; python_full_version < ''3.13''
-            or (python_full_version >= ''3.15'' and platform_python_implementation
-            != ''PyPy'')", "pylint-django==2.8.0", "sphinx-design==0.8.0", "django-debug-toolbar==5.2.0",
-            "simplejson==4.3.0", "edx-ace==1.16.1", "xblock==6.4.1", "sphinx==9.2.0
-            ; python_full_version >= ''3.13''", "mistune==3.4.0", "hpack==4.2.0",
-            "vine==5.1.0", "swagger-spec-validator==3.0.4", "crowdsourcehinter-xblock==1.0.2",
-            "xblock-poll==1.16.1", "pyopenssl==26.5.1", "edx-django-sites-extensions==6.1.0",
-            "protobuf==7.37.1", "django-ses==4.11.1", "click==8.5.1", "django-user-tasks==4.1.0",
-            "openedx-atlas==1.0.0", "librt==0.17.0 ; platform_python_implementation
-            != ''PyPy''", "asn1crypto==1.5.1", "pytest-reportlog==1.0.0", "webob==1.8.11",
-            "edx-i18n-tools==2.1.0", "stevedore==5.10.0", "tincan==1.0.0", "unicodecsv==0.14.1",
-            "markdown==3.11.4", "openedx-forum==0.5.0", "celery==5.7.0 ; (python_full_version
+            "pyyaml==6.0.5", "edx-toggles==6.1.2", "certifi==2026.11.20", "six==1.17.0",
+            "django-user-tasks==4.1.0", "edx-event-bus-redis==1.1.2", "googleapis-common-protos==1.76.0",
+            "cffi==2.1.1 ; platform_python_implementation != ''PyPy''", "bleach==6.4.0",
+            "sorl-thumbnail==13.5.0", "html5lib==1.1", "xblock-poll==1.16.1", "fs-s3fs==1.1.1",
+            "laboratory==1.0.2", "django-multi-email-field==0.8.0", "openedx-forum==0.5.0",
+            "typing-inspection==0.4.5", "edx-search==5.1.0", "python3-openid==3.2.0",
+            "django-celery-results==2.6.0", "babel==2.19.0", "uritemplate==4.2.0",
+            "frozenlist==1.8.0", "asgiref==3.14.0", "tincan==1.0.0", "cssutils==2.15.0",
+            "mongoengine==0.29.3", "boto3==1.45.6", "shapely==2.2.0", "rpds-py==2026.9.1",
+            "done-xblock==3.0.1", "django-appconf==1.2.0", "msgpack==1.2.4", "lazy-importer==0.1.0
+            ; python_full_version < ''3.15''", "web-fragments==4.0.0", "tzlocal==5.4.5",
+            "openedx-django-wiki==3.1.3", "sympy==1.14.0", "numpy==1.26.4", "python-slugify==9.2.1",
+            "click-repl==0.4.1", "edx-rest-api-client==7.1.2", "openedx-events==11.4.0",
+            "maxminddb==3.3.0", "voluptuous==0.16.0", "django-ses==4.11.1", "semantic-version==2.10.0",
+            "vine==5.1.0", "amqp==5.4.2", "click-plugins==1.1.1.2", "recommender-xblock==5.1.0",
+            "social-auth-app-django==5.4.1", "importlib-resources==7.1.0", "importlib-metadata==10.2.0",
+            "mysqlclient==2.3.2", "typesense==2.2.0", "pycasbin==2.8.0", "google-cloud-firestore==2.34.3
+            ; platform_python_implementation != ''PyPy''", "encutils==1.0.0", "mailsnake==1.6.4",
+            "h2==4.4.1", "tinycss2==1.5.1", "google-resumable-media==2.11.1", "openedx-authz==6.0.0",
+            "lxml==6.2.1", "acid-xblock==0.5.0", "requests-oauthlib==2.0.0", "pydantic-core==2.50.5",
+            "setuptools==81.0.0", "soupsieve==4.1.6", "google-cloud-storage==3.18.2",
+            "click==8.5.1", "pymongo==4.20.3", "swagger-spec-validator==3.0.4"]'
+    pypi_all:
+        count: 410
+        list: '["drf-spectacular==0.30.0", "fastavro==1.14.0", "edx-api-doc-tools==3.1.0",
+            "django-webpack-loader==3.2.4", "attrs==26.1.0", "botocore==1.45.6", "edx-codejail==4.1.2",
+            "help-tokens==4.1.1", "python-swiftclient==4.11.0", "pydantic==2.14.4",
+            "pynacl==1.6.2", "code-annotations==3.1.0", "pyuca==1.2", "django-filter==26.2",
+            "xblock-drag-and-drop-v2==5.1.2", "super-csv==5.1.0", "google-cloud-core==2.9.2",
+            "dill==0.4.1", "django-countries==9.1.0", "pyasn1-modules==0.4.2", "rules==3.5",
+            "pylint-celery==0.3", "idna==3.22", "celery==5.7.0 ; (python_full_version
             >= ''3.13'' and python_full_version < ''3.15'') or (python_full_version
-            >= ''3.15'' and platform_python_implementation == ''PyPy'')", "kombu==5.7.0",
-            "gitdb==4.0.12", "edx-when==4.2.0", "pywatchman==4.0.1", "import-linter==2.18",
-            "pyjwt==2.15.1", "django-webpack-loader==3.2.4", "jsonschema==4.26.0",
-            "asgiref==3.14.0", "xss-utils==1.1.0", "execnet==2.1.2", "staff-graded-xblock==4.1.0",
-            "jsonschema-specifications==2025.9.1", "cffi==2.1.1 ; platform_python_implementation
-            != ''PyPy''", "openedx-events==11.4.0", "pylti1p3==2.0.0", "pytest-randomly==5.1.0",
-            "alabaster==1.0.0", "singledispatch==4.1.2", "geoip2==5.4.0", "gitpython==3.2.1",
-            "django-mysql==4.19.0", "wrapt==2.5.2", "python-slugify==9.2.1", "psycopg2-binary==2.9.13",
-            "anyio==4.16.0", "slumber==0.7.1", "social-auth-core==4.9.1", "sorl-thumbnail==13.5.0",
-            "oauthlib==4.0.1", "pact-python-ffi==0.5.14.0", "proto-plus==1.29.0",
-            "importlib-metadata==10.2.0", "importlib-resources==7.1.0", "pydantic==2.14.4",
-            "django-stubs-ext==6.1.3", "drf-jwt==1.19.2", "pytest-json-report==1.5.0",
-            "sphinxext-rediraffe==0.3.0", "faker==40.83.0", "ddt==1.7.2", "aiohttp==3.14.5",
-            "super-csv==5.1.0", "django-waffle==6.0.0", "pytest-attrib==0.1.3", "pytest-django==4.14.0",
-            "libsass==0.10.0", "piexif==1.1.3", "rich==15.0.0", "virtualenv==21.19.0",
-            "google-cloud-core==2.9.2", "edx-organizations==9.1.0", "grimp==3.21",
-            "monotonic==1.6", "fs==2.4.16", "pycryptodomex==3.24.2", "icalendar==7.3.3",
-            "redis==8.2.1", "django-oauth-toolkit==1.7.1", "django-countries==9.1.0",
-            "django-ratelimit==4.1.0", "pylint-celery==0.3", "mailsnake==1.6.4", "testfixtures==12.5.0",
-            "referencing==0.37.0", "six==1.17.0", "docutils==0.22.4 ; python_full_version
-            < ''3.13''", "drf-spectacular==0.30.0", "optimizely-sdk==5.8.0", "django-object-actions==5.1.2",
-            "typesense==2.2.0", "mock==5.2.0", "sphinx-book-theme==1.4.0", "typing-extensions==4.16.0",
-            "sphinxcontrib-devhelp==2.0.0", "xblock-drag-and-drop-v2==5.1.2", "types-requests==2.33.0.20261030",
-            "idna==3.22", "python3-openid==3.2.0", "gunicorn==27.0.1", "click-didyoumean==0.3.1",
-            "pylint==4.0.10", "django-crum==0.7.9", "snowflake-connector-python==4.8.1",
-            "rules==3.5", "cssselect==1.6.0", "dill==0.4.1", "freezegun==1.5.5", "jsonfield==3.2.0",
-            "edx-proctoring==6.4.0", "cachetools==8.0.5", "path==16.11.0", "tox-uv-bare==1.40.1",
-            "pyasn1==0.6.5", "s3transfer==0.19.5", "django-multi-email-field==0.8.0",
-            "lazy-importer==0.1.0 ; python_full_version < ''3.15''", "casbin-django-orm-adapter==1.7.0",
-            "charset-normalizer==3.5.3", "edx-submissions==4.1.2", "invoke==3.0.3",
-            "click-plugins==1.1.1.2", "openedx-calc==5.1.1", "pydantic-core==2.50.5",
-            "sphinxcontrib-jsmath==2.0.0", "pycparser==3.12 ; implementation_name
-            != ''PyPy'' and platform_python_implementation != ''PyPy''", "recommender-xblock==5.1.0",
-            "event-tracking==4.1.5", "openedx-filters==3.16.0", "edx-completion==5.1.0",
-            "elasticsearch==7.9.1", "pyparsing==3.3.4", "regex==2026.12.19", "django-mptt==0.25.0",
-            "acid-xblock==0.5.0", "dnspython==2.9.2", "drf-spectacular-sidecar==2026.10.1",
-            "sphinxcontrib-serializinghtml==2.0.0", "pycparser==3.12 ; implementation_name
-            != ''PyPy''", "billiard==4.3.2", "edx-django-release-util==1.5.0", "meilisearch==0.43.2",
-            "text-unidecode==1.3", "django-storages==1.14.6", "edx-rbac==3.1.0", "lazy==2.0",
-            "done-xblock==3.0.1", "beautifulsoup4==4.15.0", "factory-boy==3.3.3",
-            "django-js-asset==5.0.0", "wheel==0.48.0", "multidict==7.3.0", "responses==0.26.3",
-            "django-fernet-fields-v2==0.9", "glob2==0.7", "requests==2.34.2", "tzlocal==5.4.5",
-            "lti-consumer-xblock==11.5.1", "unidiff==1.0.1", "help-tokens==4.1.1",
-            "sphinxcontrib-openapi==0.10.0"]'
+            >= ''3.15'' and platform_python_implementation == ''PyPy'')", "glob2==0.7",
+            "staff-graded-xblock==4.1.0", "sphinx-mdinclude==0.6.2", "django-fernet-fields-v2==0.9",
+            "django-statici18n==2.8.0", "edxval==5.1.0", "isodate==0.7.2", "jsonschema-specifications==2025.9.1",
+            "edx-completion==5.1.0", "zipp==4.1.2", "ddt==1.7.2", "ipaddress==1.0.23",
+            "vulture==2.16", "cachetools==8.0.5", "mock==5.2.0", "aniso8601==10.0.1",
+            "wcwidth==0.9.6", "responses==0.26.3", "django-storages==1.14.6", "docutils==0.22.4
+            ; python_full_version < ''3.13''", "monotonic==1.6", "appdirs==1.4.4",
+            "bracex==3.4", "isort==9.0.2", "charset-normalizer==3.5.3", "slumber==0.7.1",
+            "edx-django-utils==8.2.1", "django-sekizai==4.1.0", "cssselect==1.6.0",
+            "stevedore==5.10.0", "django-push-notifications==3.3.0", "google-crc32c==1.9.1",
+            "pynliner==0.8.0", "pycparser==3.12 ; implementation_name != ''PyPy''",
+            "random2==1.0.2", "s3transfer==0.19.5", "packaging==26.4", "django-object-actions==5.1.2",
+            "import-linter==2.18", "cachecontrol==0.15.0", "drf-jwt==1.19.2", "sphinx==9.2.0
+            ; python_full_version >= ''3.13''", "multidict==7.3.0", "edx-celeryutils==2.1.0",
+            "edx-bulk-grades==2.1.1", "path-py==12.5.0", "pytest-metadata==3.1.1",
+            "lxml-html-clean==0.4.8", "hpack==4.2.0", "django-js-asset==5.0.0", "mako==1.4.3",
+            "jsonschema==4.26.0", "edx-ccx-keys==3.0.0", "more-itertools==11.2.1",
+            "distlib==0.4.5", "referencing==0.37.0", "event-tracking==4.1.5", "djangorestframework==3.17.2",
+            "sailthru-client==2.2.3", "factory-boy==3.3.3", "markdown-it-py==4.4.0",
+            "text-unidecode==1.3", "django-oauth-toolkit==1.7.1", "alabaster==1.0.0",
+            "django-mptt==0.25.0", "pytest-attrib==0.1.3", "py==1.11.0", "smmap==5.0.3",
+            "bcrypt==5.1.0", "iniconfig==2.3.1", "protobuf==7.37.1", "httpcore==1.0.9",
+            "aiosignal==1.4.0", "djangorestframework-stubs==3.16.9", "gunicorn==27.0.1",
+            "enmerkar-underscore==2.4.2", "tox-uv-bare==1.40.1", "psutil==7.2.2",
+            "edx-opaque-keys==5.0.1", "execnet==2.1.2", "anyio==4.16.0", "django==5.2.20",
+            "django-simple-history==3.13.0", "cffi==2.1.1", "edx-tincan-py35==2.0.0",
+            "openedx-atlas==1.0.0", "pyjwt==2.15.1", "edx-organizations==9.1.0", "pact-python-ffi==0.5.14.0",
+            "ora2==7.1.4", "polib==1.2.0", "diff-cover==12.0.0", "aiohappyeyeballs==2.7.1",
+            "invoke==3.0.3", "pylint==4.0.10", "pyparsing==3.3.4", "libsass==0.10.0",
+            "django-model-utils==5.0.0", "openedx-filters==3.16.0", "sphinx-design==0.8.0",
+            "sphinxcontrib-openapi==0.10.0", "billiard==4.3.2", "jwcrypto==1.6.4",
+            "simpleeval==1.0.8", "httpx==0.28.1", "zstandard==0.26.0", "annotated-types==0.8.0",
+            "edx-enterprise==9.2.2", "pygments==2.21.0", "edx-ace==1.16.1", "pyquery==2.1.0",
+            "meilisearch==0.43.2", "hyperframe==6.2.1", "fs==2.4.16", "pydata-sphinx-theme==0.20.0",
+            "edx-submissions==4.1.2", "requests==2.34.2", "chem==2.0.2", "edx-rbac==3.1.0",
+            "pluggy==1.7.0", "nodeenv==1.12.0", "webencodings==0.6.1", "tomlkit==0.15.3",
+            "pathspec==1.1.1", "djangorestframework-xml==2.0.0", "bridgekeeper==0.9",
+            "click-log==0.4.0", "drf-yasg==1.21.18", "deepmerge==4.0.1", "regex==2026.12.19",
+            "drf-spectacular-sidecar==2026.10.1", "sphinx-book-theme==1.4.0", "edx-when==4.2.0",
+            "webob==1.8.11", "pywatchman==4.0.1", "pgpy==0.6.0", "sphinx==9.1.1 ;
+            python_full_version < ''3.13''", "pycryptodomex==3.24.2", "sphinxcontrib-applehelp==2.0.0",
+            "firebase-admin==7.8.0", "olxcleaner==0.4.0", "sphinxcontrib-qthelp==2.0.0",
+            "openedx-calc==5.1.1", "pyproject-api==1.14.2", "types-requests==2.33.0.20261030",
+            "crowdsourcehinter-xblock==1.0.2", "pymemcache==4.0.0", "faker==40.83.0",
+            "social-auth-core==4.9.1", "simplejson==4.3.0", "sphinxcontrib-serializinghtml==2.0.0",
+            "tsp-client==1.3.0", "sphinxcontrib-devhelp==2.0.0", "jsonfield==3.2.0",
+            "unidiff==1.0.1", "coverage==7.18.0", "backoff==1.10.0", "openedx-django-pyfs==4.1.0",
+            "sphinxcontrib-jsmath==2.0.0", "django-debug-toolbar==5.2.0", "platformdirs==4.16.0",
+            "sphinxext-rediraffe==0.3.0", "edx-proctoring==6.4.0", "ruff==0.17.8",
+            "django-pipeline==4.2.0", "snowflake-connector-python==4.8.1", "walrus==0.9.8",
+            "path==16.11.0", "pyrsistent==0.20.0", "grpcio==1.86.1 ; platform_python_implementation
+            != ''PyPy''", "yarl==1.25.1", "google-api-core==2.46.2", "pylti1p3==2.0.0",
+            "django-cache-memoize==0.2.1", "edx-i18n-tools==2.1.0", "pact-python==4.3.0",
+            "optimizely-sdk==5.8.0", "rich==15.0.0", "django-method-override==1.0.4",
+            "django-mysql==4.19.0", "enterprise-integrated-channels==0.4.0", "tox==4.71.1",
+            "camel-converter==6.0.2", "accessible-pygments==0.0.5", "opentelemetry-api==1.46.2",
+            "django-waffle==6.0.0", "propcache==0.5.4", "click-didyoumean==0.3.1",
+            "filelock==4.7.0", "kombu==5.7.0", "librt==0.17.0 ; platform_python_implementation
+            != ''PyPy''", "pycountry==26.2.16", "pylint-pytest==1.1.9.post1", "picobox==4.0.0",
+            "python3-saml==1.16.0", "xmlsec==1.3.18", "h11==0.16.0", "mypy-extensions==1.2.0",
+            "django-crum==0.7.9", "edx-auth-backends==5.1.1", "chardet==7.7.0", "redis==8.2.1",
+            "lazy==2.0", "python-ipware==5.0.1", "jinja2==3.1.6", "sortedcontainers==2.4.0",
+            "nh3==0.3.8", "django-stubs==5.2.9", "wcmatch==13.0.2", "oauthlib==4.0.1",
+            "tzdata==2026.6", "astroid==4.0.4", "django-autocomplete-light==5.0.0",
+            "mpmath==1.3.0", "pyasn1==0.6.5", "openedx-core==1.44.1", "icalendar==7.3.3",
+            "django-ipware==9.0.1", "python-dateutil==4.0.0 ; python_full_version
+            < ''3.13'' or (python_full_version >= ''3.15'' and platform_python_implementation
+            != ''PyPy'')", "gitpython==3.2.1", "mdurl==0.1.2", "cryptography==51.0.1",
+            "celery==5.6.3 ; python_full_version < ''3.13'' or (python_full_version
+            >= ''3.15'' and platform_python_implementation != ''PyPy'')", "pytest-randomly==5.1.0",
+            "xss-utils==1.1.0", "django-classy-tags==4.1.0", "edx-milestones==2.1.0",
+            "uv==0.14.0", "xblock==6.4.1", "jsondiff==2.2.1", "typing-extensions==4.16.0",
+            "signxml==5.6.1", "prompt-toolkit==3.0.53", "django-cors-headers==4.9.0",
+            "pyopenssl==26.5.1", "gitdb==4.0.12", "edx-lint==6.3.1", "testfixtures==12.5.0",
+            "wheel==0.48.0", "asn1crypto==1.5.1", "xblock-google-drive==0.8.2", "lti-consumer-xblock==11.5.1",
+            "edx-sga==0.31.0", "edx-django-release-util==1.5.0", "legacy-cgi==2.6.4
+            ; python_full_version >= ''3.13''", "pytz==2026.6", "unicodeit==0.7.5",
+            "paramiko==5.1.0", "pylatexenc==2.11", "django-config-models==3.1.0",
+            "pysrt==1.1.2", "google-auth==2.63.7", "pytest-django==4.14.0", "xblocks-core==4.0.12",
+            "wrapt==2.5.2", "tomli-w==1.2.0", "pycparser==3.12 ; implementation_name
+            != ''PyPy'' and platform_python_implementation != ''PyPy''", "urllib3==2.8.1",
+            "proto-plus==1.29.0", "unicodecsv==0.14.1", "jmespath==1.1.0", "dnspython==2.9.2",
+            "casbin-django-orm-adapter==1.7.0", "edx-event-bus-kafka==6.2.0", "beautifulsoup4==4.15.0",
+            "sphinx-autoapi==3.6.0", "django-ratelimit==4.1.0", "psycopg2-binary==2.9.13",
+            "analytics-python==1.4.post1", "pillow==13.0.0", "markdown==3.11.4", "markupsafe==3.0.4",
+            "elasticsearch==7.9.1", "piexif==1.1.3", "openedx-django-require==3.1.0",
+            "defusedxml==0.7.1", "codejail-includes==3.0.1", "pylint-plugin-utils==0.9.0",
+            "edx-django-sites-extensions==6.1.0", "sqlparse==0.6.1", "tox-uv==1.40.1",
+            "aiohttp==3.14.5", "python-dateutil==2.9.0.post0 ; (python_full_version
+            >= ''3.13'' and python_full_version < ''3.15'') or (python_full_version
+            >= ''3.15'' and platform_python_implementation == ''PyPy'')", "imagesize==2.0.1",
+            "inflection==0.6.1", "geoip2==5.4.0", "edx-drf-extensions==10.11.1", "grpcio-status==1.86.1
+            ; platform_python_implementation != ''PyPy''", "pyyaml==6.0.5", "pytest-cov==7.1.0",
+            "edx-toggles==6.1.2", "certifi==2026.11.20", "six==1.17.0", "django-user-tasks==4.1.0",
+            "edx-event-bus-redis==1.1.2", "googleapis-common-protos==1.76.0", "cffi==2.1.1
+            ; platform_python_implementation != ''PyPy''", "bleach==6.4.0", "pytest-json-report==1.5.0",
+            "sorl-thumbnail==13.5.0", "html5lib==1.1", "xblock-poll==1.16.1", "fs-s3fs==1.1.1",
+            "laboratory==1.0.2", "django-multi-email-field==0.8.0", "mccabe==0.7.0",
+            "openedx-forum==0.5.0", "typing-inspection==0.4.5", "edx-search==5.1.0",
+            "python3-openid==3.2.0", "django-celery-results==2.6.0", "babel==2.19.0",
+            "uritemplate==4.2.0", "sphinx-reredirects==1.1.0", "frozenlist==1.8.0",
+            "asgiref==3.14.0", "tincan==1.0.0", "cssutils==2.15.0", "mongoengine==0.29.3",
+            "mypy==1.19.1", "boto3==1.45.6", "pytest-xdist==3.9.0", "shapely==2.2.0",
+            "sphinxcontrib-httpdomain==2.2.1", "virtualenv==21.19.0", "rpds-py==2026.9.1",
+            "docutils==0.23.2 ; python_full_version >= ''3.13''", "done-xblock==3.0.1",
+            "django-appconf==1.2.0", "msgpack==1.2.4", "lazy-importer==0.1.0 ; python_full_version
+            < ''3.15''", "web-fragments==4.0.0", "tzlocal==5.4.5", "openedx-django-wiki==3.1.3",
+            "sympy==1.14.0", "sphinxcontrib-htmlhelp==2.1.0", "numpy==1.26.4", "pytest==9.1.1",
+            "python-slugify==9.2.1", "click-repl==0.4.1", "edx-rest-api-client==7.1.2",
+            "openedx-events==11.4.0", "maxminddb==3.3.0", "pylint-django==2.8.0",
+            "voluptuous==0.16.0", "python-discovery==1.9.15", "roman-numerals==4.1.0",
+            "django-ses==4.11.1", "semantic-version==2.10.0", "vine==5.1.0", "amqp==5.4.2",
+            "click-plugins==1.1.1.2", "recommender-xblock==5.1.0", "pytest-reportlog==1.0.0",
+            "social-auth-app-django==5.4.1", "importlib-resources==7.1.0", "importlib-metadata==10.2.0",
+            "colorama==0.4.6", "watchdog==7.1.1", "mysqlclient==2.3.2", "typesense==2.2.0",
+            "freezegun==1.5.5", "pycasbin==2.8.0", "google-cloud-firestore==2.34.3
+            ; platform_python_implementation != ''PyPy''", "encutils==1.0.0", "mailsnake==1.6.4",
+            "h2==4.4.1", "tinycss2==1.5.1", "google-resumable-media==2.11.1", "openedx-authz==6.0.0",
+            "lxml==6.2.1", "mistune==3.4.0", "singledispatch==4.1.2", "acid-xblock==0.5.0",
+            "requests-oauthlib==2.0.0", "grimp==3.21", "pydantic-core==2.50.5", "django-stubs-ext==6.1.3",
+            "setuptools==81.0.0", "snowballstemmer==3.2.1", "soupsieve==4.1.6", "google-cloud-storage==3.18.2",
+            "click==8.5.1", "pymongo==4.20.3", "swagger-spec-validator==3.0.4", "types-pyyaml==6.0.12.20261220"]'
 django_packages:
     django_42:
         count: 63
-        list: '["edx-when", "edx-auth-backends", "xblock", "edx-search", "djangorestframework",
-            "lti-consumer-xblock", "edx-drf-extensions", "edx-submissions", "edx-i18n-tools",
-            "django-oauth-toolkit", "social-auth-app-django", "django-celery-results",
-            "code-annotations", "enmerkar-underscore", "edx-bulk-grades", "edx-completion",
-            "pylint-django", "edx-django-release-util", "edx-toggles", "django-cache-memoize",
-            "django-cors-headers", "django-debug-toolbar", "django-sekizai", "pytest-django",
-            "django-ratelimit", "django-storages", "django-webpack-loader", "edx-django-sites-extensions",
-            "django-filter", "django-classy-tags", "django-mysql", "factory-boy",
-            "xblock-google-drive", "django-config-models", "django-autocomplete-light",
-            "edx-ace", "edx-organizations", "edx-opaque-keys", "edx-rbac", "help-tokens",
-            "xblock-drag-and-drop-v2", "event-tracking", "done-xblock", "django-appconf",
-            "edx-celeryutils", "django-countries", "django-user-tasks", "django-multi-email-field",
-            "django-object-actions", "web-fragments", "xss-utils", "staff-graded-xblock",
-            "edx-django-utils", "edxval", "edx-enterprise", "django-js-asset", "edx-proctoring",
-            "django-waffle", "django-pipeline", "super-csv", "edx-api-doc-tools",
-            "edx-milestones", "edx-rest-api-client"]'
+        list: '["django-object-actions", "django-mysql", "code-annotations", "django-classy-tags",
+            "enmerkar-underscore", "django-cache-memoize", "edx-django-utils", "xss-utils",
+            "edx-when", "django-celery-results", "edx-submissions", "help-tokens",
+            "django-countries", "xblock-google-drive", "django-filter", "edx-enterprise",
+            "edx-organizations", "django-cors-headers", "edx-celeryutils", "edxval",
+            "factory-boy", "staff-graded-xblock", "django-oauth-toolkit", "web-fragments",
+            "django-pipeline", "edx-rest-api-client", "edx-drf-extensions", "django-autocomplete-light",
+            "edx-opaque-keys", "done-xblock", "django-sekizai", "django-waffle", "edx-rbac",
+            "edx-search", "django-storages", "social-auth-app-django", "edx-i18n-tools",
+            "edx-milestones", "django-debug-toolbar", "edx-bulk-grades", "edx-auth-backends",
+            "edx-completion", "pylint-django", "edx-ace", "pytest-django", "django-js-asset",
+            "edx-toggles", "django-multi-email-field", "django-webpack-loader", "django-user-tasks",
+            "edx-api-doc-tools", "edx-django-sites-extensions", "lti-consumer-xblock",
+            "super-csv", "django-ratelimit", "edx-proctoring", "django-appconf", "event-tracking",
+            "djangorestframework", "xblock", "edx-django-release-util", "xblock-drag-and-drop-v2",
+            "django-config-models"]'
     total:
         count: 80
-        list: '["django-crum", "edx-drf-extensions", "edx-i18n-tools", "code-annotations",
-            "edx-completion", "django-model-utils", "pylint-django", "edx-django-release-util",
-            "rules", "django-cors-headers", "xblock-poll", "xblock-google-drive",
-            "django-autocomplete-light", "edx-organizations", "help-tokens", "xss-utils",
-            "staff-graded-xblock", "django-mptt", "edx-enterprise", "django-js-asset",
-            "edx-proctoring", "django-pipeline", "djangorestframework-xml", "edx-when",
-            "django-oauth-toolkit", "edx-bulk-grades", "edx-toggles", "django-storages",
-            "pytest-django", "django-method-override", "edx-sga", "edx-opaque-keys",
-            "drf-jwt", "django-ses", "django-user-tasks", "django-multi-email-field",
-            "django-object-actions", "django-ipware", "sorl-thumbnail", "edx-milestones",
-            "drf-yasg", "edx-auth-backends", "xblock", "edx-search", "djangorestframework",
-            "lti-consumer-xblock", "edx-submissions", "django-debug-toolbar", "edx-django-sites-extensions",
-            "django-filter", "django-classy-tags", "django-mysql", "factory-boy",
-            "django-config-models", "edx-ace", "done-xblock", "django-appconf", "edx-celeryutils",
-            "django-countries", "edxval", "django-waffle", "django-webpack-loader",
-            "edx-api-doc-tools", "django-statici18n", "django-celery-results", "enmerkar-underscore",
-            "django-cache-memoize", "django-sekizai", "django-ratelimit", "bridgekeeper",
-            "edx-rbac", "xblock-drag-and-drop-v2", "event-tracking", "edx-rest-api-client",
-            "django-simple-history", "web-fragments", "jsonfield", "edx-django-utils",
-            "super-csv", "social-auth-app-django"]'
+        list: '["code-annotations", "enmerkar-underscore", "django-cache-memoize",
+            "django-crum", "edx-django-utils", "edx-submissions", "django-countries",
+            "rules", "django-cors-headers", "django-oauth-toolkit", "web-fragments",
+            "django-pipeline", "django-autocomplete-light", "edx-opaque-keys", "django-waffle",
+            "edx-rbac", "social-auth-app-django", "django-model-utils", "edx-auth-backends",
+            "django-multi-email-field", "lti-consumer-xblock", "django-ratelimit",
+            "edx-proctoring", "django-appconf", "event-tracking", "edx-django-release-util",
+            "xblock-drag-and-drop-v2", "django-sekizai", "edx-when", "django-celery-results",
+            "help-tokens", "edx-organizations", "staff-graded-xblock", "done-xblock",
+            "django-mptt", "xblock-poll", "edx-toggles", "django-webpack-loader",
+            "djangorestframework-xml", "edx-django-sites-extensions", "super-csv",
+            "xblock", "django-mysql", "jsonfield", "django-classy-tags", "django-filter",
+            "xblock-google-drive", "django-statici18n", "edxval", "factory-boy", "edx-search",
+            "drf-jwt", "edx-bulk-grades", "pylint-django", "edx-ace", "pytest-django",
+            "django-js-asset", "django-ses", "edx-sga", "django-simple-history", "django-method-override",
+            "django-ipware", "bridgekeeper", "drf-yasg", "django-config-models", "django-object-actions",
+            "xss-utils", "sorl-thumbnail", "edx-enterprise", "edx-celeryutils", "edx-rest-api-client",
+            "edx-drf-extensions", "django-storages", "edx-i18n-tools", "edx-milestones",
+            "django-debug-toolbar", "edx-completion", "django-user-tasks", "edx-api-doc-tools",
+            "djangorestframework"]'
     upgraded:
         count: 53
-        list: '["edx-when", "edx-auth-backends", "xblock", "edx-search", "lti-consumer-xblock",
-            "edx-drf-extensions", "edx-submissions", "edx-i18n-tools", "social-auth-app-django",
-            "django-celery-results", "code-annotations", "enmerkar-underscore", "edx-bulk-grades",
-            "edx-completion", "edx-django-release-util", "edx-toggles", "django-cache-memoize",
-            "django-cors-headers", "django-debug-toolbar", "django-sekizai", "django-webpack-loader",
-            "edx-django-sites-extensions", "django-filter", "django-mysql", "xblock-google-drive",
-            "django-config-models", "django-autocomplete-light", "edx-ace", "edx-organizations",
-            "edx-opaque-keys", "edx-rbac", "help-tokens", "xblock-drag-and-drop-v2",
-            "event-tracking", "done-xblock", "django-appconf", "edx-celeryutils",
-            "django-countries", "django-user-tasks", "django-multi-email-field", "web-fragments",
-            "xss-utils", "staff-graded-xblock", "edx-django-utils", "edxval", "edx-enterprise",
-            "django-js-asset", "edx-proctoring", "django-waffle", "super-csv", "edx-api-doc-tools",
-            "edx-milestones", "edx-rest-api-client"]'
+        list: '["django-mysql", "code-annotations", "enmerkar-underscore", "django-cache-memoize",
+            "edx-django-utils", "xss-utils", "edx-when", "django-celery-results",
+            "edx-submissions", "help-tokens", "django-countries", "xblock-google-drive",
+            "django-filter", "edx-enterprise", "edx-organizations", "django-cors-headers",
+            "edx-celeryutils", "edxval", "staff-graded-xblock", "web-fragments", "edx-rest-api-client",
+            "edx-drf-extensions", "django-autocomplete-light", "edx-opaque-keys",
+            "done-xblock", "django-sekizai", "django-waffle", "edx-rbac", "edx-search",
+            "social-auth-app-django", "edx-i18n-tools", "edx-milestones", "django-debug-toolbar",
+            "edx-bulk-grades", "edx-auth-backends", "edx-completion", "django-multi-email-field",
+            "edx-ace", "django-js-asset", "edx-toggles", "django-webpack-loader",
+            "django-user-tasks", "edx-api-doc-tools", "edx-django-sites-extensions",
+            "lti-consumer-xblock", "super-csv", "edx-proctoring", "django-appconf",
+            "event-tracking", "xblock", "edx-django-release-util", "xblock-drag-and-drop-v2",
+            "django-config-models"]'
 docs:
     build_badge: false
     python_version: null
@@ -357,38 +361,32 @@ exists:
     transifex_config: false
 git:
     absence_factor_365d: 8
-    commits_365d: 1108
-    lockfile_age_days: 5
+    commits_365d: 1116
+    lockfile_age_days: 0
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 330
-    build_details: '{"total_duration": "51 minutes 0 seconds", "checks": [{"name":
-        "pylint openedx-2", "duration": "50 minutes 51 seconds"}, {"name": "pylint
-        lms-2", "duration": "48 minutes 35 seconds"}, {"name": "pylint cms", "duration":
-        "44 minutes 54 seconds"}, {"name": "pylint openedx-1", "duration": "44 minutes
-        39 seconds"}, {"name": "pylint lms-1", "duration": "33 minutes 52 seconds"},
-        {"name": "pylint common", "duration": "18 minutes 43 seconds"}, {"name": "check
-        migrations (ubuntu-24.04, 3.12, pinned, 7, 8)", "duration": "14 minutes 30
-        seconds"}, {"name": "pylint xmodule", "duration": "9 minutes 36 seconds"},
-        {"name": "Analyze (python)", "duration": "5 minutes 19 seconds"}, {"name":
-        "Analyze (javascript-typescript)", "duration": "5 minutes 11 seconds"}, {"name":
-        "test (3.12)", "duration": "1 minutes 31 seconds"}, {"name": "Lint Python
-        Imports", "duration": "1 minutes 17 seconds"}, {"name": "Analyze (actions)",
-        "duration": "0 minutes 47 seconds"}, {"name": "test (3.12)", "duration": "0
-        minutes 13 seconds"}, {"name": "Pylint checks successful", "duration": "0
-        minutes 6 seconds"}, {"name": "Migrations checks successful", "duration":
-        "0 minutes 3 seconds"}]}'
+    branch_count: 338
+    build_details: '{"total_duration": "14 minutes 11 seconds", "checks": [{"name":
+        "check migrations (ubuntu-24.04, 3.12, pinned, 7, 8)", "duration": "14 minutes
+        5 seconds"}, {"name": "Analyze (javascript-typescript)", "duration": "4 minutes
+        51 seconds"}, {"name": "Analyze (python)", "duration": "4 minutes 22 seconds"},
+        {"name": "Lint Python Imports", "duration": "1 minutes 53 seconds"}, {"name":
+        "JS (ubuntu-latest, 20, 3.12)", "duration": "1 minutes 46 seconds"}, {"name":
+        "test (3.12)", "duration": "1 minutes 21 seconds"}, {"name": "Analyze (actions)",
+        "duration": "0 minutes 45 seconds"}, {"name": "Verify __init__.py Files",
+        "duration": "0 minutes 17 seconds"}, {"name": "Migrations checks successful",
+        "duration": "0 minutes 3 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 63
     created_at: 2013-05-30 20:20:38
     default_branch: master
     default_branch_ci_state: SUCCESS
     description: The Open edX LMS & Studio, powering education sites around the world!
-    disk_usage_kb: 2352432
+    disk_usage_kb: 2352444
     first_timer_median_first_response_seconds: 58828
-    first_timer_prs_90d: 19
+    first_timer_prs_90d: 14
     fork_count: 4398
     good_first_issues_open: 6
     has_issues: true
@@ -398,20 +396,20 @@ github:
     is_fork: false
     is_locked: false
     is_private: false
-    issue_closure_ratio_90d: 0.2597
-    issues_open: 417
-    issues_opened_90d: 77
+    issue_closure_ratio_90d: 0.3014
+    issues_open: 415
+    issues_opened_90d: 73
     issues_stale_open_180d: 0
-    last_push: 2026-12-29 02:23:32
+    last_push: 2026-12-29 18:41:55
     license: GNU AGPLv3
-    median_issue_first_response_seconds: 208631
-    median_pr_response_seconds: 34645
-    median_pr_time_to_merge_seconds: 78343
-    oldest_open_pr_days: 874
+    median_issue_first_response_seconds: 208628
+    median_pr_response_seconds: 86987
+    median_pr_time_to_merge_seconds: 132550
+    oldest_open_pr_days: 875
     pr_closure_ratio_90d: 0.38
     pr_opened_90d: 100
-    prs_open: 256
-    pulls_count: 256
+    prs_open: 255
+    pulls_count: 255
     release_count_12mo: 7
 github_actions: true
 language_bytes:
@@ -420,7 +418,7 @@ language_bytes:
     html: 1265173
     javascript: 4511755
     makefile: 10485
-    python: 31430389
+    python: 31538822
     shell: 20639
 makefile:
     pip-installed: false
