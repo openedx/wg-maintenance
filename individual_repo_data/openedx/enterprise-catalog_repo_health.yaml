@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-29
+TIMESTAMP: 2026-12-30
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,12 +61,12 @@ exists:
 git:
     absence_factor_365d: 1
     commits_365d: 23
-    lockfile_age_days: 21
+    lockfile_age_days: 22
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 83
+    branch_count: 84
     build_details: '{"total_duration": "9321 minutes 8 seconds", "checks": [{"name":
         "build (3.12, django52)", "duration": "4 minutes 36 seconds"}, {"name": "check
         migration for MySql8 (ubuntu-latest, 3.12)", "duration": "0 minutes 58 seconds"},
@@ -88,7 +88,7 @@ github:
     default_branch_ci_state: SUCCESS
     description: A Django-based microservice for handling Enterprise catalogs, associating
         enterprise customers with curated courses from the full course catalog.
-    disk_usage_kb: 48833
+    disk_usage_kb: 48986
     first_timer_prs_90d: 0
     fork_count: 28
     good_first_issues_open: 0
@@ -102,15 +102,15 @@ github:
     issues_open: 0
     issues_opened_90d: 0
     issues_stale_open_180d: 0
-    last_push: 2026-12-28 04:24:11
+    last_push: 2026-12-29 21:36:00
     license: GNU AGPLv3
     median_pr_response_seconds: 72193
     median_pr_time_to_merge_seconds: 37308
-    oldest_open_pr_days: 2135
-    pr_closure_ratio_90d: 0.92
-    pr_opened_90d: 25
-    prs_open: 14
-    pulls_count: 14
+    oldest_open_pr_days: 2136
+    pr_closure_ratio_90d: 0.8846
+    pr_opened_90d: 26
+    prs_open: 15
+    pulls_count: 15
     release_count_12mo: 3
 github_actions: true
 language_bytes:

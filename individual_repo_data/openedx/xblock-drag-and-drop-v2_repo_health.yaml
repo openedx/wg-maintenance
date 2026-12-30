@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-29
+TIMESTAMP: 2026-12-30
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,24 +61,24 @@ exists:
 git:
     absence_factor_365d: 2
     commits_365d: 12
-    lockfile_age_days: 0
+    lockfile_age_days: 1
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 28
-    build_details: '{"total_duration": "399 minutes 46 seconds", "checks": [{"name":
+    build_details: '{"total_duration": "2066 minutes 10 seconds", "checks": [{"name":
         "release", "duration": "1 minutes 12 seconds"}, {"name": "Dependabot", "duration":
-        "0 minutes 47 seconds"}, {"name": "run_ci / translations", "duration": "0
-        minutes 40 seconds"}, {"name": "Dependabot", "duration": "0 minutes 39 seconds"},
-        {"name": "update-uv-graph", "duration": "0 minutes 38 seconds"}, {"name":
-        "quality", "duration": "0 minutes 28 seconds"}, {"name": "translations", "duration":
-        "0 minutes 21 seconds"}, {"name": "django42", "duration": "0 minutes 18 seconds"},
-        {"name": "django52", "duration": "0 minutes 18 seconds"}, {"name": "run_ci
-        / django42", "duration": "0 minutes 18 seconds"}, {"name": "run_ci / django52",
-        "duration": "0 minutes 17 seconds"}, {"name": "run_ci / quality", "duration":
-        "0 minutes 17 seconds"}, {"name": "publish_to_pypi", "duration": "0 minutes
-        0 seconds"}]}'
+        "0 minutes 53 seconds"}, {"name": "Dependabot", "duration": "0 minutes 47
+        seconds"}, {"name": "run_ci / translations", "duration": "0 minutes 40 seconds"},
+        {"name": "Dependabot", "duration": "0 minutes 39 seconds"}, {"name": "update-uv-graph",
+        "duration": "0 minutes 38 seconds"}, {"name": "quality", "duration": "0 minutes
+        28 seconds"}, {"name": "translations", "duration": "0 minutes 21 seconds"},
+        {"name": "django42", "duration": "0 minutes 18 seconds"}, {"name": "django52",
+        "duration": "0 minutes 18 seconds"}, {"name": "run_ci / django42", "duration":
+        "0 minutes 18 seconds"}, {"name": "run_ci / django52", "duration": "0 minutes
+        17 seconds"}, {"name": "run_ci / quality", "duration": "0 minutes 17 seconds"},
+        {"name": "publish_to_pypi", "duration": "0 minutes 0 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 3
     created_at: 2014-06-30 15:30:30
