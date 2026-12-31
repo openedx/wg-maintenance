@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-30
+TIMESTAMP: 2026-12-31
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,12 +61,12 @@ exists:
 git:
     absence_factor_365d: 1
     commits_365d: 6
-    lockfile_age_days: 41
+    lockfile_age_days: 42
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 80
+    branch_count: 81
     build_details: '{"total_duration": "3 minutes 51 seconds", "checks": [{"name":
         "release", "duration": "1 minutes 29 seconds"}, {"name": "call-upgrade-python-requirements-workflow
         / upgrade_requirements", "duration": "0 minutes 58 seconds"}, {"name": "update-uv-graph",
@@ -92,7 +92,7 @@ github:
     default_branch: master
     default_branch_ci_state: SUCCESS
     description: Tools to support working with celery.
-    disk_usage_kb: 1635
+    disk_usage_kb: 1754
     first_timer_prs_90d: 0
     fork_count: 12
     good_first_issues_open: 0
@@ -106,15 +106,15 @@ github:
     issues_open: 0
     issues_opened_90d: 0
     issues_stale_open_180d: 0
-    last_push: 2026-12-28 17:32:02
+    last_push: 2026-12-31 03:07:53
     license: Apache License 2.0
     median_pr_response_seconds: 268248
     median_pr_time_to_merge_seconds: 347105
-    oldest_open_pr_days: 350
-    pr_closure_ratio_90d: 0.5161
-    pr_opened_90d: 31
-    prs_open: 27
-    pulls_count: 27
+    oldest_open_pr_days: 351
+    pr_closure_ratio_90d: 0.5
+    pr_opened_90d: 32
+    prs_open: 28
+    pulls_count: 28
     release_count_12mo: 2
 github_actions: true
 language_bytes:
