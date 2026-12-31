@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-30
+TIMESTAMP: 2026-12-31
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,7 +61,7 @@ exists:
 git:
     absence_factor_365d: 2
     commits_365d: 4
-    lockfile_age_days: 1
+    lockfile_age_days: 2
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
@@ -141,7 +141,10 @@ ownership:
 pinned_python_dependencies: 0
 readme:
     bad_links:
+    - 'https://openedx.org/slack: 403'
     - 'https://openedx.slack.com/: 403'
+    - 'https://openedx.org/getting-help: 403'
+    - 'https://openedx.org/code-of-conduct/: 403'
     getting-help: true
     good_links:
     - https://github.com/openedx/django-config-models/actions/workflows/release.yml/badge.svg?branch=master
@@ -159,10 +162,7 @@ readme:
     - https://django-config-models.readthedocs.org
     - https://discuss.openedx.org
     - https://github.com/openedx/django-config-models
-    - https://openedx.org/slack
-    - https://openedx.org/getting-help
     - https://github.com/openedx/.github/blob/master/CONTRIBUTING.md
-    - https://openedx.org/code-of-conduct/
     - https://backstage.openedx.org/catalog/default/component/django-config-models
     irc-missing: true
     mailing-list-missing: true

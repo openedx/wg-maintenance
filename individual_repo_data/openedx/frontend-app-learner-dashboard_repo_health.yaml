@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-30
+TIMESTAMP: 2026-12-31
 dependabot:
     exists: true
     has_ecosystem:
@@ -71,7 +71,7 @@ exists:
 git:
     absence_factor_365d: 1
     commits_365d: 91
-    lockfile_age_days: 19
+    lockfile_age_days: 20
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
@@ -94,8 +94,8 @@ github:
     description: Learner Dashboard MFE
     disk_usage_kb: 10984
     first_timer_median_first_response_seconds: 1121929
-    first_timer_prs_90d: 4
-    fork_count: 209
+    first_timer_prs_90d: 5
+    fork_count: 210
     good_first_issues_open: 1
     has_issues: true
     has_wiki: false
@@ -110,13 +110,14 @@ github:
     issues_stale_open_180d: 11
     last_push: 2026-12-28 16:52:37
     license: GNU AGPLv3
-    median_pr_response_seconds: 172200
+    median_issue_first_response_seconds: 1057176
+    median_pr_response_seconds: 213383
     median_pr_time_to_merge_seconds: 2037149
-    oldest_open_pr_days: 589
-    pr_closure_ratio_90d: 0.6667
+    oldest_open_pr_days: 590
+    pr_closure_ratio_90d: 0.6
     pr_opened_90d: 15
-    prs_open: 8
-    pulls_count: 8
+    prs_open: 9
+    pulls_count: 9
     release_count_12mo: 28
 github_actions: true
 language_bytes:

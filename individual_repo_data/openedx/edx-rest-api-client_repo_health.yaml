@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-30
+TIMESTAMP: 2026-12-31
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,7 +61,7 @@ exists:
 git:
     absence_factor_365d: 1
     commits_365d: 5
-    lockfile_age_days: 1
+    lockfile_age_days: 2
 github:
     allows_merge_commit: false
     allows_rebase_merge: true
@@ -104,9 +104,9 @@ github:
     last_push: 2026-12-29 05:04:55
     license: Apache License 2.0
     median_pr_time_to_merge_seconds: 256682
-    oldest_open_pr_days: 0
-    pr_closure_ratio_90d: 0.9697
-    pr_opened_90d: 33
+    oldest_open_pr_days: 1
+    pr_closure_ratio_90d: 0.9667
+    pr_opened_90d: 30
     prs_open: 1
     pulls_count: 1
     release_count_12mo: 4
@@ -150,18 +150,19 @@ readme:
         known)"))'
     - 'https://github.com/openedx/edx-django-utils/blob/master/edx_django_utils/cache/README.rst:
         404'
+    - 'https://openedx.org/r/how-to-contribute: 403'
+    - 'https://openedx.org/slack: 403'
     - 'https://openedx.slack.com/: 403'
+    - 'https://openedx.org/getting-help: 403'
+    - 'https://openedx.org/code-of-conduct/: 403'
+    - 'https://github.com/openedx/edx-rest-api-client/actions?query=workflow%3A%22Python+CI%22:
+        429'
     getting-help: true
     good_links:
     - https://requests.readthedocs.io/en/master/user/advanced/
-    - https://openedx.org/r/how-to-contribute
     - https://discuss.openedx.org
     - https://github.com/openedx/edx-rest-api-client/issues
-    - https://openedx.org/slack
-    - https://openedx.org/getting-help
-    - https://openedx.org/code-of-conduct/
     - https://github.com/openedx/edx-rest-api-client/workflows/Python%20CI/badge.svg?branch=master
-    - https://github.com/openedx/edx-rest-api-client/actions?query=workflow%3A%22Python+CI%22
     - https://codecov.io/github/openedx/edx-rest-api-client/coverage.svg?branch=master
     - https://codecov.io/github/openedx/edx-rest-api-client?branch=master
     - https://img.shields.io/badge/Status-Maintained-brightgreen
