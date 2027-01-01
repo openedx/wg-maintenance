@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-31
+TIMESTAMP: 2027-01-01
 dependabot:
     exists: true
     has_ecosystem:
@@ -65,7 +65,7 @@ exists:
 git:
     absence_factor_365d: 4
     commits_365d: 118
-    lockfile_age_days: 47
+    lockfile_age_days: 48
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
@@ -115,10 +115,10 @@ github:
     last_push: 2026-12-30 05:08:00
     license: GNU AGPLv3
     median_pr_response_seconds: 102138
-    median_pr_time_to_merge_seconds: 500106
-    oldest_open_pr_days: 2436
-    pr_closure_ratio_90d: 0.7681
-    pr_opened_90d: 69
+    median_pr_time_to_merge_seconds: 510759
+    oldest_open_pr_days: 2437
+    pr_closure_ratio_90d: 0.791
+    pr_opened_90d: 67
     prs_open: 75
     pulls_count: 75
     release_count_12mo: 78
@@ -155,7 +155,6 @@ readme:
     - 'https://github.com/openedx/edx-enterprise/blob/master/LICENSE.txt: 404'
     - 'https://github.com/openedx/edx-enterprise/blob/master/.github/PULL_REQUEST_TEMPLATE_TEMPLATE.md:
         404'
-    - 'https://openedx.org/getting-help: 403'
     getting-help: true
     good_links:
     - https://img.shields.io/pypi/v/edx-enterprise.svg
@@ -167,6 +166,7 @@ readme:
     - https://img.shields.io/pypi/pyversions/edx-enterprise.svg
     - https://img.shields.io/github/license/edx/edx-enterprise.svg
     - https://github.com/openedx/.github/blob/master/CONTRIBUTING.md
+    - https://openedx.org/getting-help
     irc-missing: true
     mailing-list-missing: true
     security: true
