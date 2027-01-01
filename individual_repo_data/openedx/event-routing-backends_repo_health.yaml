@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-31
+TIMESTAMP: 2027-01-01
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,7 +61,7 @@ exists:
 git:
     absence_factor_365d: 1
     commits_365d: 16
-    lockfile_age_days: 65
+    lockfile_age_days: 66
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
@@ -94,8 +94,7 @@ github:
     description: Consume edx tracking events and transform/transmit them to other
         LRSs.
     disk_usage_kb: 3052
-    first_timer_median_first_response_seconds: 1698219
-    first_timer_prs_90d: 1
+    first_timer_prs_90d: 0
     fork_count: 23
     good_first_issues_open: 1
     has_issues: true
@@ -111,11 +110,10 @@ github:
     issues_stale_open_180d: 9
     last_push: 2026-12-30 05:05:42
     license: GNU AGPLv3
-    median_pr_response_seconds: 1698219
-    median_pr_time_to_merge_seconds: 101686
-    oldest_open_pr_days: 89
-    pr_closure_ratio_90d: 0.7436
-    pr_opened_90d: 39
+    median_pr_time_to_merge_seconds: 99963
+    oldest_open_pr_days: 90
+    pr_closure_ratio_90d: 0.7568
+    pr_opened_90d: 37
     prs_open: 10
     pulls_count: 10
     release_count_12mo: 3

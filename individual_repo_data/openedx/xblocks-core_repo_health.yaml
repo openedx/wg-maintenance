@@ -1,4 +1,4 @@
-TIMESTAMP: 2026-12-31
+TIMESTAMP: 2027-01-01
 dependabot:
     exists: true
     has_ecosystem:
@@ -59,39 +59,42 @@ exists:
     tox.ini: true
     transifex_config: false
 git:
-    absence_factor_365d: 4
-    commits_365d: 89
-    lockfile_age_days: 2
+    absence_factor_365d: 3
+    commits_365d: 94
+    lockfile_age_days: 3
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
-    branch_count: 18
-    build_details: '{"total_duration": "112 minutes 36 seconds", "checks": [{"name":
-        "Analyze (javascript-typescript)", "duration": "2 minutes 12 seconds"}, {"name":
-        "release", "duration": "2 minutes 12 seconds"}, {"name": "Run JavaScript Tests
-        (24)", "duration": "2 minutes 4 seconds"}, {"name": "Analyze (python)", "duration":
-        "1 minutes 9 seconds"}, {"name": "django52", "duration": "0 minutes 45 seconds"},
-        {"name": "run_tests / quality", "duration": "0 minutes 45 seconds"}, {"name":
-        "quality", "duration": "0 minutes 42 seconds"}, {"name": "Analyze (actions)",
-        "duration": "0 minutes 41 seconds"}, {"name": "docs", "duration": "0 minutes
-        41 seconds"}, {"name": "run_tests / django42", "duration": "0 minutes 39 seconds"},
-        {"name": "django42", "duration": "0 minutes 38 seconds"}, {"name": "run_tests
-        / docs", "duration": "0 minutes 35 seconds"}, {"name": "run_tests / django52",
-        "duration": "0 minutes 33 seconds"}, {"name": "publish_to_pypi", "duration":
-        "0 minutes 19 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+    branch_count: 16
+    build_details: '{"total_duration": "24 minutes 3 seconds", "checks": [{"name":
+        "Analyze (javascript-typescript)", "duration": "2 minutes 26 seconds"}, {"name":
+        "release", "duration": "1 minutes 58 seconds"}, {"name": "Run JavaScript Tests
+        (24)", "duration": "1 minutes 51 seconds"}, {"name": "Analyze (python)", "duration":
+        "0 minutes 54 seconds"}, {"name": "django52", "duration": "0 minutes 41 seconds"},
+        {"name": "Analyze (actions)", "duration": "0 minutes 40 seconds"}, {"name":
+        "run_tests / django42", "duration": "0 minutes 40 seconds"}, {"name": "quality",
+        "duration": "0 minutes 39 seconds"}, {"name": "django42", "duration": "0 minutes
+        36 seconds"}, {"name": "run_tests / django52", "duration": "0 minutes 36 seconds"},
+        {"name": "run_tests / docs", "duration": "0 minutes 33 seconds"}, {"name":
+        "run_tests / quality", "duration": "0 minutes 33 seconds"}, {"name": "docs",
+        "duration": "0 minutes 29 seconds"}, {"name": "publish_to_pypi", "duration":
+        "0 minutes 0 seconds"}, {"name": "add_remove_labels / add_label", "duration":
+        "0 minutes 0 seconds"}, {"name": "add_remove_labels / remove_label", "duration":
+        "0 minutes 0 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "duration": "0 minutes 0 seconds"}, {"name": "add_remove_labels / add_label",
         "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / remove_label",
-        "duration": "-1 minutes 59 seconds"}, {"name": "add_remove_labels / add_label",
-        "duration": "-1 minutes 51 seconds"}]}'
+        "duration": "-1 minutes 59 seconds"}, {"name": "self_assign_by_comment / add_assignee",
+        "duration": "-1 minutes 50 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 10
     created_at: 2024-06-26 15:14:53
     default_branch: main
     default_branch_ci_state: SUCCESS
     description: 'Core Open edX XBlock types: Problem, Text, Video, etc.'
-    disk_usage_kb: 23557
-    first_timer_median_first_response_seconds: 223740
-    first_timer_prs_90d: 7
+    disk_usage_kb: 23574
+    first_timer_median_first_response_seconds: 114598
+    first_timer_prs_90d: 6
     fork_count: 23
     good_first_issues_open: 0
     has_issues: true
@@ -101,20 +104,20 @@ github:
     is_fork: false
     is_locked: false
     is_private: false
-    issue_closure_ratio_90d: 0.5217
-    issues_open: 23
-    issues_opened_90d: 23
+    issue_closure_ratio_90d: 0.5
+    issues_open: 25
+    issues_opened_90d: 26
     issues_stale_open_180d: 5
-    last_push: 2026-12-30 11:32:39
+    last_push: 2026-12-31 09:57:16
     license: GNU AGPLv3
     median_issue_first_response_seconds: 956006
-    median_pr_response_seconds: 303909
-    median_pr_time_to_merge_seconds: 83262
-    oldest_open_pr_days: 219
-    pr_closure_ratio_90d: 0.7188
+    median_pr_response_seconds: 274937
+    median_pr_time_to_merge_seconds: 93246
+    oldest_open_pr_days: 220
+    pr_closure_ratio_90d: 0.7812
     pr_opened_90d: 64
-    prs_open: 25
-    pulls_count: 25
+    prs_open: 21
+    pulls_count: 21
     release_count_12mo: 52
 github_actions: true
 language_bytes:
@@ -123,7 +126,7 @@ language_bytes:
     html: 1366913
     javascript: 1736259
     makefile: 2006
-    python: 1709784
+    python: 1723471
     shell: 0
 makefile:
     pip-installed: false
