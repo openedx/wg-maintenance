@@ -1,4 +1,4 @@
-TIMESTAMP: 2027-01-01
+TIMESTAMP: 2027-01-02
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,13 +61,13 @@ exists:
 git:
     absence_factor_365d: 4
     commits_365d: 176
-    lockfile_age_days: 3
+    lockfile_age_days: 4
 github:
     allows_merge_commit: true
     allows_rebase_merge: true
     allows_squash_merge: true
     branch_count: 28
-    build_details: '{"total_duration": "2001 minutes 37 seconds", "checks": [{"name":
+    build_details: '{"total_duration": "6081 minutes 57 seconds", "checks": [{"name":
         "run_tests / tests (ubuntu-latest, 3.12, django52, 8)", "duration": "7 minutes
         20 seconds"}, {"name": "tests (ubuntu-latest, 3.12, django52, 8)", "duration":
         "7 minutes 11 seconds"}, {"name": "run_tests / tests (ubuntu-latest, 3.12,
@@ -84,8 +84,10 @@ github:
         "0 minutes 0 seconds"}, {"name": "add_remove_labels / remove_label", "duration":
         "0 minutes 0 seconds"}, {"name": "self_assign_by_comment / add_assignee",
         "duration": "0 minutes 0 seconds"}, {"name": "routeissue / add_and_notify",
-        "duration": "-1 minutes 53 seconds"}, {"name": "add_remove_labels / add_label",
-        "duration": "-1 minutes 52 seconds"}]}'
+        "duration": "0 minutes 0 seconds"}, {"name": "routeissue / add_label", "duration":
+        "0 minutes 0 seconds"}, {"name": "routeissue / add_and_notify", "duration":
+        "-1 minutes 53 seconds"}, {"name": "add_remove_labels / add_label", "duration":
+        "-1 minutes 52 seconds"}]}'
     code_of_conduct: Other
     contributor_count_90d: 18
     created_at: 2021-12-12 17:41:35
@@ -104,20 +106,20 @@ github:
     is_fork: false
     is_locked: false
     is_private: false
-    issue_closure_ratio_90d: 0.3214
-    issues_open: 188
-    issues_opened_90d: 56
+    issue_closure_ratio_90d: 0.3158
+    issues_open: 189
+    issues_opened_90d: 57
     issues_stale_open_180d: 0
     last_push: 2026-12-31 16:38:27
     license: GNU AGPLv3
-    median_issue_first_response_seconds: 703919
+    median_issue_first_response_seconds: 652279
     median_pr_response_seconds: 336558
     median_pr_time_to_merge_seconds: 427950
-    oldest_open_pr_days: 330
-    pr_closure_ratio_90d: 0.77
+    oldest_open_pr_days: 331
+    pr_closure_ratio_90d: 0.78
     pr_opened_90d: 100
-    prs_open: 28
-    pulls_count: 28
+    prs_open: 27
+    pulls_count: 27
     release_count_12mo: 89
 github_actions: true
 language_bytes:
