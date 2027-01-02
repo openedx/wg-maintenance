@@ -1,4 +1,4 @@
-TIMESTAMP: 2027-01-01
+TIMESTAMP: 2027-01-02
 dependabot:
     exists: true
     has_ecosystem:
@@ -61,7 +61,7 @@ exists:
 git:
     absence_factor_365d: 1
     commits_365d: 5
-    lockfile_age_days: 3
+    lockfile_age_days: 4
 github:
     allows_merge_commit: true
     allows_rebase_merge: false
@@ -107,7 +107,7 @@ github:
     license: GNU AGPLv3
     median_pr_response_seconds: 10703
     median_pr_time_to_merge_seconds: 21807
-    oldest_open_pr_days: 9
+    oldest_open_pr_days: 10
     pr_closure_ratio_90d: 0.8966
     pr_opened_90d: 29
     prs_open: 3
